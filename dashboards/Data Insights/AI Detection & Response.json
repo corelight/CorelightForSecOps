@@ -2,7 +2,7 @@
     "dashboards": [
         {
             "dashboard": {
-                "name": "24791591-8157-4a8f-bef9-4eeca5c34258",
+                "name": "9d2852c0-d9f1-48dd-a5a8-e766a4adc382",
                 "displayName": "Corelight → Data Insights → AI Detection & Response",
                 "definition": {
                     "filters": [
@@ -20,18 +20,18 @@
                             ],
                             "displayName": "Global Time Filter",
                             "chartIds": [
-                                "cf375985-0b85-43a0-b151-5198f87e2427",
-                                "3dcc94e5-8c4d-486c-b831-184943d53d59",
-                                "e41eebe8-0eba-49b2-93fd-82377cafdb73",
-                                "a3a1f263-caf1-472a-a2a7-646c7dd94000",
-                                "a450d647-13f8-4fc2-8f34-af0db5f89fdb",
-                                "be77328b-5b2c-4654-8e95-5a74340e5a70",
-                                "488ba32c-2ad2-4818-a2d4-0e4827d63338",
-                                "5d448c48-3860-4bb9-864a-1cd9710d8640",
-                                "a7aeb436-6218-446c-9f63-6e04d76a2f0c",
-                                "bc47af04-ad39-46c2-8efd-c2f26d49cd81",
-                                "8f54c400-fdcd-474b-85f4-e1f341e6b51d",
-                                "8d1fc075-e5da-4b73-afeb-d7f0b72e3403"
+                                "711c3634-feaf-419f-a533-bde5352af4ae",
+                                "e27239cc-70af-499e-bb66-adba297c0894",
+                                "70969a10-2d04-4c2c-9a3e-a4d93781a1b1",
+                                "eeba2b8d-6534-458e-89b6-2592272593a9",
+                                "76d25dd7-756e-45c6-95f6-54a7d9adcd00",
+                                "ce53a8f2-efd0-45d4-9687-646ef94824cc",
+                                "a04e8f94-637e-4a49-9295-eaf24f07c9ae",
+                                "7683f5af-a5ea-48a7-b9d0-d86a84857082",
+                                "2a8ddcfd-5f20-432f-8d96-a5dee6d46302",
+                                "5e1ff869-2775-4d07-9930-ded27a67b7af",
+                                "8ba2657d-59f4-480c-b292-49e879d220e3",
+                                "6102ed51-df39-40ef-84c6-82e0ef58690c"
                             ],
                             "isStandardTimeRangeFilter": true,
                             "isStandardTimeRangeFilterEnabled": true
@@ -83,7 +83,7 @@
                     ],
                     "charts": [
                         {
-                            "dashboardChart": "cf375985-0b85-43a0-b151-5198f87e2427",
+                            "dashboardChart": "711c3634-feaf-419f-a533-bde5352af4ae",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 32,
@@ -95,7 +95,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "a3a1f263-caf1-472a-a2a7-646c7dd94000",
+                            "dashboardChart": "eeba2b8d-6534-458e-89b6-2592272593a9",
                             "chartLayout": {
                                 "startX": 64,
                                 "spanX": 32,
@@ -107,7 +107,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "a450d647-13f8-4fc2-8f34-af0db5f89fdb",
+                            "dashboardChart": "76d25dd7-756e-45c6-95f6-54a7d9adcd00",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 57,
@@ -119,7 +119,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "5d448c48-3860-4bb9-864a-1cd9710d8640",
+                            "dashboardChart": "7683f5af-a5ea-48a7-b9d0-d86a84857082",
                             "chartLayout": {
                                 "startX": 57,
                                 "spanX": 39,
@@ -131,7 +131,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "3dcc94e5-8c4d-486c-b831-184943d53d59",
+                            "dashboardChart": "e27239cc-70af-499e-bb66-adba297c0894",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -143,7 +143,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "be77328b-5b2c-4654-8e95-5a74340e5a70",
+                            "dashboardChart": "ce53a8f2-efd0-45d4-9687-646ef94824cc",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 48,
@@ -155,7 +155,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "488ba32c-2ad2-4818-a2d4-0e4827d63338",
+                            "dashboardChart": "a04e8f94-637e-4a49-9295-eaf24f07c9ae",
                             "chartLayout": {
                                 "startX": 48,
                                 "spanX": 48,
@@ -167,7 +167,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "e41eebe8-0eba-49b2-93fd-82377cafdb73",
+                            "dashboardChart": "70969a10-2d04-4c2c-9a3e-a4d93781a1b1",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -179,7 +179,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "a7aeb436-6218-446c-9f63-6e04d76a2f0c",
+                            "dashboardChart": "2a8ddcfd-5f20-432f-8d96-a5dee6d46302",
                             "chartLayout": {
                                 "startX": 32,
                                 "spanX": 32,
@@ -191,7 +191,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "bae40a8e-ec3b-4b10-9167-0830f50c0d90",
+                            "dashboardChart": "e9f153c2-d742-428c-8ede-d9462742d105",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -200,7 +200,7 @@
                             }
                         },
                         {
-                            "dashboardChart": "90ecbb24-a38a-413a-a6e5-658ffa4b462f",
+                            "dashboardChart": "f8e6e42b-96c6-4eb9-99e9-01c92ae6d68d",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -209,7 +209,7 @@
                             }
                         },
                         {
-                            "dashboardChart": "bc47af04-ad39-46c2-8efd-c2f26d49cd81",
+                            "dashboardChart": "5e1ff869-2775-4d07-9930-ded27a67b7af",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 42,
@@ -221,7 +221,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "8f54c400-fdcd-474b-85f4-e1f341e6b51d",
+                            "dashboardChart": "8ba2657d-59f4-480c-b292-49e879d220e3",
                             "chartLayout": {
                                 "startX": 42,
                                 "spanX": 54,
@@ -233,7 +233,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "8d1fc075-e5da-4b73-afeb-d7f0b72e3403",
+                            "dashboardChart": "6102ed51-df39-40ef-84c6-82e0ef58690c",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -247,16 +247,16 @@
                     ]
                 },
                 "type": "CUSTOM",
-                "etag": "77bdefde479bf43b6260cb40e17e25ae425afa98332cf84303edbc9ec4de6ade",
+                "etag": "f6de11eda4bcd3409804936f4cffee12acc808eb86e9ab4d8be0061513942d5c",
                 "access": "DASHBOARD_PRIVATE"
             },
             "dashboardCharts": [
                 {
-                    "name": "8f54c400-fdcd-474b-85f4-e1f341e6b51d",
-                    "displayName": "Vendor Risk by Corporate Origin",
-                    "description": "Stacked bar chart showing connection volume grouped by risk tier and corporate origin category.",
+                    "name": "eeba2b8d-6534-458e-89b6-2592272593a9",
+                    "displayName": "Active Internal Hosts",
+                    "description": "Count of distinct internal source IPs communicating with GenAI services.",
                     "chartDatasource": {
-                        "dashboardQuery": "162fa695-8799-43b2-b772-d6c938f99adb",
+                        "dashboardQuery": "8972087f-ed95-449c-8fe2-ee880b40ba60",
                         "dataSources": [
                             "UDM"
                         ]
@@ -264,91 +264,35 @@
                     "visualization": {
                         "series": [
                             {
-                                "seriesType": "BAR",
-                                "encode": {
-                                    "x": "risk_tier",
-                                    "y": "Connections"
-                                },
-                                "dataLabel": {}
+                                "seriesType": "TEXT",
+                                "label": " ",
+                                "field": "active_hosts",
+                                "metricTrendConfig": {
+                                    "metricFormat": "METRIC_FORMAT_NUMBER",
+                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
+                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
+                                }
                             }
                         ],
                         "xAxes": [
                             {
-                                "axisType": "CATEGORY",
-                                "displayName": "Risk Tier"
+                                "axisType": "VALUE"
                             }
                         ],
                         "yAxes": [
                             {
-                                "axisType": "CATEGORY",
-                                "displayName": "Connections"
+                                "axisType": "VALUE"
                             }
                         ],
                         "legends": [
                             {
-                                "top": 12,
                                 "legendOrient": "HORIZONTAL"
                             }
                         ],
-                        "seriesColumn": [
-                            "corporate_origin"
-                        ],
-                        "groupingType": "Grouped"
+                        "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "c623491a89378cba334231117aabf388f2e11d8102c47bd3078651bcb73bb3a5",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor",
-                        "risk"
-                    ]
-                },
-                {
-                    "name": "3dcc94e5-8c4d-486c-b831-184943d53d59",
-                    "displayName": "Outbound GenAI Outliers (Avg Bytes vs Duration)",
-                    "description": "Scatter plot of bytes sent vs connection duration per GenAI application, useful for spotting unusually large uploads or long-lived sessions.",
-                    "chartDatasource": {
-                        "dashboardQuery": "1daade60-f136-4e03-af06-d768ccd58f34",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "SCATTERPLOT",
-                                "encode": {
-                                    "x": "duration",
-                                    "y": "bytes_out"
-                                },
-                                "dataLabel": {}
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "CATEGORY",
-                                "displayName": "Duration"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "CATEGORY",
-                                "displayName": "Bytes Out (MB)"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "top": 12,
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "seriesColumn": [
-                            "app"
-                        ],
-                        "groupingType": "Grouped"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "c0c1b4c0b46eae62ada57e1b1afda256e0ee9be6e96ac055821b956d2053132e",
+                    "etag": "d4f8ae6caf07ffdeba9ccd8ec8e2d40afad51cb7680be2dd35ad045d0951b3a8",
                     "drillDownConfig": {},
                     "tokens": [
                         "risk",
@@ -356,11 +300,237 @@
                     ]
                 },
                 {
-                    "name": "e41eebe8-0eba-49b2-93fd-82377cafdb73",
+                    "name": "711c3634-feaf-419f-a533-bde5352af4ae",
+                    "displayName": "Total GenAI Connections",
+                    "description": "Total number of connections to known GenAI services within the selected time window.",
+                    "chartDatasource": {
+                        "dashboardQuery": "da9e5191-b504-4ccd-b441-d34f8e0314c2",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "TEXT",
+                                "label": " ",
+                                "field": "total_connections",
+                                "metricTrendConfig": {
+                                    "metricFormat": "METRIC_FORMAT_NUMBER",
+                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
+                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
+                                }
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "351803614bbe8f378aa1604e9f7aa48a181b15081b57cdeeb5db41ba16c16e9e",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "risk",
+                        "sensor"
+                    ]
+                },
+                {
+                    "name": "a04e8f94-637e-4a49-9295-eaf24f07c9ae",
+                    "displayName": "Usage by Network Segment",
+                    "description": "Maps internal /24 subnets to GenAI applications they connect to, revealing adoption patterns by network segment.",
+                    "chartDatasource": {
+                        "dashboardQuery": "196b62f6-ccce-4b95-bce8-e636b21229f9",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "SANKEY",
+                                "encode": {},
+                                "dataLabel": {},
+                                "sankeyLevels": [
+                                    {
+                                        "source": "segment",
+                                        "target": "app",
+                                        "value": "count"
+                                    }
+                                ]
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "5d7d98905f86a978066304a5ba0327fead3ae06d7c76b0cb7c0e597d3402cc2f",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor"
+                    ]
+                },
+                {
+                    "name": "2a8ddcfd-5f20-432f-8d96-a5dee6d46302",
+                    "displayName": "Unique GenAI Tools",
+                    "description": "Count of distinct GenAI application identifiers observed in network traffic.",
+                    "chartDatasource": {
+                        "dashboardQuery": "22a90175-c5f4-41de-a0c2-760aeaf4e002",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "TEXT",
+                                "label": " ",
+                                "field": "unique_tools",
+                                "metricTrendConfig": {
+                                    "metricFormat": "METRIC_FORMAT_NUMBER",
+                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
+                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
+                                }
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "bb73d6717cf859f309b9e48f07b764ea5b17f9bf03d3aae8e561cc0fb94835b1",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor",
+                        "risk"
+                    ]
+                },
+                {
+                    "name": "7683f5af-a5ea-48a7-b9d0-d86a84857082",
+                    "displayName": "GenAI Distribution",
+                    "description": "Pie chart showing the proportion of GenAI connections by application, filtered by risk tier.",
+                    "chartDatasource": {
+                        "dashboardQuery": "676064f1-bfcc-4953-9db5-03b3634c352f",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "PIE",
+                                "encode": {
+                                    "value": "count",
+                                    "itemName": "app"
+                                },
+                                "dataLabel": {
+                                    "show": true
+                                },
+                                "radius": [
+                                    "40%",
+                                    "70%"
+                                ],
+                                "itemStyle": {
+                                    "color": "b=>{var {map:c}=NV(this.theme);b=nme(b,wdf(this.form.controls.seriesConfig.getRawValue()),a);a=b.nextColorIndex;var d;return(d=\nc.get(b.color))!=null?d:b.color}"
+                                },
+                                "itemColors": {
+                                    "colors": [
+                                        {
+                                            "key": "ssh",
+                                            "value": {
+                                                "color": "#0c67df",
+                                                "label": "ssh"
+                                            }
+                                        }
+                                    ]
+                                }
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "top": 12,
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "88a499aa749aaf093f5cbf5a177d6f7a8a46c28426e4b2401f78fb1d0f8b8e6f",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "risk",
+                        "sensor"
+                    ]
+                },
+                {
+                    "name": "e9f153c2-d742-428c-8ede-d9462742d105",
+                    "displayName": "markdown",
+                    "visualization": {
+                        "markdown": {
+                            "content": "# AI Governance & Shadow AI Risk",
+                            "properties": {
+                                "backgroundColor": "#671440"
+                            }
+                        }
+                    },
+                    "tileType": "TILE_TYPE_MARKDOWN",
+                    "etag": "a9c7b7731ec619aecfa86604e21190db3d573c573246e2ca117927bcf3bb6891"
+                },
+                {
+                    "name": "70969a10-2d04-4c2c-9a3e-a4d93781a1b1",
                     "displayName": "Anomalous GenAI Activity Timeline",
                     "description": "Scatter plot correlating GenAI connection volume with anomaly scores from Corelight's app_id use case. Points with high item_score indicate statistically unusual activity for that application.",
                     "chartDatasource": {
-                        "dashboardQuery": "9e5d1e78-401f-4656-8ff4-87fc95bb6991",
+                        "dashboardQuery": "5005e243-eda5-4759-ad36-6d3f8715f1cd",
                         "dataSources": [
                             "UDM"
                         ]
@@ -400,7 +570,7 @@
                         "groupingType": "Grouped"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "38e780d24e0f78f5cfacaf957315c53c9251552d1c438b500cd3b1416abea312",
+                    "etag": "7261d0cc72ab46e44aaf514503865fed1d34e56c09796da37175e46375cbf2b4",
                     "drillDownConfig": {
                         "leftDrillDowns": [
                             {
@@ -410,7 +580,7 @@
                                     "newTab": true,
                                     "leftClickColumn": "display_entity",
                                     "query": {
-                                        "query": "re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\") = ${display_entity}",
+                                        "query": "about.application = ${app} AND principal.ip = ${orig_h} AND security_result.description = ${use_case_description}",
                                         "dialect": "YL2"
                                     }
                                 }
@@ -422,190 +592,11 @@
                     ]
                 },
                 {
-                    "name": "bc47af04-ad39-46c2-8efd-c2f26d49cd81",
-                    "displayName": "Top Internal Users (GenAI Connections)",
-                    "description": "Top internal host IPs ranked by number of connections to GenAI services, highlighting the heaviest users.",
-                    "chartDatasource": {
-                        "dashboardQuery": "b9cc5bf0-0cd6-4272-8741-12fefa203110",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "PIE",
-                                "encode": {
-                                    "value": "count",
-                                    "itemName": "ip"
-                                },
-                                "dataLabel": {
-                                    "show": true
-                                },
-                                "radius": [
-                                    "40%",
-                                    "70%"
-                                ],
-                                "itemStyle": {
-                                    "color": "b=>{var {map:c}=NV(this.theme);b=nme(b,wdf(this.form.controls.seriesConfig.getRawValue()),a);a=b.nextColorIndex;var d;return(d=\nc.get(b.color))!=null?d:b.color}"
-                                },
-                                "itemColors": {
-                                    "colors": [
-                                        {
-                                            "key": "10.50.21.9",
-                                            "value": {
-                                                "color": "#0c67df",
-                                                "label": "10.50.21.9"
-                                            }
-                                        }
-                                    ]
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "top": 12,
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "baa564d14f367e40ee6f460a04894b943800f915490153ceccd3285d0faec3fb",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor",
-                        "risk"
-                    ]
-                },
-                {
-                    "name": "be77328b-5b2c-4654-8e95-5a74340e5a70",
-                    "displayName": "Top GenAI Tools by Bytes Transferred",
-                    "description": "Stacked bar chart ranking GenAI applications by total bytes sent and received, identifying the highest-volume data transfer targets.",
-                    "chartDatasource": {
-                        "dashboardQuery": "c399e950-c929-4a63-bc9a-4b52a79f641d",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "columnDefs": [
-                            {
-                                "field": "app",
-                                "header": "app"
-                            },
-                            {
-                                "field": "bytes_sent",
-                                "header": "bytes sent (MB)"
-                            },
-                            {
-                                "field": "bytes_received",
-                                "header": "bytes received (MB)"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "e3ab71a7592441b58d18878b66b4e23cece3e108abe0921993e3530638c0900b",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "risk",
-                        "sensor"
-                    ]
-                },
-                {
-                    "name": "a3a1f263-caf1-472a-a2a7-646c7dd94000",
-                    "displayName": "Active Internal Hosts",
-                    "description": "Count of distinct internal source IPs communicating with GenAI services.",
-                    "chartDatasource": {
-                        "dashboardQuery": "c5e1c55a-9445-4ee7-8e8c-a1589b168ed4",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "TEXT",
-                                "label": " ",
-                                "field": "active_hosts",
-                                "metricTrendConfig": {
-                                    "metricFormat": "METRIC_FORMAT_NUMBER",
-                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
-                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "3fdc2d738b757e5c67d66a55a18b173f52ebbff49e11c9c6b1369fa636e1407c",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "risk",
-                        "sensor"
-                    ]
-                },
-                {
-                    "name": "90ecbb24-a38a-413a-a6e5-658ffa4b462f",
-                    "displayName": "markdown",
-                    "visualization": {
-                        "markdown": {
-                            "content": "# Shadow AI and Risk Anomalies",
-                            "properties": {
-                                "backgroundColor": "#671440"
-                            }
-                        }
-                    },
-                    "tileType": "TILE_TYPE_MARKDOWN",
-                    "etag": "8670f05d17d0cea5bad6ab4a51f7790782965f1a5218c87629b0a5e8709e664e"
-                },
-                {
-                    "name": "a450d647-13f8-4fc2-8f34-af0db5f89fdb",
+                    "name": "76d25dd7-756e-45c6-95f6-54a7d9adcd00",
                     "displayName": "GenAI Connections Over Time",
                     "description": "Stacked area chart showing connection volume over time broken down by GenAI application, revealing adoption trends and usage spikes.",
                     "chartDatasource": {
-                        "dashboardQuery": "d888e72c-87b3-4450-8a4d-81f771b5cf0f",
+                        "dashboardQuery": "96b1cb95-114d-477d-bcae-bccee7f72259",
                         "dataSources": [
                             "UDM"
                         ]
@@ -613,12 +604,17 @@
                     "visualization": {
                         "series": [
                             {
+                                "seriesName": "mqtt",
                                 "seriesType": "LINE",
                                 "encode": {
                                     "x": "time_bucket",
                                     "y": "count"
                                 },
-                                "dataLabel": {}
+                                "dataLabel": {},
+                                "itemStyle": {
+                                    "color": "#1a73e8"
+                                },
+                                "seriesUniqueValue": "mqtt"
                             }
                         ],
                         "xAxes": [
@@ -629,7 +625,7 @@
                         ],
                         "yAxes": [
                             {
-                                "axisType": "CATEGORY",
+                                "axisType": "VALUE",
                                 "displayName": "Count"
                             }
                         ],
@@ -645,7 +641,7 @@
                         "groupingType": "Grouped"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "6f1c9676f83e668c860e9b72e17da810826971b65026d61ee8224c19ede56be6",
+                    "etag": "f777e0ac15dbc9a8afec07165cc0365062bcacaf09acb0a79f521d9c7e44d6b1",
                     "drillDownConfig": {
                         "leftDrillDowns": [
                             {
@@ -655,7 +651,7 @@
                                     "newTab": true,
                                     "leftClickColumn": "display_entity",
                                     "query": {
-                                        "query": "re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\") = ${display_entity}",
+                                        "query": "about.application = ${app}",
                                         "dialect": "YL2"
                                     }
                                 }
@@ -668,25 +664,11 @@
                     ]
                 },
                 {
-                    "name": "bae40a8e-ec3b-4b10-9167-0830f50c0d90",
-                    "displayName": "markdown",
-                    "visualization": {
-                        "markdown": {
-                            "content": "# AI Governance & Shadow AI Risk",
-                            "properties": {
-                                "backgroundColor": "#671440"
-                            }
-                        }
-                    },
-                    "tileType": "TILE_TYPE_MARKDOWN",
-                    "etag": "60b079ded14a65aa02bef877f772e12bd682505bf9aa427a2b8db689d535837e"
-                },
-                {
-                    "name": "8d1fc075-e5da-4b73-afeb-d7f0b72e3403",
+                    "name": "6102ed51-df39-40ef-84c6-82e0ef58690c",
                     "displayName": "Shadow AI Stack Rank",
                     "description": "Detailed table of GenAI usage ranked by risk tier and bytes sent. Shows source, destination, protocol, and volume for each application and internal host pair.",
                     "chartDatasource": {
-                        "dashboardQuery": "5ba63d82-621e-4b07-950a-47e338cccd21",
+                        "dashboardQuery": "548465a4-e197-4a24-9ccc-8b3ca5c02649",
                         "dataSources": [
                             "UDM"
                         ]
@@ -764,7 +746,7 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "0e779d08642121bd74d9d2ed7374b018ff83b977cdb9cd6134ace6bf9f47ced4",
+                    "etag": "a5d842362707500dc386dd2777d1408704d61154e4e0ef2f8a18d2bcec204fe3",
                     "drillDownConfig": {},
                     "tokens": [
                         "sensor",
@@ -772,156 +754,11 @@
                     ]
                 },
                 {
-                    "name": "cf375985-0b85-43a0-b151-5198f87e2427",
-                    "displayName": "Total GenAI Connections",
-                    "description": "Total number of connections to known GenAI services within the selected time window.",
+                    "name": "5e1ff869-2775-4d07-9930-ded27a67b7af",
+                    "displayName": "Top Internal Users (GenAI Connections)",
+                    "description": "Top internal host IPs ranked by number of connections to GenAI services, highlighting the heaviest users.",
                     "chartDatasource": {
-                        "dashboardQuery": "d18be7aa-507e-4963-8f18-0f31b846e591",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "TEXT",
-                                "label": " ",
-                                "field": "total_connections",
-                                "metricTrendConfig": {
-                                    "metricFormat": "METRIC_FORMAT_NUMBER",
-                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
-                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "32f153b011d9f1f76841b3f6e60de7ec5368bf40b93ede9556b8978621148434",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "risk",
-                        "sensor"
-                    ]
-                },
-                {
-                    "name": "488ba32c-2ad2-4818-a2d4-0e4827d63338",
-                    "displayName": "Usage by Network Segment",
-                    "description": "Maps internal /24 subnets to GenAI applications they connect to, revealing adoption patterns by network segment.",
-                    "chartDatasource": {
-                        "dashboardQuery": "7a639bba-4a38-46b3-8159-8d73e7f4de96",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "SANKEY",
-                                "encode": {},
-                                "dataLabel": {},
-                                "sankeyLevels": [
-                                    {
-                                        "source": "segment",
-                                        "target": "app",
-                                        "value": "count"
-                                    }
-                                ]
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "955349d43e8a817005bf6986920db68dc77499d7c385669637832e73369202c1",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor"
-                    ]
-                },
-                {
-                    "name": "a7aeb436-6218-446c-9f63-6e04d76a2f0c",
-                    "displayName": "Unique GenAI Tools",
-                    "description": "Count of distinct GenAI application identifiers observed in network traffic.",
-                    "chartDatasource": {
-                        "dashboardQuery": "ac6419cc-f171-46e4-b6fb-60f5e1238b3b",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "TEXT",
-                                "label": " ",
-                                "field": "unique_tools",
-                                "metricTrendConfig": {
-                                    "metricFormat": "METRIC_FORMAT_NUMBER",
-                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
-                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "80604a57dc285d137962359a600a385528a1cf901107019af363e7557e9e6923",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor",
-                        "risk"
-                    ]
-                },
-                {
-                    "name": "5d448c48-3860-4bb9-864a-1cd9710d8640",
-                    "displayName": "GenAI Distribution",
-                    "description": "Pie chart showing the proportion of GenAI connections by application, filtered by risk tier.",
-                    "chartDatasource": {
-                        "dashboardQuery": "4bdd672d-5fea-4096-a255-921fad2e5205",
+                        "dashboardQuery": "257c1936-421e-4b3c-a834-bc0358e5174e",
                         "dataSources": [
                             "UDM"
                         ]
@@ -932,7 +769,7 @@
                                 "seriesType": "PIE",
                                 "encode": {
                                     "value": "count",
-                                    "itemName": "app"
+                                    "itemName": "ip"
                                 },
                                 "dataLabel": {
                                     "show": true
@@ -947,10 +784,10 @@
                                 "itemColors": {
                                     "colors": [
                                         {
-                                            "key": "ssh",
+                                            "key": "10.50.21.9",
                                             "value": {
                                                 "color": "#0c67df",
-                                                "label": "ssh"
+                                                "label": "10.50.21.9"
                                             }
                                         }
                                     ]
@@ -976,65 +813,185 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "b60f1b41276170f32071f41d1c523251f46513d9d83d60cebb01314d441761ef",
+                    "etag": "7b4a5a0b2c723a8a20c3f4a0774d61f1cf81599a56a4f70b6775baf20d2aad21",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor",
+                        "risk"
+                    ]
+                },
+                {
+                    "name": "ce53a8f2-efd0-45d4-9687-646ef94824cc",
+                    "displayName": "Top GenAI Tools by Bytes Transferred",
+                    "description": "Stacked bar chart ranking GenAI applications by total bytes sent and received, identifying the highest-volume data transfer targets.",
+                    "chartDatasource": {
+                        "dashboardQuery": "c2e21b52-a1f6-4843-ac48-2be5e8439145",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "columnDefs": [
+                            {
+                                "field": "app",
+                                "header": "app"
+                            },
+                            {
+                                "field": "bytes_sent",
+                                "header": "bytes sent (MB)"
+                            },
+                            {
+                                "field": "bytes_received",
+                                "header": "bytes received (MB)"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "da72232134be6e81aac233f565037ae87c3d3e77f7a6ee034945e6641e03142e",
                     "drillDownConfig": {},
                     "tokens": [
                         "risk",
                         "sensor"
                     ]
+                },
+                {
+                    "name": "f8e6e42b-96c6-4eb9-99e9-01c92ae6d68d",
+                    "displayName": "markdown",
+                    "visualization": {
+                        "markdown": {
+                            "content": "# Shadow AI and Risk Anomalies",
+                            "properties": {
+                                "backgroundColor": "#671440"
+                            }
+                        }
+                    },
+                    "tileType": "TILE_TYPE_MARKDOWN",
+                    "etag": "d8ff6d9777c209cb8beaf29aa5729aa88a6b530a5755c0500374e82581ae78df"
+                },
+                {
+                    "name": "e27239cc-70af-499e-bb66-adba297c0894",
+                    "displayName": "Outbound GenAI Outliers (Avg Bytes vs Duration)",
+                    "description": "Scatter plot of bytes sent vs connection duration per GenAI application, useful for spotting unusually large uploads or long-lived sessions.",
+                    "chartDatasource": {
+                        "dashboardQuery": "24e4b547-45b1-46f4-a11b-960f2ce46460",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "SCATTERPLOT",
+                                "encode": {
+                                    "x": "duration",
+                                    "y": "bytes_out"
+                                },
+                                "dataLabel": {}
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "CATEGORY",
+                                "displayName": "Duration"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "CATEGORY",
+                                "displayName": "Bytes Out (MB)"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "top": 12,
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "seriesColumn": [
+                            "app"
+                        ],
+                        "groupingType": "Grouped"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "1a1275d682e9f555f3f8036c85ca94e260ebd2232a8e4f827c456fb19e676288",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "risk",
+                        "sensor"
+                    ]
+                },
+                {
+                    "name": "8ba2657d-59f4-480c-b292-49e879d220e3",
+                    "displayName": "Vendor Risk by Corporate Origin",
+                    "description": "Stacked bar chart showing connection volume grouped by risk tier and corporate origin category.",
+                    "chartDatasource": {
+                        "dashboardQuery": "860a3632-cced-4039-8595-2dbeabcb8d72",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "BAR",
+                                "encode": {
+                                    "x": "risk_tier",
+                                    "y": "Connections"
+                                },
+                                "dataLabel": {}
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "CATEGORY",
+                                "displayName": "Risk Tier"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "CATEGORY",
+                                "displayName": "Connections"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "top": 12,
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "seriesColumn": [
+                            "corporate_origin"
+                        ],
+                        "groupingType": "Grouped"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "39c6c3e520529533f0b637f865685300306105d62e8e63717e15c22753fc3991",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor",
+                        "risk"
+                    ]
                 }
             ],
             "dashboardQueries": [
                 {
-                    "name": "5ba63d82-621e-4b07-950a-47e338cccd21",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$corporate_origin = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun)$`), \"Chinese AI Providers\", if(re.regex(about.application, `^(openrouter|litellm|braintrust|portkey|helicone)$`), \"AI Proxy/Aggregators\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q)$`), \"AI Coding Assistants\", if(re.regex(about.application, `^(crewai|zapier-ai)$`), \"AI Agents\", if(re.regex(about.application, `^(mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai)$`), \"Commercial LLM APIs\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai)$`), \"Meeting/Productivity\", if(re.regex(about.application, `^(chatgpt|google-gemini|claude|anthropic|openai)$`), \"Major Commercial AI\", if(re.regex(about.application, `^(midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio)$`), \"AI Image/Video/Audio\", if(re.regex(about.application, `^(microsoft-copilot|you-ai|phind|character-ai|kagi)$`), \"AI Search/Assistants\", if(re.regex(about.application, `^(nvidia-ngc|gpt4all)$`), \"Model Hubs\", if(re.regex(about.application, `^(langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"ML Platforms/Vector DBs\", if(re.regex(about.application, `^(scale-ai|datarobot|adobe-firefly|poe|leonardo-ai)$`), \"Enterprise AI\", if(re.regex(about.application, `^(lakera|arthur-ai)$`), \"AI Security/Guardrails\", \"Other AI\")))))))))))))\r\n$risk_tier = /$risk$/ nocase\r\n$transport = strings.concat(if(network.ip_protocol = \"ICMP\" AND re.regex(principal.ip, `.*:.*`), \"ICMP6\", if(network.ip_protocol = \"EIGRP\", \"EIGRP\", if(network.ip_protocol = \"ESP\", \"ESP\",  if(network.ip_protocol = \"ETHERIP\", \"ETHERIP\", if(network.ip_protocol = \"GRE\", \"GRE\", if(network.ip_protocol = \"ICMP\", \"ICMP\", if(network.ip_protocol = \"ICMP6\", \"ICMP6\",  if(network.ip_protocol = \"IGMP\", \"IGMP\", if(network.ip_protocol = \"IP6IN4\", \"IP6IN4\", if(network.ip_protocol = \"PIM\", \"PIM\", if(network.ip_protocol = \"SCTP\", \"SCTP\", if(network.ip_protocol = \"TCP\", \"TCP\",  if(network.ip_protocol = \"UDP\", \"UDP\", if(network.ip_protocol = \"VRRP\", \"VRRP\", \"Unknown IP Protocol\")))))))))))))), \"/\", cast.as_string(target.port))\r\n$app = about.application\r\n$ip = principal.ip\r\nmatch:\r\n    $app, $risk_tier, $corporate_origin, $ip\r\noutcome:\r\n    $total_bytes_sent = math.round(sum(network.sent_bytes)/1073741824, 2)\r\n    $total_bytes_recv = math.round(sum(network.received_bytes)/1073741824, 2)\r\n    $total_duration = math.round(sum(network.session_duration.seconds)/1000, 2)\r\n    $destinations = array_distinct(target.ip)\r\n    $dest_country = array_distinct(target.ip_geo_artifact.location.country_or_region)\r\n    $directionality = array_distinct(additional.fields[\"direction\"])\r\n    $transport_str = array_distinct($transport)\r\n    $service = array_distinct(network.application_protocol)\r\n    $distinct_connections = count_distinct(metadata.ingestion_labels[\"uid\"])\r\nlimit:\r\n    100",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "3c253c08b07896ffbcdabcac901df082951e005f0f4aa5825b06644c5de6017c",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "d18be7aa-507e-4963-8f18-0f31b846e591",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$risk_tier = /$risk$/ nocase\r\noutcome:\r\n    $total_connections = count(metadata.ingestion_labels[\"uid\"])",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "9b2e6bdb552071127d3ff9b7bffd4884453724dcab885ab9dc973a11cc86d61d",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "7a639bba-4a38-46b3-8159-8d73e7f4de96",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$segment = re.replace(principal.ip, `\\.[0-9]{1,3}$`, \".0/24\")\r\n$app = about.application\r\nmatch:\r\n    $segment, $app\r\noutcome:\r\n    $count = count(metadata.ingestion_labels[\"uid\"])\r\norder:\r\n    $count desc\r\nlimit:\r\n    50",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "30"
-                        }
-                    },
-                    "etag": "598b66970bf7a0dddc95e538d9c6cec5b908aec2c627b019aee65b206d5fe605",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "c399e950-c929-4a63-bc9a-4b52a79f641d",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$risk_tier = /$risk$/ nocase\r\n$app = about.application\r\nmatch:\r\n  $app\r\noutcome:\r\n  $bytes_sent = math.round(sum(network.sent_bytes)/1048576, 2)\r\n  $bytes_received = math.round(sum(network.received_bytes)/1048576, 2)\r\norder:\r\n  $bytes_sent desc",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "5da49a8e09ae6ee46f8090688cd489636417dc3399276c9413ab642097290a7d",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "c5e1c55a-9445-4ee7-8e8c-a1589b168ed4",
+                    "name": "8972087f-ed95-449c-8fe2-ee880b40ba60",
                     "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$risk_tier = /$risk$/ nocase\r\nabout.labels[\"local_orig\"] = \"true\"\r\noutcome:\r\n    $active_hosts = count_distinct(principal.ip)",
                     "input": {
                         "relativeTime": {
@@ -1042,11 +999,11 @@
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "c066d60ade08336cc619d0d747e73d81af36a58052bf2985f72df988d0046667",
+                    "etag": "3f16264899f4a903bdd02d07f9804e5838e773f1dda657d4ce91bddc8e409d30",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "4bdd672d-5fea-4096-a255-921fad2e5205",
+                    "name": "676064f1-bfcc-4953-9db5-03b3634c352f",
                     "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$risk_tier = /$risk$/ nocase\r\n$app = about.application\r\nmatch:\r\n    $app\r\noutcome:\r\n    $count = count(metadata.ingestion_labels[\"uid\"])\r\norder:\r\n    $count desc",
                     "input": {
                         "relativeTime": {
@@ -1054,11 +1011,11 @@
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "7ef97cfea781464e4df104fafb0b80448b62ebee9ea396660c01bd1135ba886d",
+                    "etag": "c351cf518475536bce4930a86216c69d0760e4f24c80b9b09e9bf5fd127414d0",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "162fa695-8799-43b2-b772-d6c938f99adb",
+                    "name": "860a3632-cced-4039-8595-2dbeabcb8d72",
                     "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$corporate_origin = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun)$`), \"Chinese AI Providers\", if(re.regex(about.application, `^(openrouter|litellm|braintrust|portkey|helicone)$`), \"AI Proxy/Aggregators\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q)$`), \"AI Coding Assistants\", if(re.regex(about.application, `^(crewai|zapier-ai)$`), \"AI Agents\", if(re.regex(about.application, `^(mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai)$`), \"Commercial LLM APIs\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai)$`), \"Meeting/Productivity\", if(re.regex(about.application, `^(chatgpt|google-gemini|claude|anthropic|openai)$`), \"Major Commercial AI\", if(re.regex(about.application, `^(midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio)$`), \"AI Image/Video/Audio\", if(re.regex(about.application, `^(microsoft-copilot|you-ai|phind|character-ai|kagi)$`), \"AI Search/Assistants\", if(re.regex(about.application, `^(nvidia-ngc|gpt4all)$`), \"Model Hubs\", if(re.regex(about.application, `^(langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"ML Platforms/Vector DBs\", if(re.regex(about.application, `^(scale-ai|datarobot|adobe-firefly|poe|leonardo-ai)$`), \"Enterprise AI\", if(re.regex(about.application, `^(lakera|arthur-ai)$`), \"AI Security/Guardrails\", \"Other AI\")))))))))))))\r\n$risk_tier = /$risk$/ nocase\r\nmatch:\r\n    $risk_tier, $corporate_origin\r\noutcome:\r\n    $Connections = count(metadata.ingestion_labels[\"uid\"])",
                     "input": {
                         "relativeTime": {
@@ -1066,35 +1023,11 @@
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "9b57f7450fc938f313c180e2029fa3810db448b56b558b53b502fea2cd1e7847",
+                    "etag": "57bb7dc8c91b407407d9d80f6f651858823e4b70ed464d1e952467bef58bb24f",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "1daade60-f136-4e03-af06-d768ccd58f34",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$risk_tier = /$risk$/ nocase\r\n$app = about.application\r\n$duration = strings.concat(network.session_duration.seconds, \".\", math.round(network.session_duration.nanos/10000000, 0))\r\nmatch:\r\n    $app, $duration\r\noutcome:\r\n    $bytes_out = math.round(sum(network.sent_bytes)/1048576, 2)\r\n    $duration_int = max(network.session_duration.seconds + network.session_duration.nanos/1000000000)\r\norder:\r\n    $duration_int, $bytes_out asc\r\nlimit:\r\n    10000",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "916968b507518ade47fb599112e478745e34b5a03934350743b1f157767b8d5c",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "9e5d1e78-401f-4656-8ff4-87fc95bb6991",
-                    "query": "$conn.metadata.vendor_name = \"Corelight\"\r\n$conn.metadata.product_event_type = \"conn\" OR $conn.metadata.product_event_type = \"conn_red\" OR $conn.metadata.product_event_type = \"conn_agg\"\r\n$conn.observer.hostname = /$sensor$/ nocase\r\n$conn.about.application in %corelight_ai_apps\r\n$conn.metadata.ingestion_labels[\"uid\"] = $uid\r\n\r\n$anomaly.metadata.vendor_name = \"Corelight\"\r\n$anomaly.metadata.product_event_type = \"anomaly\"\r\n$anomaly.observer.hostname = /$sensor$/ nocase\r\n$anomaly.network.session_id = $uid\r\n$score = cast.as_int(cast.as_float($anomaly.security_result.detection_fields[\"item_score\"])*100)\r\nmatch:\r\n    $uid\r\noutcome:\r\n    $app = array_distinct($conn.about.application)\r\n    $total_bytes_kb = array_distinct(math.round(($conn.network.sent_bytes + $conn.network.received_bytes)/1024, 2))\r\n    $item_score = max($score/100)\r\n    $use_case_description = array_distinct($anomaly.security_result.description)\r\n    $orig_h = array_distinct($conn.principal.ip)\r\n    $event_time = array_distinct(timestamp.get_timestamp($conn.metadata.event_timestamp.seconds))\r\n    $time = max($conn.metadata.event_timestamp.seconds)\r\norder:\r\n    $time, $item_score asc\r\nlimit:\r\n    10000",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "500f4e500dfdf9edf41e1dc5fb126013b88ab2de921d9da7215d0a9ecb0b453a",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "ac6419cc-f171-46e4-b6fb-60f5e1238b3b",
+                    "name": "22a90175-c5f4-41de-a0c2-760aeaf4e002",
                     "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$risk_tier = /$risk$/ nocase\r\noutcome:\r\n    $unique_tools = count_distinct(about.application)",
                     "input": {
                         "relativeTime": {
@@ -1102,23 +1035,47 @@
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "2aeda282ef0d27f029694fda2507238ff101ea3f7d58619077e49ffcca661b09",
+                    "etag": "33677bf4d8626bc831964d779051b8104ebc171badf9d419a46bb60980d297eb",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "b9cc5bf0-0cd6-4272-8741-12fefa203110",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$risk_tier = /$risk$/ nocase\r\nabout.labels[\"local_orig\"] = \"true\"\r\n$ip = principal.ip\r\nmatch:\r\n    $ip\r\noutcome:\r\n    $count = count(metadata.ingestion_labels[\"uid\"])\r\norder:\r\n    $count desc\r\nlimit:\r\n    25",
+                    "name": "da9e5191-b504-4ccd-b441-d34f8e0314c2",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$risk_tier = /$risk$/ nocase\r\noutcome:\r\n    $total_connections = count(metadata.ingestion_labels[\"uid\"])",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "860914aa09079d75456c4a7b6092fb495c564955c9272bbbcaef779dfdcd4a32",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "5005e243-eda5-4759-ad36-6d3f8715f1cd",
+                    "query": "$conn.metadata.vendor_name = \"Corelight\"\r\n$conn.metadata.product_event_type = \"conn\" OR $conn.metadata.product_event_type = \"conn_red\" OR $conn.metadata.product_event_type = \"conn_agg\"\r\n$conn.observer.hostname = /$sensor$/ nocase\r\n$conn.about.application in %corelight_ai_apps\r\n$conn.metadata.ingestion_labels[\"uid\"] = $uid\r\n\r\n$anomaly.metadata.vendor_name = \"Corelight\"\r\n$anomaly.metadata.product_event_type = \"anomaly\"\r\n$anomaly.observer.hostname = /$sensor$/ nocase\r\n$anomaly.network.session_id = $uid\r\n$score = cast.as_int(cast.as_float($anomaly.security_result.detection_fields[\"item_score\"])*100)\r\nmatch:\r\n    $uid\r\noutcome:\r\n    $app = array_distinct($conn.about.application)\r\n    $total_bytes_kb = array_distinct(math.round(($conn.network.sent_bytes + $conn.network.received_bytes)/1024, 2))\r\n    $item_score = max($score/100)\r\n    $use_case_description = array_distinct($anomaly.security_result.description)\r\n    $orig_h = array_distinct($conn.principal.ip)\r\n    $event_time = array_distinct(timestamp.get_timestamp($conn.metadata.event_timestamp.seconds))\r\n    $time = max($conn.metadata.event_timestamp.seconds)\r\norder:\r\n    $time, $item_score asc\r\nlimit:\r\n    10000",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "cfb967821992306a2c10e8352bfdfefb200d9189b5b71a774dc91a03d004749c",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "196b62f6-ccce-4b95-bce8-e636b21229f9",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$segment = re.replace(principal.ip, `\\.[0-9]{1,3}$`, \".0/24\")\r\n$app = about.application\r\nmatch:\r\n    $segment, $app\r\noutcome:\r\n    $count = count(metadata.ingestion_labels[\"uid\"])\r\norder:\r\n    $count desc\r\nlimit:\r\n    50",
                     "input": {
                         "relativeTime": {
                             "timeUnit": "DAY",
                             "startTimeVal": "30"
                         }
                     },
-                    "etag": "43c501e1dd805077fbdbeb20f1e1b37b026f74dd657f8929fa679be807bf4e89",
+                    "etag": "a62daa9849baddc1109f7b6edeea6182d280a69911bc176613ea3b120673c978",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "d888e72c-87b3-4450-8a4d-81f771b5cf0f",
+                    "name": "96b1cb95-114d-477d-bcae-bccee7f72259",
                     "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$risk_tier = /$risk$/ nocase\r\n$time_bucket = timestamp.get_timestamp(metadata.event_timestamp.seconds, \"%Y-%m-%d %H:00:00\", \"UTC\")\r\n$app = about.application\r\nmatch:\r\n    $time_bucket, $app\r\noutcome:\r\n    $count = count(metadata.ingestion_labels[\"uid\"])\r\norder:\r\n    $time_bucket, $count asc",
                     "input": {
                         "relativeTime": {
@@ -1126,7 +1083,55 @@
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "94713c8da9b03936bf4e9c1f0df71a4dd017b783608da126e87b5b23d8a21daf",
+                    "etag": "01cfa19a284be2a8c463a56741564ee25675714807043fef2a3176f55c145a2c",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "548465a4-e197-4a24-9ccc-8b3ca5c02649",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$corporate_origin = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun)$`), \"Chinese AI Providers\", if(re.regex(about.application, `^(openrouter|litellm|braintrust|portkey|helicone)$`), \"AI Proxy/Aggregators\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q)$`), \"AI Coding Assistants\", if(re.regex(about.application, `^(crewai|zapier-ai)$`), \"AI Agents\", if(re.regex(about.application, `^(mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai)$`), \"Commercial LLM APIs\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai)$`), \"Meeting/Productivity\", if(re.regex(about.application, `^(chatgpt|google-gemini|claude|anthropic|openai)$`), \"Major Commercial AI\", if(re.regex(about.application, `^(midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio)$`), \"AI Image/Video/Audio\", if(re.regex(about.application, `^(microsoft-copilot|you-ai|phind|character-ai|kagi)$`), \"AI Search/Assistants\", if(re.regex(about.application, `^(nvidia-ngc|gpt4all)$`), \"Model Hubs\", if(re.regex(about.application, `^(langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"ML Platforms/Vector DBs\", if(re.regex(about.application, `^(scale-ai|datarobot|adobe-firefly|poe|leonardo-ai)$`), \"Enterprise AI\", if(re.regex(about.application, `^(lakera|arthur-ai)$`), \"AI Security/Guardrails\", \"Other AI\")))))))))))))\r\n$risk_tier = /$risk$/ nocase\r\n$transport = strings.concat(if(network.ip_protocol = \"ICMP\" AND re.regex(principal.ip, `.*:.*`), \"ICMP6\", if(network.ip_protocol = \"EIGRP\", \"EIGRP\", if(network.ip_protocol = \"ESP\", \"ESP\",  if(network.ip_protocol = \"ETHERIP\", \"ETHERIP\", if(network.ip_protocol = \"GRE\", \"GRE\", if(network.ip_protocol = \"ICMP\", \"ICMP\", if(network.ip_protocol = \"ICMP6\", \"ICMP6\",  if(network.ip_protocol = \"IGMP\", \"IGMP\", if(network.ip_protocol = \"IP6IN4\", \"IP6IN4\", if(network.ip_protocol = \"PIM\", \"PIM\", if(network.ip_protocol = \"SCTP\", \"SCTP\", if(network.ip_protocol = \"TCP\", \"TCP\",  if(network.ip_protocol = \"UDP\", \"UDP\", if(network.ip_protocol = \"VRRP\", \"VRRP\", \"Unknown IP Protocol\")))))))))))))), \"/\", cast.as_string(target.port))\r\n$app = about.application\r\n$ip = principal.ip\r\nmatch:\r\n    $app, $risk_tier, $corporate_origin, $ip\r\noutcome:\r\n    $total_bytes_sent = math.round(sum(network.sent_bytes)/1073741824, 2)\r\n    $total_bytes_recv = math.round(sum(network.received_bytes)/1073741824, 2)\r\n    $total_duration = math.round(sum(network.session_duration.seconds), 2)\r\n    $destinations = array_distinct(target.ip)\r\n    $dest_country = array_distinct(target.ip_geo_artifact.location.country_or_region)\r\n    $directionality = array_distinct(additional.fields[\"direction\"])\r\n    $transport_str = array_distinct($transport)\r\n    $service = array_distinct(network.application_protocol)\r\n    $distinct_connections = count_distinct(metadata.ingestion_labels[\"uid\"])\r\nlimit:\r\n    100",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "51dddafc3e217bc2b4636d6c57b26e811564162786ce2f0fe173c21b9f129fa0",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "257c1936-421e-4b3c-a834-bc0358e5174e",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$risk_tier = /$risk$/ nocase\r\nabout.labels[\"local_orig\"] = \"true\"\r\n$ip = principal.ip\r\nmatch:\r\n    $ip\r\noutcome:\r\n    $count = count(metadata.ingestion_labels[\"uid\"])\r\norder:\r\n    $count desc\r\nlimit:\r\n    25",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "30"
+                        }
+                    },
+                    "etag": "6953b572fa9f83e2153e4e92c0709799f02650ff4e5e71d4a5a85caa6e6cb717",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "c2e21b52-a1f6-4843-ac48-2be5e8439145",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$risk_tier = /$risk$/ nocase\r\n$app = about.application\r\nmatch:\r\n  $app\r\noutcome:\r\n  $bytes_sent = math.round(sum(network.sent_bytes)/1048576, 2)\r\n  $bytes_received = math.round(sum(network.received_bytes)/1048576, 2)\r\norder:\r\n  $bytes_sent desc",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "b0d797af9fa444eec30f7b35cb1c4fea8bc7e05c9e5cf06632415afa3a8155b6",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "24e4b547-45b1-46f4-a11b-960f2ce46460",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"conn\" OR metadata.product_event_type = \"conn_red\" OR metadata.product_event_type = \"conn_agg\"\r\nobserver.hostname = /$sensor$/ nocase\r\nabout.application in %corelight_ai_apps\r\n$risk_tier = if(re.regex(about.application, `^(moonshot|zhipu-ai|alibaba-qwen|baidu-ernie|bytedance-doubao|minimax|01ai-yi|sensetime|iflytek-spark|baichuan-ai|stepfun|openrouter|litellm|braintrust|portkey|helicone)$`), \"High\", if(re.regex(about.application, `^(github-copilot|codeium|tabnine|sourcegraph-cody|amazon-q|crewai|zapier-ai|mistral|cohere|deepseek|groq|together-ai|fireworks-ai|replicate|ai21|inflection-pi|lepton-ai|octoai|meta-ai|deepl|forefront-ai|adept-ai|chatgpt|google-gemini|claude|anthropic|openai|midjourney|stability-ai|runwayml|elevenlabs|pika|synthesia|suno|udio|langsmith|pinecone|chroma|wandb|baseten|modal|weaviate)$`), \"Medium\", if(re.regex(about.application, `^(otter-ai|fireflies-ai|notion-ai|krisp|tldv|fathom|read-ai|mem-ai|microsoft-copilot|you-ai|phind|character-ai|kagi|nvidia-ngc|gpt4all|scale-ai|datarobot|adobe-firefly|poe|leonardo-ai|lakera|arthur-ai)$`), \"Low\", \"Unknown\")))\r\n$risk_tier = /$risk$/ nocase\r\n$app = about.application\r\n$duration = math.round(network.session_duration.seconds + network.session_duration.nanos/1000000000, 2)\r\nmatch:\r\n    $app, $duration\r\noutcome:\r\n    $bytes_out = math.round(sum(network.sent_bytes)/1048576, 2)\r\norder:\r\n    $duration, $bytes_out asc\r\nlimit:\r\n    10000",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "3ad2c3a3dfb4fe0ab149e63a9bedd650bd7e523dcd635e2c719d9b23b82cf78f",
                     "dialect": "YL2"
                 }
             ]
