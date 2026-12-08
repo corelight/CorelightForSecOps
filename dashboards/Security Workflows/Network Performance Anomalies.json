@@ -2,7 +2,7 @@
     "dashboards": [
         {
             "dashboard": {
-                "name": "b7225e3f-cab9-4ca5-acb8-ab44967f4842",
+                "name": "0fc4e7fd-9b0d-4a56-9af0-33ef616956f8",
                 "displayName": "Corelight → Security Workflows → Network Performance Anomalies",
                 "definition": {
                     "filters": [
@@ -20,26 +20,26 @@
                             ],
                             "displayName": "Global Time Filter",
                             "chartIds": [
-                                "5e6b6f94-ec9b-4844-bcf4-263798a45edd",
-                                "daaaa949-e85c-49c8-9de0-ed5ac0cdf330",
-                                "a5205b6b-9aec-4551-bd5e-5ef228f0f75d",
-                                "52b156a3-27d3-4f36-adae-76e4260991f8",
-                                "8305a010-762d-448c-8251-fa9de861c6c2",
-                                "315da239-e5c9-4d42-bb25-e71012734917",
-                                "11386490-37ab-4fa1-b1c2-855101faa9cd",
-                                "10bc9ef1-bc70-48ae-9477-e78544608bf3",
-                                "331fa472-1913-4a35-b3a0-a21f72e4f49e",
-                                "67a3a9b0-d53b-43bb-8995-9bae946d5a47",
-                                "c5da81f3-2fc9-4733-a72b-4be7addc1797",
-                                "b3278edb-e633-4e22-a68e-0405f3ca4ec4",
-                                "1478a302-15c7-4b25-9572-2a42a8e38f85",
-                                "f0e87453-87c7-4615-9d3d-29bbe0b43cd2",
-                                "68c8052f-da89-4cd5-944a-7ca22fd19438",
-                                "c24131ca-8b99-40b1-9fa0-8aa4feec614f",
-                                "7a3f9cc8-317f-4859-b023-02a836a45dd4",
-                                "cfacc3da-d995-47a2-82fe-7d9350223ea5",
-                                "5d306448-666f-45dc-b245-0f2f304d6d48",
-                                "2b2a335a-2602-4fbe-a298-07d7edc42eed"
+                                "94b9c8d5-3d29-4acb-bdfd-e4a2b55d5212",
+                                "db5b9466-fd9b-4c58-9582-41fb5f3e7f4c",
+                                "4d843298-a34e-4add-87fd-f9a2babcf49a",
+                                "a329bcb6-4467-4686-b6a7-16c474c6a1c5",
+                                "cf1e2dca-d835-4017-80f2-f68d8325644a",
+                                "e523af53-6db5-4ef7-b59f-9521eb8e2a22",
+                                "3298fa44-3fa4-48f9-a5dd-e395aeabf4f5",
+                                "077287fb-5285-4604-a21f-a05e154f4f3e",
+                                "30dfd2d6-bae2-4edd-a457-c893a1b0af49",
+                                "af42e3b4-af3e-4cc7-88f9-fcdd6a8a21c9",
+                                "05841301-d9a1-4360-9e03-a31812eff166",
+                                "7747aedc-4bc3-4bb4-b75c-679bea9c3ef9",
+                                "10c027b8-14f1-4a16-acb8-36365f65ad85",
+                                "adbb7dcb-e28e-40f0-8180-ebb4c99536fe",
+                                "7cbcdeab-2c5f-4997-8ea9-bf2a8075e92f",
+                                "68e2377d-6b54-4c2c-aa06-fc2ee70f1408",
+                                "3844c3c7-0ce1-452d-ac8d-cf6b8fae0c23",
+                                "9913ac03-9b95-47db-9dd6-5b1e37be756b",
+                                "44b0fed0-fc24-4043-8323-428af0443af8",
+                                "be223359-0071-43e2-897b-f6eebf953f5a"
                             ],
                             "isStandardTimeRangeFilter": true,
                             "isStandardTimeRangeFilterEnabled": true
@@ -91,7 +91,7 @@
                     ],
                     "charts": [
                         {
-                            "dashboardChart": "5e6b6f94-ec9b-4844-bcf4-263798a45edd",
+                            "dashboardChart": "94b9c8d5-3d29-4acb-bdfd-e4a2b55d5212",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 32,
@@ -103,7 +103,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "a5205b6b-9aec-4551-bd5e-5ef228f0f75d",
+                            "dashboardChart": "4d843298-a34e-4add-87fd-f9a2babcf49a",
                             "chartLayout": {
                                 "startX": 64,
                                 "spanX": 32,
@@ -115,7 +115,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "52b156a3-27d3-4f36-adae-76e4260991f8",
+                            "dashboardChart": "a329bcb6-4467-4686-b6a7-16c474c6a1c5",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 57,
@@ -127,7 +127,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "315da239-e5c9-4d42-bb25-e71012734917",
+                            "dashboardChart": "e523af53-6db5-4ef7-b59f-9521eb8e2a22",
                             "chartLayout": {
                                 "startX": 57,
                                 "spanX": 39,
@@ -139,7 +139,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "daaaa949-e85c-49c8-9de0-ed5ac0cdf330",
+                            "dashboardChart": "db5b9466-fd9b-4c58-9582-41fb5f3e7f4c",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -151,7 +151,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "8305a010-762d-448c-8251-fa9de861c6c2",
+                            "dashboardChart": "cf1e2dca-d835-4017-80f2-f68d8325644a",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 48,
@@ -163,7 +163,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "11386490-37ab-4fa1-b1c2-855101faa9cd",
+                            "dashboardChart": "3298fa44-3fa4-48f9-a5dd-e395aeabf4f5",
                             "chartLayout": {
                                 "startX": 32,
                                 "spanX": 32,
@@ -175,7 +175,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "a0bbe720-57db-4e24-aac9-632a1931323f",
+                            "dashboardChart": "09b05225-3063-4a3f-9fed-f787f613cff1",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -184,7 +184,7 @@
                             }
                         },
                         {
-                            "dashboardChart": "37c2f459-0573-4faf-a310-53b51fe22383",
+                            "dashboardChart": "a2a0f064-b83e-4048-9796-9f2234202b0b",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -193,7 +193,7 @@
                             }
                         },
                         {
-                            "dashboardChart": "10bc9ef1-bc70-48ae-9477-e78544608bf3",
+                            "dashboardChart": "077287fb-5285-4604-a21f-a05e154f4f3e",
                             "chartLayout": {
                                 "startX": 48,
                                 "spanX": 48,
@@ -205,7 +205,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "331fa472-1913-4a35-b3a0-a21f72e4f49e",
+                            "dashboardChart": "30dfd2d6-bae2-4edd-a457-c893a1b0af49",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 48,
@@ -217,7 +217,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "b3278edb-e633-4e22-a68e-0405f3ca4ec4",
+                            "dashboardChart": "7747aedc-4bc3-4bb4-b75c-679bea9c3ef9",
                             "chartLayout": {
                                 "startX": 48,
                                 "spanX": 48,
@@ -229,7 +229,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "5d306448-666f-45dc-b245-0f2f304d6d48",
+                            "dashboardChart": "44b0fed0-fc24-4043-8323-428af0443af8",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 48,
@@ -241,7 +241,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "c24131ca-8b99-40b1-9fa0-8aa4feec614f",
+                            "dashboardChart": "68e2377d-6b54-4c2c-aa06-fc2ee70f1408",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -253,7 +253,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "cfacc3da-d995-47a2-82fe-7d9350223ea5",
+                            "dashboardChart": "9913ac03-9b95-47db-9dd6-5b1e37be756b",
                             "chartLayout": {
                                 "startX": 48,
                                 "spanX": 48,
@@ -265,7 +265,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "7a3f9cc8-317f-4859-b023-02a836a45dd4",
+                            "dashboardChart": "3844c3c7-0ce1-452d-ac8d-cf6b8fae0c23",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -277,7 +277,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "3340a783-31db-48db-ad8e-aeac06ef1e8e",
+                            "dashboardChart": "9e45b61a-8fbb-4610-ae44-4b8cf976cd91",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -286,7 +286,7 @@
                             }
                         },
                         {
-                            "dashboardChart": "1478a302-15c7-4b25-9572-2a42a8e38f85",
+                            "dashboardChart": "10c027b8-14f1-4a16-acb8-36365f65ad85",
                             "chartLayout": {
                                 "startX": 49,
                                 "spanX": 47,
@@ -298,7 +298,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "f0e87453-87c7-4615-9d3d-29bbe0b43cd2",
+                            "dashboardChart": "adbb7dcb-e28e-40f0-8180-ebb4c99536fe",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 49,
@@ -310,7 +310,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "c5da81f3-2fc9-4733-a72b-4be7addc1797",
+                            "dashboardChart": "05841301-d9a1-4360-9e03-a31812eff166",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 49,
@@ -322,7 +322,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "68c8052f-da89-4cd5-944a-7ca22fd19438",
+                            "dashboardChart": "7cbcdeab-2c5f-4997-8ea9-bf2a8075e92f",
                             "chartLayout": {
                                 "startX": 49,
                                 "spanX": 47,
@@ -334,7 +334,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "f78165ad-d365-4a3b-b3c0-aa24ceb08606",
+                            "dashboardChart": "f3b26a30-289e-4d36-b187-f31626f187b7",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -343,7 +343,7 @@
                             }
                         },
                         {
-                            "dashboardChart": "67a3a9b0-d53b-43bb-8995-9bae946d5a47",
+                            "dashboardChart": "af42e3b4-af3e-4cc7-88f9-fcdd6a8a21c9",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -355,7 +355,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "2b2a335a-2602-4fbe-a298-07d7edc42eed",
+                            "dashboardChart": "be223359-0071-43e2-897b-f6eebf953f5a",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -369,236 +369,16 @@
                     ]
                 },
                 "type": "CUSTOM",
-                "etag": "0b2039fc0a03e15e400d04a4280804af2958541898d7657dfe2c4fdefbeb5a51",
+                "etag": "4e255058be8ff7b3a9fff22390f2cfbeabfae10154465eb045bcbd6bd4206e5d",
                 "access": "DASHBOARD_PRIVATE"
             },
             "dashboardCharts": [
                 {
-                    "name": "a5205b6b-9aec-4551-bd5e-5ef228f0f75d",
-                    "displayName": "External entities with anomalies",
-                    "chartDatasource": {
-                        "dashboardQuery": "acea0982-0c34-4770-a7da-745b2f16bb70",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "TEXT",
-                                "label": " ",
-                                "field": "external_entities",
-                                "metricTrendConfig": {
-                                    "metricFormat": "METRIC_FORMAT_NUMBER",
-                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
-                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "fef707685da28573329583359537a4ff4e56dfe48cda10c22f969aa01eb9df94",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor",
-                        "trigger"
-                    ]
-                },
-                {
-                    "name": "8305a010-762d-448c-8251-fa9de861c6c2",
-                    "displayName": "Which internal DNS resolvers are under-performing?",
-                    "description": "DNS response time aggregated by resolver IP (trigger DS, local_entity=true).",
-                    "chartDatasource": {
-                        "dashboardQuery": "0c6aedb0-080a-4943-b7eb-2fb66501eebd",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "columnDefs": [
-                            {
-                                "field": "resolver_ip",
-                                "header": "Internal DNS resolver"
-                            },
-                            {
-                                "field": "crossings",
-                                "header": "Slow-response windows"
-                            },
-                            {
-                                "field": "total_obs",
-                                "header": "Total observations"
-                            },
-                            {
-                                "field": "crossing_rate",
-                                "header": "Crossing rate"
-                            },
-                            {
-                                "field": "worst_resp_sec",
-                                "header": "Worst response (s)"
-                            },
-                            {
-                                "field": "last_seen",
-                                "header": "Last seen"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "49dbec2985523d5792b654fdfa3968fff7b8e66d1350048d79df3f171e065416",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor"
-                    ]
-                },
-                {
-                    "name": "f0e87453-87c7-4615-9d3d-29bbe0b43cd2",
-                    "displayName": "Which external domains are slow to resolve?",
-                    "description": "DNS response time by query name, plus external resolver IPs (triggers DD and DS where local_entity=false).",
-                    "chartDatasource": {
-                        "dashboardQuery": "cc1dd742-84ca-4d36-8ee2-43894df1daae",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "columnDefs": [
-                            {
-                                "field": "external_entity",
-                                "header": "External DNS entity"
-                            },
-                            {
-                                "field": "identified_by",
-                                "header": "Identified by"
-                            },
-                            {
-                                "field": "crossings",
-                                "header": "Slow-response windows"
-                            },
-                            {
-                                "field": "total_obs",
-                                "header": "Total observations"
-                            },
-                            {
-                                "field": "crossing_rate",
-                                "header": "Crossing rate"
-                            },
-                            {
-                                "field": "worst_resp_sec",
-                                "header": "Worst response (s)"
-                            },
-                            {
-                                "field": "last_seen",
-                                "header": "Last seen"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "185fd81eee186b965d28225ae713a91908688e7b9f491d760611d584c4ffe95b",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor"
-                    ]
-                },
-                {
-                    "name": "11386490-37ab-4fa1-b1c2-855101faa9cd",
-                    "displayName": "Internal entities with anomalies",
-                    "chartDatasource": {
-                        "dashboardQuery": "df793753-7512-44d7-a8f6-68e653878f4a",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "TEXT",
-                                "label": " ",
-                                "field": "Internal_Entities",
-                                "metricTrendConfig": {
-                                    "metricFormat": "METRIC_FORMAT_NUMBER",
-                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
-                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "dc95bf03a87444fbb4dee6746f77e0ceeb74ab6b7167da651488f044246ea1b6",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor",
-                        "trigger"
-                    ]
-                },
-                {
-                    "name": "7a3f9cc8-317f-4859-b023-02a836a45dd4",
+                    "name": "3844c3c7-0ce1-452d-ac8d-cf6b8fae0c23",
                     "displayName": "Which internal hosts are driving the most byte volume?",
                     "description": "IP-level byte volume above threshold (trigger B, local_entity=true).",
                     "chartDatasource": {
-                        "dashboardQuery": "6b907142-aceb-42ee-9d37-54678a407dc9",
+                        "dashboardQuery": "c15e9b2f-bb03-45ec-b50a-99ed3158b146",
                         "dataSources": [
                             "UDM"
                         ]
@@ -652,17 +432,17 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "26f010768ed67110dc5834a04ec18a1781e984bd2bc5fae56956e3b6e25401c7",
+                    "etag": "8bc949d9d83e7b8618bff9a16b8daead407617fa40ec77a538ac3410fac0f7c0",
                     "drillDownConfig": {},
                     "tokens": [
                         "sensor"
                     ]
                 },
                 {
-                    "name": "331fa472-1913-4a35-b3a0-a21f72e4f49e",
+                    "name": "30dfd2d6-bae2-4edd-a457-c893a1b0af49",
                     "displayName": "Top performance question",
                     "chartDatasource": {
-                        "dashboardQuery": "be8132cf-b1ad-44ff-999e-5d89777cfd6c",
+                        "dashboardQuery": "69b8bbd5-5f57-4e59-9f97-d197a1e97d12",
                         "dataSources": [
                             "UDM"
                         ]
@@ -698,7 +478,7 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "bf04cdf608e18a4b9d5d53d40f9b91e954787de9efdbbfb590facd7a6ddffc70",
+                    "etag": "553bbb13bbac2a8a6c0930d54a1338d5d0be4c835771e12437cc9686bffd6c17",
                     "drillDownConfig": {},
                     "tokens": [
                         "sensor",
@@ -706,10 +486,276 @@
                     ]
                 },
                 {
-                    "name": "2b2a335a-2602-4fbe-a298-07d7edc42eed",
+                    "name": "9913ac03-9b95-47db-9dd6-5b1e37be756b",
+                    "displayName": "Which internal QUIC servers have slow handshakes?",
+                    "description": "QUIC handshake time aggregated by server IP (trigger QS, local_entity=true).",
+                    "chartDatasource": {
+                        "dashboardQuery": "ac9ef2e6-919e-4094-bcff-87245199c420",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "columnDefs": [
+                            {
+                                "field": "server_ip",
+                                "header": "Internal QUIC server"
+                            },
+                            {
+                                "field": "crossings",
+                                "header": "Slow-handshake windows"
+                            },
+                            {
+                                "field": "total_obs",
+                                "header": "Total observations"
+                            },
+                            {
+                                "field": "crossing_rate",
+                                "header": "Crossing rate"
+                            },
+                            {
+                                "field": "worst_handshake_sec",
+                                "header": "Worst handshake (s)"
+                            },
+                            {
+                                "field": "last_seen",
+                                "header": "Last seen"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "05b0e31a0eb71062e3f6531e8a18ac7ce8c68c6890fb156f00194d4f5c820390",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor"
+                    ]
+                },
+                {
+                    "name": "a2a0f064-b83e-4048-9796-9f2234202b0b",
+                    "displayName": "markdown",
+                    "visualization": {
+                        "markdown": {
+                            "content": "# Inside your network (what you control)",
+                            "properties": {
+                                "backgroundColor": "#671440"
+                            }
+                        }
+                    },
+                    "tileType": "TILE_TYPE_MARKDOWN",
+                    "etag": "e73832f80cee1ac3e9dfb11f8aab33c8aa025a5239b9d9823290f90bae3f8733"
+                },
+                {
+                    "name": "09b05225-3063-4a3f-9fed-f787f613cff1",
+                    "displayName": "markdown",
+                    "visualization": {
+                        "markdown": {
+                            "content": "# Overview",
+                            "properties": {
+                                "backgroundColor": "#671440"
+                            }
+                        }
+                    },
+                    "tileType": "TILE_TYPE_MARKDOWN",
+                    "etag": "f2fb846811a706afa1b7afe16a009b8caa1396549ecfc40f5ad173d38c3b7451"
+                },
+                {
+                    "name": "7cbcdeab-2c5f-4997-8ea9-bf2a8075e92f",
+                    "displayName": "Which external QUIC services have slow handshakes?",
+                    "description": "QUIC handshake time by SNI, plus external server IPs (triggers QH and QS where local_entity=false).",
+                    "chartDatasource": {
+                        "dashboardQuery": "4b0e0773-a2d3-4701-89e6-4088c5f0adfe",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "columnDefs": [
+                            {
+                                "field": "external_entity",
+                                "header": "External QUIC entity"
+                            },
+                            {
+                                "field": "identified_by",
+                                "header": "Identified by"
+                            },
+                            {
+                                "field": "crossings",
+                                "header": "Slow-handshake windows"
+                            },
+                            {
+                                "field": "total_obs",
+                                "header": "Total observations"
+                            },
+                            {
+                                "field": "crossing_rate",
+                                "header": "Crossing rate"
+                            },
+                            {
+                                "field": "worst_handshake_sec",
+                                "header": "Worst handshake (s)"
+                            },
+                            {
+                                "field": "last_seen",
+                                "header": "Last seen"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "2e5dafc6477ae85b12a75821bf079805f2bf27e775ad53c0f0393b37219c8d2f",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor"
+                    ]
+                },
+                {
+                    "name": "af42e3b4-af3e-4cc7-88f9-fcdd6a8a21c9",
+                    "displayName": "Which external destinations are consuming the most bandwidth?",
+                    "description": "IP-level byte volume above threshold (trigger B, local_entity=false).",
+                    "chartDatasource": {
+                        "dashboardQuery": "b1a0f11b-2af4-4f88-9d03-ddc149af05b4",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "columnDefs": [
+                            {
+                                "field": "host_ip",
+                                "header": "External host"
+                            },
+                            {
+                                "field": "crossings",
+                                "header": "Heavy-volume windows"
+                            },
+                            {
+                                "field": "total_obs",
+                                "header": "Total observations"
+                            },
+                            {
+                                "field": "sent_bytes",
+                                "header": "Sent Bytes (GB)"
+                            },
+                            {
+                                "field": "recv_bytes",
+                                "header": "Received Bytes (GB)"
+                            },
+                            {
+                                "field": "crossing_rate",
+                                "header": "Crossing rate"
+                            },
+                            {
+                                "field": "last_seen",
+                                "header": "Last seen"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "f29d6778971997fa3e6e9073307d05b19c0b89bb7683800ccdce23295d04b118",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor"
+                    ]
+                },
+                {
+                    "name": "077287fb-5285-4604-a21f-a05e154f4f3e",
+                    "displayName": "Pipeline / cluster reply coverage",
+                    "chartDatasource": {
+                        "dashboardQuery": "aaba003e-322f-420e-96f7-65d0e9958728",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "TEXT",
+                                "label": " %",
+                                "field": "r",
+                                "metricTrendConfig": {
+                                    "metricFormat": "METRIC_FORMAT_NUMBER",
+                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
+                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
+                                }
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "70177a7b1779cb7b7f062fd23122638b1db9cfc5b9bdfd227abc3d39297473c4",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor",
+                        "trigger"
+                    ]
+                },
+                {
+                    "name": "be223359-0071-43e2-897b-f6eebf953f5a",
                     "displayName": "Recent anomaly events (click a row to drill into corelight_conn / search by uid)",
                     "chartDatasource": {
-                        "dashboardQuery": "7acc3d75-66cc-4896-9cc6-ddf155faab72",
+                        "dashboardQuery": "db4de9ce-9c1b-4db1-8378-226dbdab7a70",
                         "dataSources": [
                             "UDM"
                         ]
@@ -783,7 +829,7 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "b87f4f9a387153d3ed9156e475d06b8b1fdc13320554f7c13e5808aefa7163db",
+                    "etag": "81e29e2e949aec2cb89d8522ad7d1833b4e105e3f0aa4e2c05717fd70d4824d7",
                     "drillDownConfig": {
                         "leftDrillDowns": [
                             {
@@ -801,658 +847,10 @@
                     ]
                 },
                 {
-                    "name": "daaaa949-e85c-49c8-9de0-ed5ac0cdf330",
-                    "displayName": "Is the aggregation pipeline healthy?",
-                    "chartDatasource": {
-                        "dashboardQuery": "1b92bb4f-dad5-4ee9-ac8a-77d0b94d1f6b",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesName": "none",
-                                "seriesType": "SCATTERPLOT",
-                                "encode": {
-                                    "x": "time_bucket",
-                                    "y": "r"
-                                },
-                                "dataLabel": {},
-                                "itemStyle": {},
-                                "seriesUniqueValue": "none"
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "CATEGORY",
-                                "displayName": "Time"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "CATEGORY",
-                                "displayName": "Avg Reply Coverage"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "9cbc702df009b7fcfcb96f39e0f2e1418c59ffa74d50f9d6b4227988fed2668f",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor",
-                        "trigger"
-                    ]
-                },
-                {
-                    "name": "f78165ad-d365-4a3b-b3c0-aa24ceb08606",
-                    "displayName": "markdown",
-                    "visualization": {
-                        "markdown": {
-                            "content": "# Connection-level evidence",
-                            "properties": {
-                                "backgroundColor": "#671440"
-                            }
-                        }
-                    },
-                    "tileType": "TILE_TYPE_MARKDOWN",
-                    "etag": "c8516ccb2ee5b60cf8dac1376655043b2326cab1517cc88ec1a2cd4ceb7b7680"
-                },
-                {
-                    "name": "68c8052f-da89-4cd5-944a-7ca22fd19438",
-                    "displayName": "Which external QUIC services have slow handshakes?",
-                    "description": "QUIC handshake time by SNI, plus external server IPs (triggers QH and QS where local_entity=false).",
-                    "chartDatasource": {
-                        "dashboardQuery": "b3a46904-7aec-4120-b85e-e3f8d5e42642",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "columnDefs": [
-                            {
-                                "field": "external_entity",
-                                "header": "External QUIC entity"
-                            },
-                            {
-                                "field": "identified_by",
-                                "header": "Identified by"
-                            },
-                            {
-                                "field": "crossings",
-                                "header": "Slow-handshake windows"
-                            },
-                            {
-                                "field": "total_obs",
-                                "header": "Total observations"
-                            },
-                            {
-                                "field": "crossing_rate",
-                                "header": "Crossing rate"
-                            },
-                            {
-                                "field": "worst_handshake_sec",
-                                "header": "Worst handshake (s)"
-                            },
-                            {
-                                "field": "last_seen",
-                                "header": "Last seen"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "d30221012cc84573cbd735bd152682bd564dc0151ffc6c9a1e1ded38b1a12a9f",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor"
-                    ]
-                },
-                {
-                    "name": "b3278edb-e633-4e22-a68e-0405f3ca4ec4",
-                    "displayName": "Which internal TLS servers have consistently slow handshakes?",
-                    "description": "TLS handshake time aggregated by server IP (trigger TS, local_entity=true).",
-                    "chartDatasource": {
-                        "dashboardQuery": "e0a73030-fbac-4508-84e2-0eaf2b608596",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "columnDefs": [
-                            {
-                                "field": "server_ip",
-                                "header": "Internal TLS server"
-                            },
-                            {
-                                "field": "crossings",
-                                "header": "Slow-handshake windows"
-                            },
-                            {
-                                "field": "total_obs",
-                                "header": "Total observations"
-                            },
-                            {
-                                "field": "crossing_rate",
-                                "header": "Crossing rate"
-                            },
-                            {
-                                "field": "worst_handshake_sec",
-                                "header": "Worst handshake (s)"
-                            },
-                            {
-                                "field": "last_seen",
-                                "header": "Last seen"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "9b7f4d102655a89eb51a5c60bdda717f094a76c62dced6060458b9e3672d79a6",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor"
-                    ]
-                },
-                {
-                    "name": "52b156a3-27d3-4f36-adae-76e4260991f8",
-                    "displayName": "Where are crossings concentrating, by performance question?",
-                    "chartDatasource": {
-                        "dashboardQuery": "91527c17-c20e-4238-9532-d9ac78bad21f",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "LINE",
-                                "encode": {
-                                    "x": "time_bucket",
-                                    "y": "c"
-                                },
-                                "dataLabel": {}
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "CATEGORY",
-                                "displayName": "Time"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "CATEGORY",
-                                "displayName": "Count"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "top": 12,
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "seriesColumn": [
-                            "question"
-                        ],
-                        "groupingType": "Grouped"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "67a84e52817cb51f21a04ed48d6bffff3b219c13e78289833a4a2a38ec5eb9a2",
-                    "drillDownConfig": {
-                        "leftDrillDowns": [
-                            {
-                                "id": "16DACD3F-DE2F-4047-AE9B-4E64EC5EE16D",
-                                "displayName": "Run Search on Original Entity",
-                                "customSettings": {
-                                    "newTab": true,
-                                    "leftClickColumn": "display_entity",
-                                    "query": {
-                                        "query": "re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\") = ${display_entity}",
-                                        "dialect": "YL2"
-                                    }
-                                }
-                            }
-                        ]
-                    },
-                    "tokens": [
-                        "sensor",
-                        "trigger"
-                    ]
-                },
-                {
-                    "name": "1478a302-15c7-4b25-9572-2a42a8e38f85",
-                    "displayName": "Which external TLS services have slow handshakes?",
-                    "description": "TLS handshake time by SNI, plus external server IPs (triggers TH and TS where local_entity=false).",
-                    "chartDatasource": {
-                        "dashboardQuery": "efcd6292-1492-4013-a8f0-c2970bbec3d2",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "columnDefs": [
-                            {
-                                "field": "external_entity",
-                                "header": "External TLS entity"
-                            },
-                            {
-                                "field": "identified_by",
-                                "header": "Identified by"
-                            },
-                            {
-                                "field": "crossings",
-                                "header": "Slow-handshake windows"
-                            },
-                            {
-                                "field": "total_obs",
-                                "header": "Total observations"
-                            },
-                            {
-                                "field": "crossing_rate",
-                                "header": "Crossing rate"
-                            },
-                            {
-                                "field": "worst_handshake_sec",
-                                "header": "Worst handshake (s)"
-                            },
-                            {
-                                "field": "last_seen",
-                                "header": "Last seen"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "f3a802a2c232d0864092370ffc4cd2ef27c75c7ec5624052ba7ee7e591f606e5",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor"
-                    ]
-                },
-                {
-                    "name": "5e6b6f94-ec9b-4844-bcf4-263798a45edd",
-                    "displayName": "Total Threshold crossings",
-                    "chartDatasource": {
-                        "dashboardQuery": "f77e406b-513e-4c38-b528-516c0dad7647",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "TEXT",
-                                "label": " ",
-                                "field": "total_crossings",
-                                "metricTrendConfig": {
-                                    "metricFormat": "METRIC_FORMAT_NUMBER",
-                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
-                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "8d9e02b34fb7fc27f706a026980400f80d4ad9a6fffec10980268e4eedb6210a",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor",
-                        "trigger"
-                    ]
-                },
-                {
-                    "name": "5d306448-666f-45dc-b245-0f2f304d6d48",
-                    "displayName": "Which internal HTTP servers have slow request/response times?",
-                    "description": "HTTP request-to-response time aggregated by server IP (trigger HS, local_entity=true).",
-                    "chartDatasource": {
-                        "dashboardQuery": "73655981-36b2-4fcc-af7a-a6cf6a924952",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "columnDefs": [
-                            {
-                                "field": "server_ip",
-                                "header": "Internal HTTP server"
-                            },
-                            {
-                                "field": "crossings",
-                                "header": "Slow-response windows"
-                            },
-                            {
-                                "field": "total_obs",
-                                "header": "Total observations"
-                            },
-                            {
-                                "field": "crossing_rate",
-                                "header": "Crossing rate"
-                            },
-                            {
-                                "field": "worst_resp_sec",
-                                "header": "Worst request/response (s)"
-                            },
-                            {
-                                "field": "last_seen",
-                                "header": "Last seen"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "3e2493e9f813fd48420df337759a3373621b68efc0b14ae7387295fd62113bdf",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor"
-                    ]
-                },
-                {
-                    "name": "67a3a9b0-d53b-43bb-8995-9bae946d5a47",
-                    "displayName": "Which external destinations are consuming the most bandwidth?",
-                    "description": "IP-level byte volume above threshold (trigger B, local_entity=false).",
-                    "chartDatasource": {
-                        "dashboardQuery": "f54583d1-15ae-4f33-b95a-d585ebfc5706",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "columnDefs": [
-                            {
-                                "field": "host_ip",
-                                "header": "External host"
-                            },
-                            {
-                                "field": "crossings",
-                                "header": "Heavy-volume windows"
-                            },
-                            {
-                                "field": "total_obs",
-                                "header": "Total observations"
-                            },
-                            {
-                                "field": "sent_bytes",
-                                "header": "Sent Bytes (GB)"
-                            },
-                            {
-                                "field": "recv_bytes",
-                                "header": "Received Bytes (GB)"
-                            },
-                            {
-                                "field": "crossing_rate",
-                                "header": "Crossing rate"
-                            },
-                            {
-                                "field": "last_seen",
-                                "header": "Last seen"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "cbb54242367a2f8c674983f6c66997dc220c740d6eb28efd8ab48878bb164d80",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor"
-                    ]
-                },
-                {
-                    "name": "3340a783-31db-48db-ad8e-aeac06ef1e8e",
-                    "displayName": "markdown",
-                    "visualization": {
-                        "markdown": {
-                            "content": "# Outside your network (what you don't)",
-                            "properties": {
-                                "backgroundColor": "#671440"
-                            }
-                        }
-                    },
-                    "tileType": "TILE_TYPE_MARKDOWN",
-                    "etag": "47af3819ce7ccb0da2b25d35e4ad1f960997a0d7e9a002b2177d2fce2ab558ac"
-                },
-                {
-                    "name": "a0bbe720-57db-4e24-aac9-632a1931323f",
-                    "displayName": "markdown",
-                    "visualization": {
-                        "markdown": {
-                            "content": "# Overview",
-                            "properties": {
-                                "backgroundColor": "#671440"
-                            }
-                        }
-                    },
-                    "tileType": "TILE_TYPE_MARKDOWN",
-                    "etag": "6f879b3c52c629fb1b19370fab64b16e2e19be2eccda07a2b97e20c7e093dbfb"
-                },
-                {
-                    "name": "10bc9ef1-bc70-48ae-9477-e78544608bf3",
-                    "displayName": "Pipeline / cluster reply coverage",
-                    "chartDatasource": {
-                        "dashboardQuery": "1bcfcd62-0391-4fc4-b370-3af3f864b0f2",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "TEXT",
-                                "label": " %",
-                                "field": "r",
-                                "metricTrendConfig": {
-                                    "metricFormat": "METRIC_FORMAT_NUMBER",
-                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
-                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "7515a5786212abe83e61f5d92f7a16833f9a171dcaaf7c80836c8c0adf3fc720",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor",
-                        "trigger"
-                    ]
-                },
-                {
-                    "name": "37c2f459-0573-4faf-a310-53b51fe22383",
-                    "displayName": "markdown",
-                    "visualization": {
-                        "markdown": {
-                            "content": "# Inside your network (what you control)",
-                            "properties": {
-                                "backgroundColor": "#671440"
-                            }
-                        }
-                    },
-                    "tileType": "TILE_TYPE_MARKDOWN",
-                    "etag": "30c9c758db80f26dff79521703335f937f4eb80690d600867dcc78c7b5ab24e9"
-                },
-                {
-                    "name": "c24131ca-8b99-40b1-9fa0-8aa4feec614f",
-                    "displayName": "Which internal hosts show degraded path RTT (monitor-to-host)?",
-                    "description": "Server-side and client-side RTT measured from the monitor (triggers RS/RC, local_entity=true).",
-                    "chartDatasource": {
-                        "dashboardQuery": "c5ebfaa7-044c-44c6-8c72-3b1587b59e92",
-                        "dataSources": [
-                            "UDM"
-                        ]
-                    },
-                    "visualization": {
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "columnDefs": [
-                            {
-                                "field": "host_ip",
-                                "header": "Internal host"
-                            },
-                            {
-                                "field": "role",
-                                "header": "Measured as"
-                            },
-                            {
-                                "field": "crossings",
-                                "header": "High-RTT windows"
-                            },
-                            {
-                                "field": "total_obs",
-                                "header": "Total observations"
-                            },
-                            {
-                                "field": "crossing_rate",
-                                "header": "Crossing rate"
-                            },
-                            {
-                                "field": "worst_rtt_sec",
-                                "header": "Worst RTT (s)"
-                            },
-                            {
-                                "field": "last_seen",
-                                "header": "Last seen"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "eb1369c2e8cbd2fb11e9c4aef3d080addcac541359b2eff90fdf78d561c1761e",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "sensor"
-                    ]
-                },
-                {
-                    "name": "315da239-e5c9-4d42-bb25-e71012734917",
+                    "name": "e523af53-6db5-4ef7-b59f-9521eb8e2a22",
                     "displayName": "Internal vs external: where are crossings happening?",
                     "chartDatasource": {
-                        "dashboardQuery": "8f2c790e-9b3b-4e80-8df5-330fb8534050",
+                        "dashboardQuery": "38f33c89-d122-43a6-b930-b4c9fec0098f",
                         "dataSources": [
                             "UDM"
                         ]
@@ -1510,7 +908,7 @@
                         "groupingType": "Grouped"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "9b023dab26d59851c4f75e41ba1ed5a22321c0c9a6850ee418beef30ae68a2a4",
+                    "etag": "160f8f62fd519bd697f1649d86cd1ac2d1054704279f7438fd79eceed8b36815",
                     "drillDownConfig": {},
                     "tokens": [
                         "sensor",
@@ -1518,11 +916,11 @@
                     ]
                 },
                 {
-                    "name": "cfacc3da-d995-47a2-82fe-7d9350223ea5",
-                    "displayName": "Which internal QUIC servers have slow handshakes?",
-                    "description": "QUIC handshake time aggregated by server IP (trigger QS, local_entity=true).",
+                    "name": "10c027b8-14f1-4a16-acb8-36365f65ad85",
+                    "displayName": "Which external TLS services have slow handshakes?",
+                    "description": "TLS handshake time by SNI, plus external server IPs (triggers TH and TS where local_entity=false).",
                     "chartDatasource": {
-                        "dashboardQuery": "cbcbd096-61ed-4b92-a877-47fc1dc6fffe",
+                        "dashboardQuery": "5b3aa17c-b8c8-4a1f-9063-15b42070dda5",
                         "dataSources": [
                             "UDM"
                         ]
@@ -1545,8 +943,12 @@
                         ],
                         "columnDefs": [
                             {
-                                "field": "server_ip",
-                                "header": "Internal QUIC server"
+                                "field": "external_entity",
+                                "header": "External TLS entity"
+                            },
+                            {
+                                "field": "identified_by",
+                                "header": "Identified by"
                             },
                             {
                                 "field": "crossings",
@@ -1572,18 +974,18 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "ad0bea1147b5758b058835e6ff833d4823864f816a95cc67e73fbd85db31bc9d",
+                    "etag": "044769ab7332c323e5f55366d810ee491b36742cbeb1a7c2f164b061bcf4d3e4",
                     "drillDownConfig": {},
                     "tokens": [
                         "sensor"
                     ]
                 },
                 {
-                    "name": "c5da81f3-2fc9-4733-a72b-4be7addc1797",
+                    "name": "05841301-d9a1-4360-9e03-a31812eff166",
                     "displayName": "Which external web hosts are slow (by Host header / server)?",
                     "description": "HTTP request-to-response time by Host header, plus external server IPs (triggers HH and HS where local_entity=false).",
                     "chartDatasource": {
-                        "dashboardQuery": "9f0e0905-45d0-4c45-a225-9fe952e212c3",
+                        "dashboardQuery": "44ecc571-899f-4fc1-8e42-da8c4556dd43",
                         "dataSources": [
                             "UDM"
                         ]
@@ -1637,7 +1039,647 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "bf52bb1e9d7d02bb36e8642a68a40636cbb8140daa5c4e4967a27c83a31dcf78",
+                    "etag": "7a642fbd41e00011cddacf8d475f1495811fde96b46ffca31fe0dd2e50727693",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor"
+                    ]
+                },
+                {
+                    "name": "3298fa44-3fa4-48f9-a5dd-e395aeabf4f5",
+                    "displayName": "Internal entities with anomalies",
+                    "chartDatasource": {
+                        "dashboardQuery": "24848b3e-3d8b-42e6-a142-ce87878349eb",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "TEXT",
+                                "label": " ",
+                                "field": "Internal_Entities",
+                                "metricTrendConfig": {
+                                    "metricFormat": "METRIC_FORMAT_NUMBER",
+                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
+                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
+                                }
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "b69f50f50cfa44a0c045a3695d83356edb37c718f5744aa3ebe2652a57e71e9a",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor",
+                        "trigger"
+                    ]
+                },
+                {
+                    "name": "68e2377d-6b54-4c2c-aa06-fc2ee70f1408",
+                    "displayName": "Which internal hosts show degraded path RTT (monitor-to-host)?",
+                    "description": "Server-side and client-side RTT measured from the monitor (triggers RS/RC, local_entity=true).",
+                    "chartDatasource": {
+                        "dashboardQuery": "1128098b-a495-4fa8-8b62-034f95bd48f8",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "columnDefs": [
+                            {
+                                "field": "host_ip",
+                                "header": "Internal host"
+                            },
+                            {
+                                "field": "role",
+                                "header": "Measured as"
+                            },
+                            {
+                                "field": "crossings",
+                                "header": "High-RTT windows"
+                            },
+                            {
+                                "field": "total_obs",
+                                "header": "Total observations"
+                            },
+                            {
+                                "field": "crossing_rate",
+                                "header": "Crossing rate"
+                            },
+                            {
+                                "field": "worst_rtt_sec",
+                                "header": "Worst RTT (s)"
+                            },
+                            {
+                                "field": "last_seen",
+                                "header": "Last seen"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "2dc631fce62678ccb563b015463c694910c0134a741f7337ab3a6fa4634fb475",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor"
+                    ]
+                },
+                {
+                    "name": "44b0fed0-fc24-4043-8323-428af0443af8",
+                    "displayName": "Which internal HTTP servers have slow request/response times?",
+                    "description": "HTTP request-to-response time aggregated by server IP (trigger HS, local_entity=true).",
+                    "chartDatasource": {
+                        "dashboardQuery": "68154d54-c534-4161-b7f4-25ed83fc2211",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "columnDefs": [
+                            {
+                                "field": "server_ip",
+                                "header": "Internal HTTP server"
+                            },
+                            {
+                                "field": "crossings",
+                                "header": "Slow-response windows"
+                            },
+                            {
+                                "field": "total_obs",
+                                "header": "Total observations"
+                            },
+                            {
+                                "field": "crossing_rate",
+                                "header": "Crossing rate"
+                            },
+                            {
+                                "field": "worst_resp_sec",
+                                "header": "Worst request/response (s)"
+                            },
+                            {
+                                "field": "last_seen",
+                                "header": "Last seen"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "dacbfc0d2bbb76f65be84bf50765df791e8c0508acd1133deddeb6bf95fa40c9",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor"
+                    ]
+                },
+                {
+                    "name": "adbb7dcb-e28e-40f0-8180-ebb4c99536fe",
+                    "displayName": "Which external domains are slow to resolve?",
+                    "description": "DNS response time by query name, plus external resolver IPs (triggers DD and DS where local_entity=false).",
+                    "chartDatasource": {
+                        "dashboardQuery": "b021d370-11e6-420e-99ff-6bc9a35bc143",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "columnDefs": [
+                            {
+                                "field": "external_entity",
+                                "header": "External DNS entity"
+                            },
+                            {
+                                "field": "identified_by",
+                                "header": "Identified by"
+                            },
+                            {
+                                "field": "crossings",
+                                "header": "Slow-response windows"
+                            },
+                            {
+                                "field": "total_obs",
+                                "header": "Total observations"
+                            },
+                            {
+                                "field": "crossing_rate",
+                                "header": "Crossing rate"
+                            },
+                            {
+                                "field": "worst_resp_sec",
+                                "header": "Worst response (s)"
+                            },
+                            {
+                                "field": "last_seen",
+                                "header": "Last seen"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "8091640fbe2948ed1b5c025c370da343b38d55e6fb13b2960a15622ef6ce7b3a",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor"
+                    ]
+                },
+                {
+                    "name": "db5b9466-fd9b-4c58-9582-41fb5f3e7f4c",
+                    "displayName": "Is the aggregation pipeline healthy?",
+                    "chartDatasource": {
+                        "dashboardQuery": "c46a15de-9c50-40a8-a17e-f37948a0648d",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesName": "none",
+                                "seriesType": "SCATTERPLOT",
+                                "encode": {
+                                    "x": "time_bucket",
+                                    "y": "r"
+                                },
+                                "dataLabel": {},
+                                "itemStyle": {},
+                                "seriesUniqueValue": "none"
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "CATEGORY",
+                                "displayName": "Time"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "CATEGORY",
+                                "displayName": "Avg Reply Coverage"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "d3e83793d115218093992a7588408b2e664a0646743654eec7b975e3d639ee8e",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor",
+                        "trigger"
+                    ]
+                },
+                {
+                    "name": "9e45b61a-8fbb-4610-ae44-4b8cf976cd91",
+                    "displayName": "markdown",
+                    "visualization": {
+                        "markdown": {
+                            "content": "# Outside your network (what you don't)",
+                            "properties": {
+                                "backgroundColor": "#671440"
+                            }
+                        }
+                    },
+                    "tileType": "TILE_TYPE_MARKDOWN",
+                    "etag": "eb044c065e89c5eb4d7b1089ba2dab29ca239c4aeea3347210b7041f162b05b4"
+                },
+                {
+                    "name": "f3b26a30-289e-4d36-b187-f31626f187b7",
+                    "displayName": "markdown",
+                    "visualization": {
+                        "markdown": {
+                            "content": "# Connection-level evidence",
+                            "properties": {
+                                "backgroundColor": "#671440"
+                            }
+                        }
+                    },
+                    "tileType": "TILE_TYPE_MARKDOWN",
+                    "etag": "32e8cbc7ba345b5bf7eabf82a219ec2cf67f0fcaf0921379c17f6d4067f8d6b5"
+                },
+                {
+                    "name": "4d843298-a34e-4add-87fd-f9a2babcf49a",
+                    "displayName": "External entities with anomalies",
+                    "chartDatasource": {
+                        "dashboardQuery": "2f7f97ee-5528-441b-840b-00222386d5d9",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "TEXT",
+                                "label": " ",
+                                "field": "external_entities",
+                                "metricTrendConfig": {
+                                    "metricFormat": "METRIC_FORMAT_NUMBER",
+                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
+                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
+                                }
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "2d92605e608cfabbfc25e5bad92208a414ff05bceb7bebbdad33a61b4386b586",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor",
+                        "trigger"
+                    ]
+                },
+                {
+                    "name": "a329bcb6-4467-4686-b6a7-16c474c6a1c5",
+                    "displayName": "Where are crossings concentrating, by performance question?",
+                    "chartDatasource": {
+                        "dashboardQuery": "62e0016b-afe8-40b6-a249-7bbdbde7d82b",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesName": "HTTP request/response time",
+                                "seriesType": "LINE",
+                                "encode": {
+                                    "x": "time_bucket",
+                                    "y": "c"
+                                },
+                                "dataLabel": {},
+                                "itemStyle": {
+                                    "color": "#1a73e8"
+                                },
+                                "seriesUniqueValue": "HTTP request/response time"
+                            },
+                            {
+                                "seriesName": "DNS response time",
+                                "seriesType": "LINE",
+                                "encode": {
+                                    "x": "time_bucket",
+                                    "y": "c"
+                                },
+                                "dataLabel": {},
+                                "itemStyle": {
+                                    "color": "#eb730a"
+                                },
+                                "seriesUniqueValue": "DNS response time"
+                            },
+                            {
+                                "seriesName": "TLS handshake time",
+                                "seriesType": "LINE",
+                                "encode": {
+                                    "x": "time_bucket",
+                                    "y": "c"
+                                },
+                                "dataLabel": {},
+                                "itemStyle": {
+                                    "color": "#10a3b7"
+                                },
+                                "seriesUniqueValue": "TLS handshake time"
+                            },
+                            {
+                                "seriesName": "Byte volume",
+                                "seriesType": "LINE",
+                                "encode": {
+                                    "x": "time_bucket",
+                                    "y": "c"
+                                },
+                                "dataLabel": {},
+                                "itemStyle": {
+                                    "color": "#ec453b"
+                                },
+                                "seriesUniqueValue": "Byte volume"
+                            },
+                            {
+                                "seriesName": "Path latency",
+                                "seriesType": "LINE",
+                                "encode": {
+                                    "x": "time_bucket",
+                                    "y": "c"
+                                },
+                                "dataLabel": {},
+                                "itemStyle": {
+                                    "color": "#e51f8f"
+                                },
+                                "seriesUniqueValue": "Path latency"
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "CATEGORY",
+                                "displayName": "Time"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE",
+                                "displayName": "Count"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "top": 12,
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "seriesColumn": [
+                            "question"
+                        ],
+                        "groupingType": "Grouped"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "8089c4c14d344d9282fe8e680147052db5e6d5ca50f5847ce7039800333e77b4",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor",
+                        "trigger"
+                    ]
+                },
+                {
+                    "name": "7747aedc-4bc3-4bb4-b75c-679bea9c3ef9",
+                    "displayName": "Which internal TLS servers have consistently slow handshakes?",
+                    "description": "TLS handshake time aggregated by server IP (trigger TS, local_entity=true).",
+                    "chartDatasource": {
+                        "dashboardQuery": "0c2ef8d4-0d5d-47fd-8a75-236b8a0059d6",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "columnDefs": [
+                            {
+                                "field": "server_ip",
+                                "header": "Internal TLS server"
+                            },
+                            {
+                                "field": "crossings",
+                                "header": "Slow-handshake windows"
+                            },
+                            {
+                                "field": "total_obs",
+                                "header": "Total observations"
+                            },
+                            {
+                                "field": "crossing_rate",
+                                "header": "Crossing rate"
+                            },
+                            {
+                                "field": "worst_handshake_sec",
+                                "header": "Worst handshake (s)"
+                            },
+                            {
+                                "field": "last_seen",
+                                "header": "Last seen"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "4998a76b86133fcf73bb264a74f5c4a2b8467b5bce6b2c8ed9c8987506cbffbb",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor"
+                    ]
+                },
+                {
+                    "name": "94b9c8d5-3d29-4acb-bdfd-e4a2b55d5212",
+                    "displayName": "Total Threshold crossings",
+                    "chartDatasource": {
+                        "dashboardQuery": "b58e1b4c-608b-425b-a840-8b3dd4df33ad",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "TEXT",
+                                "label": " ",
+                                "field": "total_crossings",
+                                "metricTrendConfig": {
+                                    "metricFormat": "METRIC_FORMAT_NUMBER",
+                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
+                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
+                                }
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "b0e467c9e306d0e53a150b949dd27351cda2447a6bd47747b6f79be07504424d",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "sensor",
+                        "trigger"
+                    ]
+                },
+                {
+                    "name": "cf1e2dca-d835-4017-80f2-f68d8325644a",
+                    "displayName": "Which internal DNS resolvers are under-performing?",
+                    "description": "DNS response time aggregated by resolver IP (trigger DS, local_entity=true).",
+                    "chartDatasource": {
+                        "dashboardQuery": "27eeaa19-c787-4cda-998f-d7495600f6b9",
+                        "dataSources": [
+                            "UDM"
+                        ]
+                    },
+                    "visualization": {
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "columnDefs": [
+                            {
+                                "field": "resolver_ip",
+                                "header": "Internal DNS resolver"
+                            },
+                            {
+                                "field": "crossings",
+                                "header": "Slow-response windows"
+                            },
+                            {
+                                "field": "total_obs",
+                                "header": "Total observations"
+                            },
+                            {
+                                "field": "crossing_rate",
+                                "header": "Crossing rate"
+                            },
+                            {
+                                "field": "worst_resp_sec",
+                                "header": "Worst response (s)"
+                            },
+                            {
+                                "field": "last_seen",
+                                "header": "Last seen"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "a6a77206015f331559376b6cfd3d71ab555aa7f0347cd524820e072d8275429b",
                     "drillDownConfig": {},
                     "tokens": [
                         "sensor"
@@ -1646,115 +1688,7 @@
             ],
             "dashboardQueries": [
                 {
-                    "name": "9f0e0905-45d0-4c45-a225-9fe952e212c3",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\n((additional.fields[\"trigger\"] = \"HS\" and additional.fields[\"local_entity\"] = \"false\") or additional.fields[\"trigger\"] = \"HH\")\r\n$external_entity = if(additional.fields[\"trigger\"] = \"HH\", if(principal.domain.name != \"-\", principal.domain.name, \"unknown\"), if(principal.hostname != \"-\", principal.hostname, \"unknown\"))\r\n$identified_by = if(additional.fields[\"trigger\"] = \"HH\", \"Host header\", \"External server IP\")\r\n\r\nmatch:\r\n    $external_entity, $identified_by\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_resp_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $crossings desc\r\nlimit:\r\n    25",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "a6b27f7ecd2a4e13a3adf4af53c5422d8d6f0d3a23c93f8c34c1795c304acafc",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "df793753-7512-44d7-a8f6-68e653878f4a",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\nadditional.fields[\"local_entity\"] = \"true\"\r\ncast.as_int(additional.fields[\"crossings\"]) > 0\r\n$entity = if(principal.hostname != \"-\", principal.hostname, if(principal.domain.name != \"-\", principal.domain.name, \"unknown\"))\r\noutcome:\r\n    $Internal_Entities = count_distinct($entity)",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "2dff4b678ad47cc30da74dd0b6922d0fffb93f1a6f72ee7eddccf4c8e541427a",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "c5ebfaa7-044c-44c6-8c72-3b1587b59e92",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = \"RS\" OR additional.fields[\"trigger\"] = \"RC\"\r\nadditional.fields[\"local_entity\"] = \"true\"\r\n$host_ip = if(principal.hostname != \"-\", principal.hostname, \"unknown\")\r\n$role = if(additional.fields[\"trigger\"] = \"RS\", \"Server (RS)\", \"Client (RC)\")\r\n\r\nmatch:\r\n    $host_ip, $role\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_rtt_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n    $crossings desc\r\nlimit:\r\n    25",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "1fcf82c2d480e907f2252946e750b8afc45754999c3d6d6d4b616ea7d4deed1a",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "f77e406b-513e-4c38-b528-516c0dad7647",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\noutcome:\r\n    $total_crossings = sum(cast.as_int(additional.fields[\"crossings\"]))",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "bb047c8f095faa712d2f9ca8884cc56711abb424bb788c30bd8049b298479159",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "cbcbd096-61ed-4b92-a877-47fc1dc6fffe",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = \"QS\"\r\nadditional.fields[\"local_entity\"] = \"true\"\r\n$server_ip = if(principal.hostname != \"-\", principal.hostname, \"unknown\")\r\n\r\nmatch:\r\n    $server_ip\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_handshake_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n    $crossings desc\r\nlimit:\r\n    25",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "63ea29279e55b68ef714f034c8aaaa26f8d748019100093b707fede8f8f895a5",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "be8132cf-b1ad-44ff-999e-5d89777cfd6c",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\n$question = if(re.regex(additional.fields[\"trigger\"], `^(RS|RC)$`), \"Path latency\", if(re.regex(additional.fields[\"trigger\"], `^(DS|DD)$`), \"DNS response time\", if(re.regex(additional.fields[\"trigger\"], `^(TS|TH)$`), \"TLS handshake time\", if(re.regex(additional.fields[\"trigger\"], `^(QS|QH)$`), \"QUIC handshake time\",if(re.regex(additional.fields[\"trigger\"], `^(HS|HH)$`), \"HTTP request/response time\", if(additional.fields[\"trigger\"] = \"B\", \"Byte volume\", \"Other\"))))))\r\nmatch:\r\n    $question\r\noutcome:\r\n    $c = sum(cast.as_int(additional.fields[\"crossings\"]))\r\n    $a = arrays.index_to_str(array_distinct(if(re.regex(additional.fields[\"trigger\"], `^(RS|RC)$`), \"Path latency\", if(re.regex(additional.fields[\"trigger\"], `^(DS|DD)$`), \"DNS response time\", if(re.regex(additional.fields[\"trigger\"], `^(TS|TH)$`), \"TLS handshake time\", if(re.regex(additional.fields[\"trigger\"], `^(QS|QH)$`), \"QUIC handshake time\",if(re.regex(additional.fields[\"trigger\"], `^(HS|HH)$`), \"HTTP request/response time\", if(additional.fields[\"trigger\"] = \"B\", \"Byte volume\", \"Other\"))))))), 0)\r\n    $top_question = strings.concat($a, \" (\", cast.as_string($c), \")\")\r\norder:\r\n    $c desc\r\nlimit:\r\n    1",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "347689f63511a88e99c78763f4c772a4b38fe3fc6cc5ff868e8234b3ff7440ae",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "7acc3d75-66cc-4896-9cc6-ddf155faab72",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\n$performance_question = if(additional.fields[\"trigger\"] = \"RS\", \"Server RTT (path latency)\", if(additional.fields[\"trigger\"] = \"RC\", \"Client RTT (path latency)\", if(additional.fields[\"trigger\"] = \"DS\", \"DNS response time (by resolver)\", if(additional.fields[\"trigger\"] = \"DD\", \"DNS response time (by domain)\", if(additional.fields[\"trigger\"] = \"TS\", \"TLS handshake (by server IP)\", if(additional.fields[\"trigger\"] = \"TH\", \"TLS handshake (by SNI)\", if(additional.fields[\"trigger\"] = \"QS\", \"QUIC handshake (by server IP)\", if(additional.fields[\"trigger\"] = \"QH\", \"QUIC handshake (by SNI)\", if(additional.fields[\"trigger\"] = \"HS\", \"HTTP request/response (by server IP)\", if(additional.fields[\"trigger\"] = \"HH\", \"HTTP request/response (by Host header)\", if(additional.fields[\"trigger\"] = \"B\", \"IP byte volume\", \"Unknown\")))))))))))\r\n$uid = network.session_id\r\nmatch:\r\n    $uid\r\noutcome:\r\n    $performance_question_out = array_distinct($performance_question)\r\n    $scope = array_distinct(if(additional.fields[\"local_entity\"] = \"true\", \"Internal\", if(additional.fields[\"local_entity\"] = \"false\", \"External\", if(re.regex(additional.fields[\"trigger\"], `^(DD|TH|QH|HH)$`), \"External (name-based)\", \"Unknown\"))))\r\n    $entity = array_distinct(if(principal.domain.name != \"-\", principal.domain.name, if(principal.hostname != \"-\", principal.hostname, \"unknown\")))\r\n    $crossings = max(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = max(cast.as_float(additional.fields[\"total\"]))\r\n    $worst_value = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $window = max(network.session_duration.seconds)\r\n    $reply_rate = array_distinct(additional.fields[\"reply_rate\"])\r\n    $sensor = array_distinct(observer.hostname)\r\n    $when = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\n    $target_dashboard = array_distinct(if(re.regex($performance_question, `^DNS`), \"corelight_data_dns\", if(re.regex($performance_question, `^HTTP`), \"corelight_data_http\", if(re.regex($performance_question, `^TLS`), \"corelight_data_ssl\", if(re.regex($performance_question, `^QUIC|^IP`), \"corelight_data_connections\", \"unknown\")))))\r\norder:\r\n    $when desc\r\nlimit:\r\n    500",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "87716124bbbae9109e7a457d6e3025b1379b8607cf3da65aed92d11352ab1f4c",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "6b907142-aceb-42ee-9d37-54678a407dc9",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = \"B\"\r\nadditional.fields[\"local_entity\"] = \"true\"\r\n$host_ip = if(principal.hostname != \"-\", principal.hostname, \"unknown\")\r\n\r\nmatch:\r\n    $host_ip\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $sent_bytes = math.round(sum(network.sent_bytes)/1073741824, 2)\r\n    $recv_bytes = math.round(sum(network.received_bytes)/1073741824, 2)\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $sent_bytes desc\r\nlimit:\r\n    25",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "e2357c382858ef8ad457643dddb8f5194ec5df1f5ad22db96bd9df4ef7a09f0c",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "f54583d1-15ae-4f33-b95a-d585ebfc5706",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = \"B\"\r\nadditional.fields[\"local_entity\"] = \"false\"\r\n$host_ip = if(principal.hostname != \"-\", principal.hostname, \"unknown\")\r\n\r\nmatch:\r\n    $host_ip\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $sent_bytes = math.round(sum(network.sent_bytes)/1073741824, 2)\r\n    $recv_bytes = math.round(sum(network.received_bytes)/1073741824, 2)\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $recv_bytes desc\r\nlimit:\r\n    25",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "b36d70a6b55f318882fa37118f6746cacc3936bc1ff3444b43f4abdac4441d9d",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "1bcfcd62-0391-4fc4-b370-3af3f864b0f2",
+                    "name": "aaba003e-322f-420e-96f7-65d0e9958728",
                     "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\nadditional.fields[\"reply_rate\"] != \"\"\r\n$rep_r = if(cast.as_float(re.capture(additional.fields[\"reply_rate\"], `^(\\d+)/`)) != 0 and cast.as_float(re.capture(additional.fields[\"reply_rate\"], `/(\\d+)$`)) > 0, cast.as_float(re.capture(additional.fields[\"reply_rate\"], `^(\\d+)/`)), 0.0)\r\n$sent_r = if(cast.as_float(re.capture(additional.fields[\"reply_rate\"], `^(\\d+)/`)) != 0 and cast.as_float(re.capture(additional.fields[\"reply_rate\"], `/(\\d+)$`)) > 0, cast.as_float(re.capture(additional.fields[\"reply_rate\"], `/(\\d+)$`)), 1.0)\r\noutcome:\r\n    $r_sum = sum($rep_r / $sent_r)\r\n    $r_count = count($rep_r / $sent_r)\r\n    $r = if($r_count > 0, math.round($r_sum* 100.0/$r_count, 1), 0.0)",
                     "input": {
                         "relativeTime": {
@@ -1762,35 +1696,23 @@
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "eaa4190283f511848c3b2f538824e841f055f5b432db9344209e0289a8aa1385",
+                    "etag": "097405a44102979643a5b82c9259c5f96c422215595176736c6687d40dab34fe",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "1b92bb4f-dad5-4ee9-ac8a-77d0b94d1f6b",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\nadditional.fields[\"reply_rate\"] != \"\"\r\n$time_bucket = timestamp.get_timestamp(metadata.event_timestamp.seconds, \"%Y-%m-%d %H:00:00\", \"UTC\")\r\n$rep_r = if(cast.as_float(re.capture(additional.fields[\"reply_rate\"], `^(\\d+)/`)) != 0 and cast.as_float(re.capture(additional.fields[\"reply_rate\"], `/(\\d+)$`)) > 0, cast.as_float(re.capture(additional.fields[\"reply_rate\"], `^(\\d+)/`)), 0.0)\r\n$sent_r = if(cast.as_float(re.capture(additional.fields[\"reply_rate\"], `^(\\d+)/`)) != 0 and cast.as_float(re.capture(additional.fields[\"reply_rate\"], `/(\\d+)$`)) > 0, cast.as_float(re.capture(additional.fields[\"reply_rate\"], `/(\\d+)$`)), 1.0)\r\nmatch:\r\n    $time_bucket\r\noutcome:\r\n    $r_sum = sum($rep_r / $sent_r)\r\n    $r_count = count($rep_r / $sent_r)\r\n    $r = if($r_count > 0, math.round($r_sum/$r_count, 2), 0.0)\r\norder:\r\n    $time_bucket, $r asc",
+                    "name": "db4de9ce-9c1b-4db1-8378-226dbdab7a70",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\n$performance_question = if(additional.fields[\"trigger\"] = \"RS\", \"Server RTT (path latency)\", if(additional.fields[\"trigger\"] = \"RC\", \"Client RTT (path latency)\", if(additional.fields[\"trigger\"] = \"DS\", \"DNS response time (by resolver)\", if(additional.fields[\"trigger\"] = \"DD\", \"DNS response time (by domain)\", if(additional.fields[\"trigger\"] = \"TS\", \"TLS handshake (by server IP)\", if(additional.fields[\"trigger\"] = \"TH\", \"TLS handshake (by SNI)\", if(additional.fields[\"trigger\"] = \"QS\", \"QUIC handshake (by server IP)\", if(additional.fields[\"trigger\"] = \"QH\", \"QUIC handshake (by SNI)\", if(additional.fields[\"trigger\"] = \"HS\", \"HTTP request/response (by server IP)\", if(additional.fields[\"trigger\"] = \"HH\", \"HTTP request/response (by Host header)\", if(additional.fields[\"trigger\"] = \"B\", \"IP byte volume\", \"Unknown\")))))))))))\r\n$uid = network.session_id\r\nmatch:\r\n    $uid\r\noutcome:\r\n    $performance_question_out = array_distinct($performance_question)\r\n    $scope = array_distinct(if(additional.fields[\"local_entity\"] = \"true\", \"Internal\", if(additional.fields[\"local_entity\"] = \"false\", \"External\", if(re.regex(additional.fields[\"trigger\"], `^(DD|TH|QH|HH)$`), \"External (name-based)\", \"Unknown\"))))\r\n    $entity = array_distinct(if(principal.domain.name != \"-\", principal.domain.name, if(principal.hostname != \"-\", principal.hostname, \"unknown\")))\r\n    $crossings = max(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = max(cast.as_float(additional.fields[\"total\"]))\r\n    $worst_value = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $window = max(network.session_duration.seconds)\r\n    $reply_rate = array_distinct(additional.fields[\"reply_rate\"])\r\n    $sensor = array_distinct(observer.hostname)\r\n    $when = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\n    $target_dashboard = array_distinct(if(re.regex($performance_question, `^DNS`), \"corelight_data_dns\", if(re.regex($performance_question, `^HTTP`), \"corelight_data_http\", if(re.regex($performance_question, `^TLS`), \"corelight_data_ssl\", if(re.regex($performance_question, `^QUIC|^IP`), \"corelight_data_connections\", \"unknown\")))))\r\norder:\r\n    $when desc\r\nlimit:\r\n    500",
                     "input": {
                         "relativeTime": {
                             "timeUnit": "DAY",
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "bafc309a223da43a4305267128f26de70b8222ef1701505ae4f98f0303d0cde6",
+                    "etag": "7464a5ce7757d96121020e86044df28c5c239b5a9b0e7a73aee3276097c9ad78",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "b3a46904-7aec-4120-b85e-e3f8d5e42642",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\n((additional.fields[\"trigger\"] = \"QS\" and additional.fields[\"local_entity\"] = \"false\") or additional.fields[\"trigger\"] = \"QH\")\r\n$external_entity = if(additional.fields[\"trigger\"] = \"QH\", if(principal.domain.name != \"-\", principal.domain.name, \"unknown\"), if(principal.hostname != \"-\", principal.hostname, \"unknown\"))\r\n$identified_by = if(additional.fields[\"trigger\"] = \"QH\", \"SNI\", \"External server IP\")\r\n\r\nmatch:\r\n    $external_entity, $identified_by\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_handshake_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $crossings desc\r\nlimit:\r\n    25",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "2d6e4303649bfd045f011d86665680939751137afed4ca3a5806abd41b312854",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "8f2c790e-9b3b-4e80-8df5-330fb8534050",
+                    "name": "38f33c89-d122-43a6-b930-b4c9fec0098f",
                     "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\n$question = if(re.regex(additional.fields[\"trigger\"], `^(RS|RC)$`), \"Path latency\", if(re.regex(additional.fields[\"trigger\"], `^(DS|DD)$`), \"DNS response time\", if(re.regex(additional.fields[\"trigger\"], `^(TS|TH)$`), \"TLS handshake time\", if(re.regex(additional.fields[\"trigger\"], `^(QS|QH)$`), \"QUIC handshake time\",if(re.regex(additional.fields[\"trigger\"], `^(HS|HH)$`), \"HTTP request/response time\", if(additional.fields[\"trigger\"] = \"B\", \"Byte volume\", \"Other\"))))))\r\n$scope = if(additional.fields[\"local_entity\"] = \"true\", \"Internal Entity\", if(additional.fields[\"local_entity\"] = \"false\", \"External Entity\", if(re.regex(additional.fields[\"trigger\"], `^(DD|TH|QH|HH)$`), \"External Entity\", \"Unknown\")))\r\nmatch:\r\n    $question, $scope\r\noutcome:\r\n    $crossings = sum(cast.as_int(additional.fields[\"crossings\"]))\r\norder:\r\n    $crossings asc",
                     "input": {
                         "relativeTime": {
@@ -1798,23 +1720,47 @@
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "895a016cef92feca7c52def98392f7ee42fd67d6011efc24afd3e3595a64b879",
+                    "etag": "ff4658d99c712102e786ba25c9126f77bfc587389f2d4a563a566ed588cb20b8",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "e0a73030-fbac-4508-84e2-0eaf2b608596",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = \"TS\"\r\nadditional.fields[\"local_entity\"] = \"true\"\r\n$server_ip = if(principal.hostname != \"-\", principal.hostname, \"unknown\")\r\n\r\nmatch:\r\n    $server_ip\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_handshake_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $crossings desc\r\nlimit:\r\n    25",
+                    "name": "b58e1b4c-608b-425b-a840-8b3dd4df33ad",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\noutcome:\r\n    $total_crossings = sum(cast.as_int(additional.fields[\"crossings\"]))",
                     "input": {
                         "relativeTime": {
                             "timeUnit": "DAY",
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "0ad50abc36d10a9aaca344803b7a39315ee53dfa4c77bb6ad09f5f4d275b17ee",
+                    "etag": "d700ee4eecf23b54dbcc36954bdce688c8b1d993df67219831c6477f1539a6a5",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "91527c17-c20e-4238-9532-d9ac78bad21f",
+                    "name": "c15e9b2f-bb03-45ec-b50a-99ed3158b146",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = \"B\"\r\nadditional.fields[\"local_entity\"] = \"true\"\r\n$host_ip = if(principal.hostname != \"-\", principal.hostname, \"unknown\")\r\n\r\nmatch:\r\n    $host_ip\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $sent_bytes = math.round(sum(network.sent_bytes)/1073741824, 2)\r\n    $recv_bytes = math.round(sum(network.received_bytes)/1073741824, 2)\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $sent_bytes desc\r\nlimit:\r\n    25",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "4cd02c7d8cf42977eb52df942956afeb0fb823620b80361510f8975b3c392c27",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "69b8bbd5-5f57-4e59-9f97-d197a1e97d12",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\n$question = if(re.regex(additional.fields[\"trigger\"], `^(RS|RC)$`), \"Path latency\", if(re.regex(additional.fields[\"trigger\"], `^(DS|DD)$`), \"DNS response time\", if(re.regex(additional.fields[\"trigger\"], `^(TS|TH)$`), \"TLS handshake time\", if(re.regex(additional.fields[\"trigger\"], `^(QS|QH)$`), \"QUIC handshake time\",if(re.regex(additional.fields[\"trigger\"], `^(HS|HH)$`), \"HTTP request/response time\", if(additional.fields[\"trigger\"] = \"B\", \"Byte volume\", \"Other\"))))))\r\nmatch:\r\n    $question\r\noutcome:\r\n    $c = sum(cast.as_int(additional.fields[\"crossings\"]))\r\n    $a = arrays.index_to_str(array_distinct(if(re.regex(additional.fields[\"trigger\"], `^(RS|RC)$`), \"Path latency\", if(re.regex(additional.fields[\"trigger\"], `^(DS|DD)$`), \"DNS response time\", if(re.regex(additional.fields[\"trigger\"], `^(TS|TH)$`), \"TLS handshake time\", if(re.regex(additional.fields[\"trigger\"], `^(QS|QH)$`), \"QUIC handshake time\",if(re.regex(additional.fields[\"trigger\"], `^(HS|HH)$`), \"HTTP request/response time\", if(additional.fields[\"trigger\"] = \"B\", \"Byte volume\", \"Other\"))))))), 0)\r\n    $top_question = strings.concat($a, \" (\", cast.as_string($c), \")\")\r\norder:\r\n    $c desc\r\nlimit:\r\n    1",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "0aa09e12e87d84ae85cb3c88627728020895be17576f52eabf78adb42751f024",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "62e0016b-afe8-40b6-a249-7bbdbde7d82b",
                     "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\n$question = if(re.regex(additional.fields[\"trigger\"], `^(RS|RC)$`), \"Path latency\", if(re.regex(additional.fields[\"trigger\"], `^(DS|DD)$`), \"DNS response time\", if(re.regex(additional.fields[\"trigger\"], `^(TS|TH)$`), \"TLS handshake time\", if(re.regex(additional.fields[\"trigger\"], `^(QS|QH)$`), \"QUIC handshake time\",if(re.regex(additional.fields[\"trigger\"], `^(HS|HH)$`), \"HTTP request/response time\", if(additional.fields[\"trigger\"] = \"B\", \"Byte volume\", \"Other\"))))))\r\n$time_bucket = timestamp.get_timestamp(metadata.event_timestamp.seconds, \"%Y-%m-%d %H:00:00\", \"UTC\")\r\nmatch:\r\n    $time_bucket, $question\r\noutcome:\r\n    $c = sum(cast.as_int(additional.fields[\"crossings\"]))\r\norder:\r\n    $time_bucket, $c asc",
                     "input": {
                         "relativeTime": {
@@ -1822,59 +1768,11 @@
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "85cb196cac0dd3446c7d3860b420022f3d97cbe1009fcfe622d352c3cbed62ad",
+                    "etag": "10998f6460d04ba7ad3508945a54faa2f140b3dc3cb8cf6ab39742668ea6b126",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "acea0982-0c34-4770-a7da-745b2f16bb70",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\n(additional.fields[\"local_entity\"] = \"false\" OR re.regex(additional.fields[\"trigger\"], `^(DD|TH|QH|HH)$`))\r\ncast.as_int(additional.fields[\"crossings\"]) > 0\r\n$entity = if(principal.domain.name != \"-\", principal.domain.name, if(principal.hostname != \"-\", principal.hostname, \"unknown\"))\r\noutcome:\r\n    $external_entities = count_distinct($entity)",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "56f8cc25bb64af98758e889f2c99bb572469b7539fe79941315b034e25e93f03",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "efcd6292-1492-4013-a8f0-c2970bbec3d2",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\n((additional.fields[\"trigger\"] = \"TS\" and additional.fields[\"local_entity\"] = \"false\") or additional.fields[\"trigger\"] = \"TH\")\r\n$external_entity = if(additional.fields[\"trigger\"] = \"TH\", if(principal.domain.name != \"-\", principal.domain.name, \"unknown\"), if(principal.hostname != \"-\", principal.hostname, \"unknown\"))\r\n$identified_by = if(additional.fields[\"trigger\"] = \"TH\", \"SNI\", \"External server IP\")\r\n\r\nmatch:\r\n    $external_entity, $identified_by\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_handshake_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $crossings desc\r\nlimit:\r\n    25",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "3f9984799cb50b30683aa952fbcb7afb42f98c97022a62aeac9f656d4379fda0",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "0c6aedb0-080a-4943-b7eb-2fb66501eebd",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = \"DS\"\r\nadditional.fields[\"local_entity\"] = \"true\"\r\n$resolver_ip = if(principal.hostname != \"-\", principal.hostname, \"unknown\")\r\n\r\nmatch:\r\n    $resolver_ip\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_resp_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $crossings desc\r\nlimit:\r\n    25",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "dc0512c28af2268bb658613674455cf269e24d7c07a2098d94c641eff7456724",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "cc1dd742-84ca-4d36-8ee2-43894df1daae",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\n((additional.fields[\"trigger\"] = \"DS\" and additional.fields[\"local_entity\"] = \"false\") or additional.fields[\"trigger\"] = \"DD\")\r\n$external_entity = if(additional.fields[\"trigger\"] = \"DD\", if(principal.domain.name != \"-\", principal.domain.name, \"unknown\"), if(principal.hostname != \"-\", principal.hostname, \"unknown\"))\r\n$identified_by = if(additional.fields[\"trigger\"] = \"DD\", \"Query name\", \"External resolver IP\")\r\n\r\nmatch:\r\n    $external_entity, $identified_by\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_resp_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $crossings desc\r\nlimit:\r\n    25",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "cff37d29893d406e0602c4ee50aad737bf03232a14c94d5c03b3930ce112b415",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "73655981-36b2-4fcc-af7a-a6cf6a924952",
+                    "name": "68154d54-c534-4161-b7f4-25ed83fc2211",
                     "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = \"HS\"\r\nadditional.fields[\"local_entity\"] = \"true\"\r\n$server_ip = if(principal.hostname != \"-\", principal.hostname, \"unknown\")\r\n\r\nmatch:\r\n    $server_ip\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_resp_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n    $crossings desc\r\nlimit:\r\n    25",
                     "input": {
                         "relativeTime": {
@@ -1882,7 +1780,151 @@
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "dc22897bc1d4775c987a66a3c057bebe002c503f1db56ba0d508bcf44b5b7ba5",
+                    "etag": "89147560c4f190c68de91d10677c982b76582fd9b634564eb24b1f5f792e1df5",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "b021d370-11e6-420e-99ff-6bc9a35bc143",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\n((additional.fields[\"trigger\"] = \"DS\" and additional.fields[\"local_entity\"] = \"false\") or additional.fields[\"trigger\"] = \"DD\")\r\n$external_entity = if(additional.fields[\"trigger\"] = \"DD\", if(principal.domain.name != \"-\", principal.domain.name, \"unknown\"), if(principal.hostname != \"-\", principal.hostname, \"unknown\"))\r\n$identified_by = if(additional.fields[\"trigger\"] = \"DD\", \"Query name\", \"External resolver IP\")\r\n\r\nmatch:\r\n    $external_entity, $identified_by\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_resp_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $crossings desc\r\nlimit:\r\n    25",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "119a4bd8593cffefa330d0eb8dd6de886796bf5dcd8df75ab690d6cfef230638",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "44ecc571-899f-4fc1-8e42-da8c4556dd43",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\n((additional.fields[\"trigger\"] = \"HS\" and additional.fields[\"local_entity\"] = \"false\") or additional.fields[\"trigger\"] = \"HH\")\r\n$external_entity = if(additional.fields[\"trigger\"] = \"HH\", if(principal.domain.name != \"-\", principal.domain.name, \"unknown\"), if(principal.hostname != \"-\", principal.hostname, \"unknown\"))\r\n$identified_by = if(additional.fields[\"trigger\"] = \"HH\", \"Host header\", \"External server IP\")\r\n\r\nmatch:\r\n    $external_entity, $identified_by\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_resp_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $crossings desc\r\nlimit:\r\n    25",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "c8f33bb9106dbc4eb3300efd9fdd7900adbc0563d7f1ac14031cd3ff1879de2c",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "24848b3e-3d8b-42e6-a142-ce87878349eb",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\nadditional.fields[\"local_entity\"] = \"true\"\r\ncast.as_int(additional.fields[\"crossings\"]) > 0\r\n$entity = if(principal.hostname != \"-\", principal.hostname, if(principal.domain.name != \"-\", principal.domain.name, \"unknown\"))\r\noutcome:\r\n    $Internal_Entities = count_distinct($entity)",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "db5e592885d0bce8cde898ad8697cca2bed85dccc3bc8baf83258fcb3290e3cf",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "4b0e0773-a2d3-4701-89e6-4088c5f0adfe",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\n((additional.fields[\"trigger\"] = \"QS\" and additional.fields[\"local_entity\"] = \"false\") or additional.fields[\"trigger\"] = \"QH\")\r\n$external_entity = if(additional.fields[\"trigger\"] = \"QH\", if(principal.domain.name != \"-\", principal.domain.name, \"unknown\"), if(principal.hostname != \"-\", principal.hostname, \"unknown\"))\r\n$identified_by = if(additional.fields[\"trigger\"] = \"QH\", \"SNI\", \"External server IP\")\r\n\r\nmatch:\r\n    $external_entity, $identified_by\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_handshake_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $crossings desc\r\nlimit:\r\n    25",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "88f1f014e33dd4042a7558289c81174bb45af0d55d70cf3cc25883aaf51d19b5",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "b1a0f11b-2af4-4f88-9d03-ddc149af05b4",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = \"B\"\r\nadditional.fields[\"local_entity\"] = \"false\"\r\n$host_ip = if(principal.hostname != \"-\", principal.hostname, \"unknown\")\r\n\r\nmatch:\r\n    $host_ip\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $sent_bytes = math.round(sum(network.sent_bytes)/1073741824, 2)\r\n    $recv_bytes = math.round(sum(network.received_bytes)/1073741824, 2)\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $recv_bytes desc\r\nlimit:\r\n    25",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "d53c8a8c499a00fb4ff74fc3c81872491c48fb8c7c6591dbf488db56d92a8d1d",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "0c2ef8d4-0d5d-47fd-8a75-236b8a0059d6",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = \"TS\"\r\nadditional.fields[\"local_entity\"] = \"true\"\r\n$server_ip = if(principal.hostname != \"-\", principal.hostname, \"unknown\")\r\n\r\nmatch:\r\n    $server_ip\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_handshake_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $crossings desc\r\nlimit:\r\n    25",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "76ee9720f071f8ddf2af46da50135b556d1cb332eefcada7bbeecfa62cd0af7d",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "ac9ef2e6-919e-4094-bcff-87245199c420",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = \"QS\"\r\nadditional.fields[\"local_entity\"] = \"true\"\r\n$server_ip = if(principal.hostname != \"-\", principal.hostname, \"unknown\")\r\n\r\nmatch:\r\n    $server_ip\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_handshake_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n    $crossings desc\r\nlimit:\r\n    25",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "0f0bf2533420ee5b812e2e5ece5083b2b529fb93c33a13c937ee699bfc2be0b5",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "27eeaa19-c787-4cda-998f-d7495600f6b9",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = \"DS\"\r\nadditional.fields[\"local_entity\"] = \"true\"\r\n$resolver_ip = if(principal.hostname != \"-\", principal.hostname, \"unknown\")\r\n\r\nmatch:\r\n    $resolver_ip\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_resp_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $crossings desc\r\nlimit:\r\n    25",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "c9d44441a53ba90c31325637c90d3aa3a5e6e7f902891d1514a5a4adc2004cf0",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "5b3aa17c-b8c8-4a1f-9063-15b42070dda5",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\n((additional.fields[\"trigger\"] = \"TS\" and additional.fields[\"local_entity\"] = \"false\") or additional.fields[\"trigger\"] = \"TH\")\r\n$external_entity = if(additional.fields[\"trigger\"] = \"TH\", if(principal.domain.name != \"-\", principal.domain.name, \"unknown\"), if(principal.hostname != \"-\", principal.hostname, \"unknown\"))\r\n$identified_by = if(additional.fields[\"trigger\"] = \"TH\", \"SNI\", \"External server IP\")\r\n\r\nmatch:\r\n    $external_entity, $identified_by\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_handshake_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n   $crossings desc\r\nlimit:\r\n    25",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "4c669bc464d427b7d9e81ff7b92980c1056e2ef79a9035f08ead06910300dff9",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "1128098b-a495-4fa8-8b62-034f95bd48f8",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = \"RS\" OR additional.fields[\"trigger\"] = \"RC\"\r\nadditional.fields[\"local_entity\"] = \"true\"\r\n$host_ip = if(principal.hostname != \"-\", principal.hostname, \"unknown\")\r\n$role = if(additional.fields[\"trigger\"] = \"RS\", \"Server (RS)\", \"Client (RC)\")\r\n\r\nmatch:\r\n    $host_ip, $role\r\noutcome:\r\n    $crossings = sum(cast.as_float(additional.fields[\"crossings\"]))\r\n    $total_obs = sum(cast.as_float(additional.fields[\"total\"]))\r\n    $crossing_rate = if($total_obs > 0, math.round($crossings/$total_obs, 3), 0.0)\r\n    $worst_rtt_sec = math.round(max(if(additional.fields[\"max_val\"] != \"-\" and additional.fields[\"max_val\"] != \"\", cast.as_float(additional.fields[\"max_val\"]), 0.0)), 3)\r\n    $last_seen = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\")\r\norder:\r\n    $crossings desc\r\nlimit:\r\n    25",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "f5d8fb09d8786abb6b4d4c077ca02b455605c138667438d69528a5b8a3765257",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "c46a15de-9c50-40a8-a17e-f37948a0648d",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\nadditional.fields[\"reply_rate\"] != \"\"\r\n$time_bucket = timestamp.get_timestamp(metadata.event_timestamp.seconds, \"%Y-%m-%d %H:00:00\", \"UTC\")\r\n$rep_r = if(cast.as_float(re.capture(additional.fields[\"reply_rate\"], `^(\\d+)/`)) != 0 and cast.as_float(re.capture(additional.fields[\"reply_rate\"], `/(\\d+)$`)) > 0, cast.as_float(re.capture(additional.fields[\"reply_rate\"], `^(\\d+)/`)), 0.0)\r\n$sent_r = if(cast.as_float(re.capture(additional.fields[\"reply_rate\"], `^(\\d+)/`)) != 0 and cast.as_float(re.capture(additional.fields[\"reply_rate\"], `/(\\d+)$`)) > 0, cast.as_float(re.capture(additional.fields[\"reply_rate\"], `/(\\d+)$`)), 1.0)\r\nmatch:\r\n    $time_bucket\r\noutcome:\r\n    $r_sum = sum($rep_r / $sent_r)\r\n    $r_count = count($rep_r / $sent_r)\r\n    $r = if($r_count > 0, math.round($r_sum/$r_count, 2), 0.0)\r\norder:\r\n    $time_bucket, $r asc",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "44982bb5152c42650433aafdde26110c22202f23b222573afe42af92a0ee2381",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "2f7f97ee-5528-441b-840b-00222386d5d9",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"net_perf\"\r\nobserver.hostname = /$sensor$/ nocase\r\nadditional.fields[\"trigger\"] = /$trigger$/ nocase\r\n(additional.fields[\"local_entity\"] = \"false\" OR re.regex(additional.fields[\"trigger\"], `^(DD|TH|QH|HH)$`))\r\ncast.as_int(additional.fields[\"crossings\"]) > 0\r\n$entity = if(principal.domain.name != \"-\", principal.domain.name, if(principal.hostname != \"-\", principal.hostname, \"unknown\"))\r\noutcome:\r\n    $external_entities = count_distinct($entity)",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "23c274652836e804807d71899541892bc90a6c651aa324f87860c2266a96d1e9",
                     "dialect": "YL2"
                 }
             ]
