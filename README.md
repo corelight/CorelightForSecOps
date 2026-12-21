@@ -11499,18 +11499,8 @@ The following table lists the log fields of the <code>corelight_ml_results</code
 <td></td>
 </tr>
 <tr>
-<td><code>model_version</code></td>
-<td><code>metadata.product_version</code></td>
-<td></td>
-</tr>
-<tr>
 <td><code>predicted_tag_name (string)</code></td>
 <td><code>security_result.rule_name</code></td>
-<td></td>
-</tr>
-<tr>
-<td><code>predicted_tag_id</code></td>
-<td><code>security_result.detection_fields[predicted_tag_id]</code></td>
 <td></td>
 </tr>
 <tr>
@@ -11519,38 +11509,8 @@ The following table lists the log fields of the <code>corelight_ml_results</code
 <td></td>
 </tr>
 <tr>
-<td><code>attack_probability</code></td>
-<td><code>security_result.detection_fields[attack_probability]</code></td>
-<td></td>
-</tr>
-<tr>
-<td><code>probability_distribution</code></td>
-<td><code>security_result.detection_fields[probability_distribution]</code></td>
-<td></td>
-</tr>
-<tr>
 <td><code>feature_contribution</code></td>
 <td><code>security_result.detection_fields[feature_contribution]</code></td>
-<td></td>
-</tr>
-<tr>
-<td><code>feature_values</code></td>
-<td><code>security_result.detection_fields[feature_values]</code></td>
-<td></td>
-</tr>
-<tr>
-<td><code>feature_importance</code></td>
-<td><code>security_result.detection_fields[feature_importance]</code></td>
-<td></td>
-</tr>
-<tr>
-<td><code>feature_differences</code></td>
-<td><code>security_result.detection_fields[feature_differences]</code></td>
-<td></td>
-</tr>
-<tr>
-<td><code>pipeline</code></td>
-<td><code>additional.fields[pipeline]</code></td>
 <td></td>
 </tr>
 <tr>
@@ -11559,18 +11519,88 @@ The following table lists the log fields of the <code>corelight_ml_results</code
 <td></td>
 </tr>
 <tr>
-<td><code>entity</code></td>
-<td><code>additional.fields[entity]</code></td>
-<td></td>
-</tr>
-<tr>
 <td><code>nearest_ref_domain</code></td>
 <td><code>additional.fields[nearest_ref_domain]</code></td>
 <td></td>
 </tr>
 <tr>
-<td><code>model_alias</code></td>
-<td><code>additional.fields[model_alias]</code></td>
+<td><code>finding.src_ip (string - addr)</code></td>
+<td><code>security_result.detection_fields[finding.src_ip]</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>finding.src_port (integer - port)</code></td>
+<td><code>security_result.detection_fields[finding.src_port]</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>finding.dst_ip (string - addr)</code></td>
+<td><code>security_result.detection_fields[finding.dst_ip]</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>finding.dst_port (integer - port)</code></td>
+<td><code>security_result.detection_fields[finding.dst_port]</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>finding.name (string)</code></td>
+<td><code>security_result.summary</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>finding.description (string)</code></td>
+<td><code>security_result.description</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>finding.norm_severity (integer)</code></td>
+<td><code>security_result.detection_fields[finding.norm_severity]</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>finding.norm_severity_description (string)</code></td>
+<td><code>security_result.severity</code></td>
+<td>The <code>finding.norm_severity_description</code> log field is converted to uppercase. If the value is <code>LOW</code>, <code>MEDIUM</code>, <code>HIGH</code> or <code>CRITICAL</code>, then it is mapped to the <code>security_result.severity</code> UDM field.</td>
+</tr>
+<tr>
+<td><code>finding.confidence (number - double)</code></td>
+<td><code>security_result.confidence_score</code></td>
+<td>If the <code>finding.confidence</code> log field value is a valid number, then it is mapped to the <code>security_result.confidence_score</code> UDM field.</td>
+</tr>
+<tr>
+<td><code>finding.app_proto (string)</code></td>
+<td><code>security_result.detection_fields[finding.app_proto]</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>finding.file_mime_type (string)</code></td>
+<td><code>security_result.detection_fields[finding.file_mime_type]</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>finding.mitre.tactic_ids (array[string] - vector of string)</code></td>
+<td><code>security_result.attack_details.tactics.id</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>finding.mitre.tactic_names (array[string] - vector of string)</code></td>
+<td><code>security_result.attack_details.tactics.name</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>finding.mitre.technique_ids (array[string] - vector of string)</code></td>
+<td><code>security_result.attack_details.techniques.id</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>finding.mitre.technique_names (array[string] - vector of string)</code></td>
+<td><code>security_result.attack_details.techniques.name</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>finding.is_finding (boolean - bool)</code></td>
+<td><code>security_result.detection_fields[finding.is_finding]</code></td>
 <td></td>
 </tr>
 <tr>
