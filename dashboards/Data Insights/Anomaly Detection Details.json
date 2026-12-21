@@ -2,7 +2,7 @@
     "dashboards": [
         {
             "dashboard": {
-                "name": "64dc9c88-80b0-44d5-9e61-472721d0c14c",
+                "name": "d511f41a-f11f-4ac5-a8df-ac0529047502",
                 "displayName": "Corelight → Data Insights → Anomaly Detection Details",
                 "definition": {
                     "filters": [
@@ -20,24 +20,24 @@
                             ],
                             "displayName": "Global Time Filter",
                             "chartIds": [
-                                "628cc47e-24ea-4a01-8f2c-9db4cabcd05e",
-                                "c7b507fa-a8e7-49b1-a7fa-4313b9a03737",
-                                "02bfcadc-ded3-4730-8b28-1c5866dfe60c",
-                                "f0af5873-0376-4c84-8e70-8155938be2a0",
-                                "e51aa113-6098-465a-8a74-c11213ec6964",
-                                "2f0962b7-0af2-4352-9391-b35ff7ce21bf",
-                                "6fcc62b4-8c9f-470e-8dcc-dcf78888f354",
-                                "718d2a07-b01c-4da9-9748-dd47a131d271",
-                                "ce207c4d-3cf7-48be-bdc8-eb378d4d8d77",
-                                "09a08884-7ab9-47a2-9f3f-ea760e0ea93b",
-                                "7a156ad8-74a9-4ad2-9e18-9a150590c128",
-                                "37bddd2f-4848-46ad-9186-20edc8e41873",
-                                "b9d81cae-50b5-43f3-8b43-b540577a701d",
-                                "366940a7-b58c-46aa-ad33-ab2c7c7bcfbd",
-                                "655f303e-3ba6-4903-9e50-f23764a215e6",
-                                "54215cd1-bc9a-4489-a2c4-325956c80896",
-                                "b25469c8-5288-42fb-a91d-61f2ade5a233",
-                                "cfc421f5-c9db-408a-a022-fa8d4aa4e39e"
+                                "5b4d0eb7-4608-4785-afa4-6b68931a9b6d",
+                                "b33daac2-0844-4af7-a0a0-6ad5df24722f",
+                                "f7fcacd5-3170-491c-9713-1781c80d0ece",
+                                "1706ee77-37cc-444d-b3ae-e555a65ddfdc",
+                                "87305aca-8a41-4837-9aff-ee72baa74d5e",
+                                "4dd96cb0-16e2-492c-b8e7-211e903fb6cc",
+                                "10c95661-4a24-4454-9250-6d533a902ac7",
+                                "78cc3088-8bac-46e3-86b7-9f81b86cc7f6",
+                                "389bd464-9e87-4016-ae45-e39709d5f8fc",
+                                "1fd64f7b-38dc-463b-a547-ef24da22f093",
+                                "130357e5-3f8a-4146-8c6f-dc3655ef31b9",
+                                "0598927b-5f8e-44a6-880f-835129dcaddc",
+                                "fc50525a-d4d2-4a6f-9dda-2902b6367385",
+                                "6bbe6f16-ec74-440a-95ad-616566923416",
+                                "94956a21-f73d-4221-9cca-d3ddb908db9b",
+                                "fcb10a11-1f0a-4119-8089-7018d58e54a2",
+                                "eebd89cc-5ada-4ec8-b9fa-4d2e207b5bd5",
+                                "63515b92-daef-4005-ab27-2bd3ccdff885"
                             ],
                             "isStandardTimeRangeFilter": true,
                             "isStandardTimeRangeFilterEnabled": true
@@ -173,7 +173,7 @@
                     ],
                     "charts": [
                         {
-                            "dashboardChart": "628cc47e-24ea-4a01-8f2c-9db4cabcd05e",
+                            "dashboardChart": "5b4d0eb7-4608-4785-afa4-6b68931a9b6d",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -185,7 +185,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "c7b507fa-a8e7-49b1-a7fa-4313b9a03737",
+                            "dashboardChart": "b33daac2-0844-4af7-a0a0-6ad5df24722f",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 48,
@@ -197,7 +197,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "718d2a07-b01c-4da9-9748-dd47a131d271",
+                            "dashboardChart": "78cc3088-8bac-46e3-86b7-9f81b86cc7f6",
                             "chartLayout": {
                                 "startX": 48,
                                 "spanX": 48,
@@ -209,7 +209,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "2f0962b7-0af2-4352-9391-b35ff7ce21bf",
+                            "dashboardChart": "4dd96cb0-16e2-492c-b8e7-211e903fb6cc",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 48,
@@ -221,7 +221,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "7a156ad8-74a9-4ad2-9e18-9a150590c128",
+                            "dashboardChart": "130357e5-3f8a-4146-8c6f-dc3655ef31b9",
                             "chartLayout": {
                                 "startX": 48,
                                 "spanX": 48,
@@ -233,7 +233,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "e51aa113-6098-465a-8a74-c11213ec6964",
+                            "dashboardChart": "87305aca-8a41-4837-9aff-ee72baa74d5e",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -245,7 +245,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "6fcc62b4-8c9f-470e-8dcc-dcf78888f354",
+                            "dashboardChart": "10c95661-4a24-4454-9250-6d533a902ac7",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -257,7 +257,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "02bfcadc-ded3-4730-8b28-1c5866dfe60c",
+                            "dashboardChart": "f7fcacd5-3170-491c-9713-1781c80d0ece",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -269,7 +269,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "ce207c4d-3cf7-48be-bdc8-eb378d4d8d77",
+                            "dashboardChart": "389bd464-9e87-4016-ae45-e39709d5f8fc",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 48,
@@ -281,7 +281,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "09a08884-7ab9-47a2-9f3f-ea760e0ea93b",
+                            "dashboardChart": "1fd64f7b-38dc-463b-a547-ef24da22f093",
                             "chartLayout": {
                                 "startX": 48,
                                 "spanX": 48,
@@ -293,7 +293,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "f0af5873-0376-4c84-8e70-8155938be2a0",
+                            "dashboardChart": "1706ee77-37cc-444d-b3ae-e555a65ddfdc",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -305,7 +305,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "eab700d0-d3aa-456b-8071-d7d3c921e487",
+                            "dashboardChart": "cbba7038-6e3f-401e-9db7-fe696b3251fc",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -314,7 +314,7 @@
                             }
                         },
                         {
-                            "dashboardChart": "b9d81cae-50b5-43f3-8b43-b540577a701d",
+                            "dashboardChart": "fc50525a-d4d2-4a6f-9dda-2902b6367385",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 48,
@@ -326,7 +326,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "37bddd2f-4848-46ad-9186-20edc8e41873",
+                            "dashboardChart": "0598927b-5f8e-44a6-880f-835129dcaddc",
                             "chartLayout": {
                                 "startX": 48,
                                 "spanX": 48,
@@ -338,7 +338,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "608626c6-1f42-4a63-8d99-642ac1ac80e8",
+                            "dashboardChart": "4a77ec16-68ad-4b53-841b-a70cfee66b23",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -347,7 +347,7 @@
                             }
                         },
                         {
-                            "dashboardChart": "366940a7-b58c-46aa-ad33-ab2c7c7bcfbd",
+                            "dashboardChart": "6bbe6f16-ec74-440a-95ad-616566923416",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -359,7 +359,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "655f303e-3ba6-4903-9e50-f23764a215e6",
+                            "dashboardChart": "94956a21-f73d-4221-9cca-d3ddb908db9b",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -371,7 +371,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "aa336c89-6591-4ddb-a5e4-b791688db453",
+                            "dashboardChart": "272bc73d-c1a1-4007-a09b-67592e6e62bb",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -380,7 +380,7 @@
                             }
                         },
                         {
-                            "dashboardChart": "b25469c8-5288-42fb-a91d-61f2ade5a233",
+                            "dashboardChart": "eebd89cc-5ada-4ec8-b9fa-4d2e207b5bd5",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -392,7 +392,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "54215cd1-bc9a-4489-a2c4-325956c80896",
+                            "dashboardChart": "fcb10a11-1f0a-4119-8089-7018d58e54a2",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -404,7 +404,7 @@
                             ]
                         },
                         {
-                            "dashboardChart": "2ba9273a-f518-4916-a9d2-2d7af3718a32",
+                            "dashboardChart": "edae8057-c5da-47f3-baa1-f8e742c9be0f",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -413,7 +413,7 @@
                             }
                         },
                         {
-                            "dashboardChart": "cfc421f5-c9db-408a-a022-fa8d4aa4e39e",
+                            "dashboardChart": "63515b92-daef-4005-ab27-2bd3ccdff885",
                             "chartLayout": {
                                 "startX": 0,
                                 "spanX": 96,
@@ -427,16 +427,181 @@
                     ]
                 },
                 "type": "CUSTOM",
-                "etag": "cbaeb3de364072311dcb3e1fdf30062004643da96e6072b8969efd1e7c2ee064",
+                "etag": "c570a424a0848df1f0664d6e6e73a0464c31b502e909533210e16fb52dbf9ba8",
                 "access": "DASHBOARD_PRIVATE"
             },
             "dashboardCharts": [
                 {
-                    "name": "366940a7-b58c-46aa-ad33-ab2c7c7bcfbd",
+                    "name": "edae8057-c5da-47f3-baa1-f8e742c9be0f",
+                    "displayName": "markdown",
+                    "visualization": {
+                        "markdown": {
+                            "content": "# Additional Activity to support Investigation Next Steps\n----\n### Select Source IP and Destination IP filter values to populate the panel below",
+                            "properties": {
+                                "backgroundColor": "#671440"
+                            }
+                        }
+                    },
+                    "tileType": "TILE_TYPE_MARKDOWN",
+                    "etag": "928228a1c0a4b3f2d512a128d88264931eb80b0ef4d3b06c52268f6dacbb8d93"
+                },
+                {
+                    "name": "94956a21-f73d-4221-9cca-d3ddb908db9b",
+                    "displayName": "Outbound Connection Details",
+                    "description": "Click the IP Address to List Detection Logs",
+                    "chartDatasource": {
+                        "dashboardQuery": "e69e9a99-dcb5-4d90-8703-d1543818cb2b",
+                        "dataSources": [
+                            "UDM",
+                            "DATA_TABLE"
+                        ]
+                    },
+                    "visualization": {
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "columnDefs": [
+                            {
+                                "field": "ip",
+                                "header": "External Responding Host"
+                            },
+                            {
+                                "field": "first_external_access_time",
+                                "header": "First Alert"
+                            },
+                            {
+                                "field": "last_external_access_time",
+                                "header": "Last Alert"
+                            },
+                            {
+                                "field": "bytes_sent",
+                                "header": "Bytes Sent (GB)"
+                            },
+                            {
+                                "field": "bytes_received",
+                                "header": "Bytes Received (GB)"
+                            },
+                            {
+                                "field": "bytes_diff",
+                                "header": "Bytes Difference (GB)"
+                            },
+                            {
+                                "field": "service",
+                                "header": "Service"
+                            },
+                            {
+                                "field": "connections",
+                                "header": "Connections"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "d8c962c288ed3fe2fad9ab29a932b5be3c654792c4fa386199e53037654b78eb",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "anomaly_detection",
+                        "uid",
+                        "sensor",
+                        "item_score"
+                    ]
+                },
+                {
+                    "name": "272bc73d-c1a1-4007-a09b-67592e6e62bb",
+                    "displayName": "markdown",
+                    "visualization": {
+                        "markdown": {
+                            "content": "# Additional Activity to support Investigation Next Steps\n----\n### Select an Anomaly Detection filter value to populate the panels below",
+                            "properties": {
+                                "backgroundColor": "#671440"
+                            }
+                        }
+                    },
+                    "tileType": "TILE_TYPE_MARKDOWN",
+                    "etag": "568a462833f768053087861c1eef4e1285834b275aef021a5e5e57f60efbe88a"
+                },
+                {
+                    "name": "cbba7038-6e3f-401e-9db7-fe696b3251fc",
+                    "displayName": "markdown",
+                    "visualization": {
+                        "markdown": {
+                            "content": "# Detection and Alert Summary\n----\n###  Select an Anomaly Detection filter value to populate the panels below",
+                            "properties": {
+                                "backgroundColor": "#671440"
+                            }
+                        }
+                    },
+                    "tileType": "TILE_TYPE_MARKDOWN",
+                    "etag": "dc759f19ba53c0a665b74ad469d3fd85332e949a58a62ee1659d11a376c0707e"
+                },
+                {
+                    "name": "87305aca-8a41-4837-9aff-ee72baa74d5e",
+                    "displayName": "Description",
+                    "chartDatasource": {
+                        "dashboardQuery": "e18f41e0-3eb0-4603-8b20-a6108f620980",
+                        "dataSources": [
+                            "UDM",
+                            "DATA_TABLE"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "TEXT",
+                                "label": " ",
+                                "field": "desc",
+                                "metricTrendConfig": {
+                                    "metricFormat": "METRIC_FORMAT_PLAIN_TEXT",
+                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
+                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
+                                }
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "a9281115154c93188f4199cd3e96a84135fea23560870c55295cb877571bf210",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "anomaly_detection",
+                        "item_score",
+                        "sensor",
+                        "uid"
+                    ]
+                },
+                {
+                    "name": "6bbe6f16-ec74-440a-95ad-616566923416",
                     "displayName": "Inbound Connection Details",
                     "description": "Click the IP Address to List Detection Logs",
                     "chartDatasource": {
-                        "dashboardQuery": "4948fc96-5eeb-472e-803f-e8b541bebff2",
+                        "dashboardQuery": "43a759e7-b121-4a1a-bd3a-c9509608f75a",
                         "dataSources": [
                             "UDM",
                             "DATA_TABLE"
@@ -495,7 +660,7 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "af9e68c4a437109733476e9fccea08246a7d4c4e3e4310ac747b51f508ec9e69",
+                    "etag": "e00f67017d952308a03f97c9d3f4c23747c2972d5a7021804a9b347264387234",
                     "drillDownConfig": {},
                     "tokens": [
                         "anomaly_detection",
@@ -505,11 +670,231 @@
                     ]
                 },
                 {
-                    "name": "cfc421f5-c9db-408a-a022-fa8d4aa4e39e",
-                    "displayName": "Detection Activity from $src_ip$ to $dest_ip$",
-                    "description": "Suricata, Notice, Yara, and Machine Learning Detection logs from $tkn_src_ip$ to $tkn_dest_ip$ between $tkn_time_restriction.earliest$ and $tkn_time_restriction.latest$",
+                    "name": "78cc3088-8bac-46e3-86b7-9f81b86cc7f6",
+                    "displayName": "Last Alert Time",
                     "chartDatasource": {
-                        "dashboardQuery": "a6a18bc8-3223-46bf-b636-4e8bf0d17d92",
+                        "dashboardQuery": "9f30cfc5-9fe2-488b-9437-698f5c603692",
+                        "dataSources": [
+                            "UDM",
+                            "DATA_TABLE"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "TEXT",
+                                "label": " ",
+                                "field": "last_ts",
+                                "metricTrendConfig": {
+                                    "metricFormat": "METRIC_FORMAT_PLAIN_TEXT",
+                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
+                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
+                                }
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "3e17cbd839e797d6eb07a131727158fb42a45dd45f54746052238ee98d433a47",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "anomaly_detection",
+                        "item_score",
+                        "sensor",
+                        "uid"
+                    ]
+                },
+                {
+                    "name": "4a77ec16-68ad-4b53-841b-a70cfee66b23",
+                    "displayName": "markdown",
+                    "visualization": {
+                        "markdown": {
+                            "content": "# Baseline Data\n----\n### Select an Anomaly Detection filter value to populate the panels below",
+                            "properties": {
+                                "backgroundColor": "#671440"
+                            }
+                        }
+                    },
+                    "tileType": "TILE_TYPE_MARKDOWN",
+                    "etag": "081c94fa392163ae648184d17023eb99bf37b40a8ab755de0dd0bdf86b55aeb7"
+                },
+                {
+                    "name": "130357e5-3f8a-4146-8c6f-dc3655ef31b9",
+                    "displayName": "Significance",
+                    "chartDatasource": {
+                        "dashboardQuery": "46447c5a-55d5-4dd1-8ff6-4cdcdee99185",
+                        "dataSources": [
+                            "UDM",
+                            "DATA_TABLE"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "TEXT",
+                                "label": " ",
+                                "field": "significance",
+                                "metricTrendConfig": {
+                                    "metricFormat": "METRIC_FORMAT_PLAIN_TEXT",
+                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
+                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
+                                }
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "78beada4c7583ae725f359c84dc59d6addf2f349f9fd501349f4cac81354ac0b",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "anomaly_detection",
+                        "item_score",
+                        "sensor",
+                        "uid"
+                    ]
+                },
+                {
+                    "name": "1fd64f7b-38dc-463b-a547-ef24da22f093",
+                    "displayName": "Entities seen during baselining period for anomalous item",
+                    "chartDatasource": {
+                        "dashboardQuery": "842fe8ac-3882-473e-8183-43f76b45b760",
+                        "dataSources": [
+                            "UDM",
+                            "DATA_TABLE"
+                        ]
+                    },
+                    "visualization": {
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "columnDefs": [
+                            {
+                                "field": "timestamp",
+                                "header": "Timestamp"
+                            },
+                            {
+                                "field": "uid",
+                                "header": "UID"
+                            },
+                            {
+                                "field": "item",
+                                "header": "Anomalous item"
+                            },
+                            {
+                                "field": "entities_during_baseline_period",
+                                "header": "Entities during baseline period"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "5b5d7b4abd0d4ee7d6d750839a8033e5c40055d944135843520e44157aa1eb0d",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "anomaly_detection",
+                        "item_score",
+                        "sensor",
+                        "uid"
+                    ]
+                },
+                {
+                    "name": "4dd96cb0-16e2-492c-b8e7-211e903fb6cc",
+                    "displayName": "First Alert Time",
+                    "chartDatasource": {
+                        "dashboardQuery": "57931650-2f09-4d71-9a34-c4d67468e266",
+                        "dataSources": [
+                            "UDM",
+                            "DATA_TABLE"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "TEXT",
+                                "label": " ",
+                                "field": "first_ts",
+                                "metricTrendConfig": {
+                                    "metricFormat": "METRIC_FORMAT_PLAIN_TEXT",
+                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
+                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
+                                }
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "9116cf6a5ef4751d292a307076b55b6a1ac849d8d117ddc8cb00f5951a78bacf",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "anomaly_detection",
+                        "item_score",
+                        "sensor",
+                        "uid"
+                    ]
+                },
+                {
+                    "name": "63515b92-daef-4005-ab27-2bd3ccdff885",
+                    "displayName": "Detection Activity from $src_ip$ to $dest_ip$",
+                    "description": "Suricata, Notice, Yara, and Machine Learning Detection logs from $src_ip$ to $dest_ip$",
+                    "chartDatasource": {
+                        "dashboardQuery": "51138e4b-2e2f-4a9e-bcbb-9776049834af",
                         "dataSources": [
                             "UDM"
                         ]
@@ -571,7 +956,7 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "1d0c01319371d06406bdcfcd4b100b47e9b6f8a08ee14716e878b834af364d33",
+                    "etag": "9f1f94f24d0f28e771747f65e0f3f1bc3625dab8e672722b62817af93038a398",
                     "drillDownConfig": {
                         "leftDrillDowns": [
                             {
@@ -604,10 +989,10 @@
                     ]
                 },
                 {
-                    "name": "f0af5873-0376-4c84-8e70-8155938be2a0",
+                    "name": "1706ee77-37cc-444d-b3ae-e555a65ddfdc",
                     "displayName": "Similar Entities During Baseline Period",
                     "chartDatasource": {
-                        "dashboardQuery": "a2b0641e-008d-42c4-9a89-016c9f5e0c7d",
+                        "dashboardQuery": "7dd56135-4c8d-439e-80e1-22c689f84b95",
                         "dataSources": [
                             "UDM",
                             "DATA_TABLE"
@@ -651,7 +1036,7 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "cda39e580b6a3487bfca6efef3f983feb2e187ef70c6fa75a7c1788b868f83c0",
+                    "etag": "12a2a0d5edd4010ecff68ee4e82ddd2d0ac0489c95054bd209496f0ea442b26e",
                     "drillDownConfig": {},
                     "tokens": [
                         "anomaly_detection",
@@ -661,17 +1046,28 @@
                     ]
                 },
                 {
-                    "name": "655f303e-3ba6-4903-9e50-f23764a215e6",
-                    "displayName": "Outbound Connection Details",
-                    "description": "Click the IP Address to List Detection Logs",
+                    "name": "b33daac2-0844-4af7-a0a0-6ad5df24722f",
+                    "displayName": "Number of Alerts",
                     "chartDatasource": {
-                        "dashboardQuery": "ac330375-9377-4e00-8284-37e244fad348",
+                        "dashboardQuery": "662a5954-d453-4d4d-839b-4de4da46fd7e",
                         "dataSources": [
                             "UDM",
                             "DATA_TABLE"
                         ]
                     },
                     "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "TEXT",
+                                "label": " ",
+                                "field": "total_alerts",
+                                "metricTrendConfig": {
+                                    "metricFormat": "METRIC_FORMAT_NUMBER",
+                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
+                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
+                                }
+                            }
+                        ],
                         "xAxes": [
                             {
                                 "axisType": "VALUE"
@@ -687,57 +1083,23 @@
                                 "legendOrient": "HORIZONTAL"
                             }
                         ],
-                        "columnDefs": [
-                            {
-                                "field": "ip",
-                                "header": "External Responding Host"
-                            },
-                            {
-                                "field": "first_external_access_time",
-                                "header": "First Alert"
-                            },
-                            {
-                                "field": "last_external_access_time",
-                                "header": "Last Alert"
-                            },
-                            {
-                                "field": "bytes_sent",
-                                "header": "Bytes Sent (GB)"
-                            },
-                            {
-                                "field": "bytes_received",
-                                "header": "Bytes Received (GB)"
-                            },
-                            {
-                                "field": "bytes_diff",
-                                "header": "Bytes Difference (GB)"
-                            },
-                            {
-                                "field": "service",
-                                "header": "Service"
-                            },
-                            {
-                                "field": "connections",
-                                "header": "Connections"
-                            }
-                        ],
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "cafe9b15af74bd46fd7fca154035d0ad3c497a5ff41754931423585b5b07e8aa",
+                    "etag": "5b0d1a578f44d04c536a62cafa406bae6f75969c99f0195ad43840a232b03ec6",
                     "drillDownConfig": {},
                     "tokens": [
                         "anomaly_detection",
-                        "uid",
+                        "item_score",
                         "sensor",
-                        "item_score"
+                        "uid"
                     ]
                 },
                 {
-                    "name": "e51aa113-6098-465a-8a74-c11213ec6964",
-                    "displayName": "Description",
+                    "name": "0598927b-5f8e-44a6-880f-835129dcaddc",
+                    "displayName": "Baseline Behavior",
                     "chartDatasource": {
-                        "dashboardQuery": "1f7bae8e-1fb9-429c-8f1f-0f5e47687792",
+                        "dashboardQuery": "bf026122-e730-4ee2-b813-210f460d6f7b",
                         "dataSources": [
                             "UDM",
                             "DATA_TABLE"
@@ -748,7 +1110,7 @@
                             {
                                 "seriesType": "TEXT",
                                 "label": " ",
-                                "field": "desc",
+                                "field": "baseline_behavior",
                                 "metricTrendConfig": {
                                     "metricFormat": "METRIC_FORMAT_PLAIN_TEXT",
                                     "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
@@ -774,7 +1136,7 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "38e7a0fdc6a06c5998c7bbf69c3390d445606d8db96fa5208ccd01ee21b9c911",
+                    "etag": "fe26bf0ee7b18bed5a27a7dc1705eb54a52f1fe7857c7f1e1d422eb51c620734",
                     "drillDownConfig": {},
                     "tokens": [
                         "anomaly_detection",
@@ -784,259 +1146,11 @@
                     ]
                 },
                 {
-                    "name": "628cc47e-24ea-4a01-8f2c-9db4cabcd05e",
-                    "displayName": "Alert Category",
-                    "chartDatasource": {
-                        "dashboardQuery": "3e7f7005-830d-40bc-b077-dbe0b97532a2",
-                        "dataSources": [
-                            "UDM",
-                            "DATA_TABLE"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "TEXT",
-                                "label": " ",
-                                "field": "anomaly",
-                                "metricTrendConfig": {
-                                    "metricFormat": "METRIC_FORMAT_PLAIN_TEXT",
-                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
-                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "0973871f864307c4137cea88bf8f44a0b0424c8ed8a7b14bd5022d5a7087b0b4",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "anomaly_detection",
-                        "item_score",
-                        "sensor",
-                        "uid"
-                    ]
-                },
-                {
-                    "name": "7a156ad8-74a9-4ad2-9e18-9a150590c128",
-                    "displayName": "Significance",
-                    "chartDatasource": {
-                        "dashboardQuery": "26f95847-21d1-4f1b-886c-234a678b0582",
-                        "dataSources": [
-                            "UDM",
-                            "DATA_TABLE"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "TEXT",
-                                "label": " ",
-                                "field": "significance",
-                                "metricTrendConfig": {
-                                    "metricFormat": "METRIC_FORMAT_PLAIN_TEXT",
-                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
-                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "1b187dc6f05bee05a71ca8611bc2992bc872c7899674e6cc6e2164e189e014e5",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "anomaly_detection",
-                        "item_score",
-                        "sensor",
-                        "uid"
-                    ]
-                },
-                {
-                    "name": "2ba9273a-f518-4916-a9d2-2d7af3718a32",
-                    "displayName": "markdown",
-                    "visualization": {
-                        "markdown": {
-                            "content": "# Additional Activity to support Investigation Next Steps\n----\n### Select Source IP and Destination IP filter values to populate the panel below",
-                            "properties": {
-                                "backgroundColor": "#671440"
-                            }
-                        }
-                    },
-                    "tileType": "TILE_TYPE_MARKDOWN",
-                    "etag": "8a795f5932f95d9212e837fe371847b0e60fdb0e832e14a0c8af4e917051f78a"
-                },
-                {
-                    "name": "aa336c89-6591-4ddb-a5e4-b791688db453",
-                    "displayName": "markdown",
-                    "visualization": {
-                        "markdown": {
-                            "content": "# Additional Activity to support Investigation Next Steps\n----\n### Select an Anomaly Detection filter value to populate the panels below",
-                            "properties": {
-                                "backgroundColor": "#671440"
-                            }
-                        }
-                    },
-                    "tileType": "TILE_TYPE_MARKDOWN",
-                    "etag": "486399421946afde29263bf397c3754c109cef650c7e17e64d6e120d4b406433"
-                },
-                {
-                    "name": "eab700d0-d3aa-456b-8071-d7d3c921e487",
-                    "displayName": "markdown",
-                    "visualization": {
-                        "markdown": {
-                            "content": "# Detection and Alert Summary\n----\n###  Select an Anomaly Detection filter value to populate the panels below",
-                            "properties": {
-                                "backgroundColor": "#671440"
-                            }
-                        }
-                    },
-                    "tileType": "TILE_TYPE_MARKDOWN",
-                    "etag": "15008aa6f4f31daab6fe7ff24d4efef1133be7cf6111d35662a7a31318f2b684"
-                },
-                {
-                    "name": "09a08884-7ab9-47a2-9f3f-ea760e0ea93b",
-                    "displayName": "Entities seen during baselining period for anomalous item",
-                    "chartDatasource": {
-                        "dashboardQuery": "d5d6dc31-bfa7-4a89-abed-d48e2f0e098f",
-                        "dataSources": [
-                            "UDM",
-                            "DATA_TABLE"
-                        ]
-                    },
-                    "visualization": {
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "columnDefs": [
-                            {
-                                "field": "timestamp",
-                                "header": "Timestamp"
-                            },
-                            {
-                                "field": "uid",
-                                "header": "UID"
-                            },
-                            {
-                                "field": "item",
-                                "header": "Anomalous item"
-                            },
-                            {
-                                "field": "entities_during_baseline_period",
-                                "header": "Entities during baseline period"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "ed9285b560f476c4a057edebf37da3ff8b0e678f49565cf1ad06d4c83da8a064",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "anomaly_detection",
-                        "item_score",
-                        "sensor",
-                        "uid"
-                    ]
-                },
-                {
-                    "name": "718d2a07-b01c-4da9-9748-dd47a131d271",
-                    "displayName": "Last Alert Time",
-                    "chartDatasource": {
-                        "dashboardQuery": "f470b371-3c2c-4ba7-a1e6-2c799f63dc7d",
-                        "dataSources": [
-                            "UDM",
-                            "DATA_TABLE"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "TEXT",
-                                "label": " ",
-                                "field": "last_ts",
-                                "metricTrendConfig": {
-                                    "metricFormat": "METRIC_FORMAT_PLAIN_TEXT",
-                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
-                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "7d78bfb37770bb69ce385628fa7201722ba9e62b4e2027b66c71fef339614e20",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "anomaly_detection",
-                        "item_score",
-                        "sensor",
-                        "uid"
-                    ]
-                },
-                {
-                    "name": "54215cd1-bc9a-4489-a2c4-325956c80896",
+                    "name": "fcb10a11-1f0a-4119-8089-7018d58e54a2",
                     "displayName": "Corelight Dynamic Path Search – Outbound (Client)",
                     "description": "Click the IP Address to List Detection Logs and Search Protocol / Service Sourcetype Logs",
                     "chartDatasource": {
-                        "dashboardQuery": "7219d909-11a5-4c52-b1f6-4865eae7a6ba",
+                        "dashboardQuery": "4ce88a21-0918-409a-bf57-1c60ad9fa458",
                         "dataSources": [
                             "UDM",
                             "DATA_TABLE"
@@ -1087,7 +1201,7 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "ea745525091e204f3dd07cef9b012a6ca51a645eb03c587c3463675f3067ba22",
+                    "etag": "99465965b099fb2645a0779dc03c8d7f9e51311b25f6ac5a455a373fd320a94d",
                     "drillDownConfig": {},
                     "tokens": [
                         "anomaly_detection",
@@ -1097,10 +1211,62 @@
                     ]
                 },
                 {
-                    "name": "b9d81cae-50b5-43f3-8b43-b540577a701d",
+                    "name": "389bd464-9e87-4016-ae45-e39709d5f8fc",
+                    "displayName": "Items seen during baselining period for anomalous entity",
+                    "chartDatasource": {
+                        "dashboardQuery": "7b4640ce-f79b-46d5-b1a6-335439fbeb8f",
+                        "dataSources": [
+                            "UDM",
+                            "DATA_TABLE"
+                        ]
+                    },
+                    "visualization": {
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "columnDefs": [
+                            {
+                                "field": "timestamp",
+                                "header": "Timestamp"
+                            },
+                            {
+                                "field": "items_during_baseline_period",
+                                "header": "Items during baseline period"
+                            },
+                            {
+                                "field": "anomalous_entities",
+                                "header": "Anomalous entities"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "8ed00b64f8c6aef098c98202cf467bbb8188c29633c230b648128a1675cc638e",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "anomaly_detection",
+                        "item_score",
+                        "sensor",
+                        "uid"
+                    ]
+                },
+                {
+                    "name": "fc50525a-d4d2-4a6f-9dda-2902b6367385",
                     "displayName": "Anomalous Behavior",
                     "chartDatasource": {
-                        "dashboardQuery": "0b2e22db-7660-4053-9d4f-ee7a40f75221",
+                        "dashboardQuery": "41849e33-0800-446f-a3b9-465be25b8f73",
                         "dataSources": [
                             "UDM",
                             "DATA_TABLE"
@@ -1137,7 +1303,7 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "544bb4bab22a86b035bcde7836091b177c7ab5ba1b6e09b089acb8a613377122",
+                    "etag": "9a6dd73b338e6afd3cb3749f35bd12075857f07c5e4f0a9edbe73e4b1b22a52d",
                     "drillDownConfig": {},
                     "tokens": [
                         "anomaly_detection",
@@ -1147,11 +1313,61 @@
                     ]
                 },
                 {
-                    "name": "b25469c8-5288-42fb-a91d-61f2ade5a233",
+                    "name": "5b4d0eb7-4608-4785-afa4-6b68931a9b6d",
+                    "displayName": "Alert Category",
+                    "chartDatasource": {
+                        "dashboardQuery": "902d6dae-4cc0-4b79-8f42-ba5bf6049785",
+                        "dataSources": [
+                            "UDM",
+                            "DATA_TABLE"
+                        ]
+                    },
+                    "visualization": {
+                        "series": [
+                            {
+                                "seriesType": "TEXT",
+                                "label": " ",
+                                "field": "anomaly",
+                                "metricTrendConfig": {
+                                    "metricFormat": "METRIC_FORMAT_PLAIN_TEXT",
+                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
+                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
+                                }
+                            }
+                        ],
+                        "xAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "yAxes": [
+                            {
+                                "axisType": "VALUE"
+                            }
+                        ],
+                        "legends": [
+                            {
+                                "legendOrient": "HORIZONTAL"
+                            }
+                        ],
+                        "groupingType": "Off"
+                    },
+                    "tileType": "TILE_TYPE_VISUALIZATION",
+                    "etag": "70c4fbe52db0d4fc31e61abff5a25269d4bc838da016a0c0516029b4f96bc0b7",
+                    "drillDownConfig": {},
+                    "tokens": [
+                        "anomaly_detection",
+                        "item_score",
+                        "sensor",
+                        "uid"
+                    ]
+                },
+                {
+                    "name": "eebd89cc-5ada-4ec8-b9fa-4d2e207b5bd5",
                     "displayName": "Corelight Dynamic Path Search – Inbound (Server)",
                     "description": "Click the IP Address to List Detection Logs and Search Protocol / Service Sourcetype Logs",
                     "chartDatasource": {
-                        "dashboardQuery": "c974053a-7c8f-441b-a32e-7fca12a643e0",
+                        "dashboardQuery": "6f2dd9b7-e390-4948-bcf7-95be554b5079",
                         "dataSources": [
                             "UDM",
                             "DATA_TABLE"
@@ -1202,7 +1418,7 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "3158393d143638b251f5799ecc3895037527b16db2c3b65e30de77a1c95ba1b0",
+                    "etag": "45508445b324b9c089a0e4877b2f47d37515e82b26faf8470c8226cdb9204dab",
                     "drillDownConfig": {},
                     "tokens": [
                         "anomaly_detection",
@@ -1212,11 +1428,11 @@
                     ]
                 },
                 {
-                    "name": "02bfcadc-ded3-4730-8b28-1c5866dfe60c",
+                    "name": "f7fcacd5-3170-491c-9713-1781c80d0ece",
                     "displayName": "Anomaly details for entity",
                     "description": "Click on a \\\"Connection ID\\\" to search Additional Activity to support Investigation Next Steps",
                     "chartDatasource": {
-                        "dashboardQuery": "3dc13d89-62a1-4747-9098-dcd2d3ed76fe",
+                        "dashboardQuery": "0cbe750b-98ac-42c8-9524-1e0cfc9ff665",
                         "dataSources": [
                             "UDM",
                             "DATA_TABLE"
@@ -1271,7 +1487,7 @@
                         "groupingType": "Off"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "49ef8fd268b341d70dedc4df1f56f4f1dcfc475f5a6d0827c9b37c4aa53c0c36",
+                    "etag": "9b093f5efc84a401da801c7e4bf569b7a70eba6ef720df73d9a8a01519ce0ad0",
                     "drillDownConfig": {
                         "leftDrillDowns": [
                             {
@@ -1296,227 +1512,11 @@
                     ]
                 },
                 {
-                    "name": "2f0962b7-0af2-4352-9391-b35ff7ce21bf",
-                    "displayName": "First Alert Time",
-                    "chartDatasource": {
-                        "dashboardQuery": "685de88e-c08d-4d50-a9d3-98ac50649e19",
-                        "dataSources": [
-                            "UDM",
-                            "DATA_TABLE"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "TEXT",
-                                "label": " ",
-                                "field": "first_ts",
-                                "metricTrendConfig": {
-                                    "metricFormat": "METRIC_FORMAT_PLAIN_TEXT",
-                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
-                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "2a3dea17b1db97a1d334d6004320a31771b4b388ec4b54f575825b4a916952a7",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "anomaly_detection",
-                        "item_score",
-                        "sensor",
-                        "uid"
-                    ]
-                },
-                {
-                    "name": "608626c6-1f42-4a63-8d99-642ac1ac80e8",
-                    "displayName": "markdown",
-                    "visualization": {
-                        "markdown": {
-                            "content": "# Baseline Data\n----\n### Select an Anomaly Detection filter value to populate the panels below",
-                            "properties": {
-                                "backgroundColor": "#671440"
-                            }
-                        }
-                    },
-                    "tileType": "TILE_TYPE_MARKDOWN",
-                    "etag": "80b9769f37da3649e81d96b501ab205ca4e426bac81c46c77624012e830e4d8b"
-                },
-                {
-                    "name": "c7b507fa-a8e7-49b1-a7fa-4313b9a03737",
-                    "displayName": "Number of Alerts",
-                    "chartDatasource": {
-                        "dashboardQuery": "de44dc2c-232b-48b9-969d-a18b92cc78e8",
-                        "dataSources": [
-                            "UDM",
-                            "DATA_TABLE"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "TEXT",
-                                "label": " ",
-                                "field": "total_alerts",
-                                "metricTrendConfig": {
-                                    "metricFormat": "METRIC_FORMAT_NUMBER",
-                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
-                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "251c9be55f0256a2e94a76ba687f7fc36d3cfa8987b2f9c125721beb05d9e2e9",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "anomaly_detection",
-                        "item_score",
-                        "sensor",
-                        "uid"
-                    ]
-                },
-                {
-                    "name": "37bddd2f-4848-46ad-9186-20edc8e41873",
-                    "displayName": "Baseline Behavior",
-                    "chartDatasource": {
-                        "dashboardQuery": "e5f4eaba-b6ac-4842-bfe8-7d2b28ef625c",
-                        "dataSources": [
-                            "UDM",
-                            "DATA_TABLE"
-                        ]
-                    },
-                    "visualization": {
-                        "series": [
-                            {
-                                "seriesType": "TEXT",
-                                "label": " ",
-                                "field": "baseline_behavior",
-                                "metricTrendConfig": {
-                                    "metricFormat": "METRIC_FORMAT_PLAIN_TEXT",
-                                    "metricDisplayTrend": "METRIC_DISPLAY_TREND_ABSOLUTE_VALUE",
-                                    "metricTrendType": "METRIC_TREND_TYPE_REGULAR"
-                                }
-                            }
-                        ],
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "1f61e99a69c3ba87476f94ec6492ad395177d03ac130843546e70cad00c9bef5",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "anomaly_detection",
-                        "item_score",
-                        "sensor",
-                        "uid"
-                    ]
-                },
-                {
-                    "name": "ce207c4d-3cf7-48be-bdc8-eb378d4d8d77",
-                    "displayName": "Items seen during baselining period for anomalous entity",
-                    "chartDatasource": {
-                        "dashboardQuery": "d61daf18-52ab-49d2-bba1-208fd1f97af3",
-                        "dataSources": [
-                            "UDM",
-                            "DATA_TABLE"
-                        ]
-                    },
-                    "visualization": {
-                        "xAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "yAxes": [
-                            {
-                                "axisType": "VALUE"
-                            }
-                        ],
-                        "legends": [
-                            {
-                                "legendOrient": "HORIZONTAL"
-                            }
-                        ],
-                        "columnDefs": [
-                            {
-                                "field": "timestamp",
-                                "header": "Timestamp"
-                            },
-                            {
-                                "field": "items_during_baseline_period",
-                                "header": "Items during baseline period"
-                            },
-                            {
-                                "field": "anomalous_entities",
-                                "header": "Anomalous entities"
-                            }
-                        ],
-                        "groupingType": "Off"
-                    },
-                    "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "3487fc12a296ecc677e354bad99f1120416e8929d75d25dac25940877e9df14c",
-                    "drillDownConfig": {},
-                    "tokens": [
-                        "anomaly_detection",
-                        "item_score",
-                        "sensor",
-                        "uid"
-                    ]
-                },
-                {
-                    "name": "6fcc62b4-8c9f-470e-8dcc-dcf78888f354",
+                    "name": "10c95661-4a24-4454-9250-6d533a902ac7",
                     "displayName": "Alerts per Anomalous Item over Time",
                     "description": "Number of Anomaly Logs (Alerts) during Global Time Restriction",
                     "chartDatasource": {
-                        "dashboardQuery": "c6dbdaff-803d-4fbe-a8c0-be1e033ab268",
+                        "dashboardQuery": "b8addcbb-3842-40fb-b9bf-3b65e73ed8f6",
                         "dataSources": [
                             "UDM",
                             "DATA_TABLE"
@@ -1557,7 +1557,7 @@
                         "groupingType": "Grouped"
                     },
                     "tileType": "TILE_TYPE_VISUALIZATION",
-                    "etag": "30af5b3a440b5e64936693570bb908f8b07253bcfab949aff96643d84482b98e",
+                    "etag": "ea85d3a2b6824cd1d3e7cd4b2be64823b067a96cb31faf1e426795427aabdb57",
                     "drillDownConfig": {},
                     "tokens": [
                         "anomaly_detection",
@@ -1569,55 +1569,7 @@
             ],
             "dashboardQueries": [
                 {
-                    "name": "685de88e-c08d-4d50-a9d3-98ac50649e19",
-                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\nmatch:\r\n    $anomaly_detection\r\noutcome:\r\n    $first_ts = timestamp.get_timestamp(min(metadata.event_timestamp.seconds), \"%B %d, %I:%M:%S %p\")",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "fa7886cfd0b483da04eb2b79d6bcdf499edf63fd71e44488dc3aac95be44a72c",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "c974053a-7c8f-441b-a32e-7fca12a643e0",
-                    "query": "$e1.metadata.vendor_name=\"Corelight\"\r\n$e1.metadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat($e1.security_result.description, \", \", re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", $e1.security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\n$e1.network.session_id = /$uid$/ nocase\r\n$e1.observer.hostname =  /$sensor$/ nocase\r\n$e1.security_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\n$e1.security_result.rule_name = %corelight_use_cases.use_case\r\nre.regex($e1.security_result.detection_fields[\"item\"], \"^server_\")\r\n$entity_ip = re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\")\r\n\r\n$e2.metadata.vendor_name=\"Corelight\"\r\n$sourcetype = $e2.metadata.product_event_type\r\n$entity_ip = $e2.target.ip\r\n$src_ip = $e2.principal.ip\r\n$dest_ip = $e2.target.ip\r\n$dest_port = $e2.target.port\r\n$uid = $e2.network.session_id\r\n\r\nmatch:\r\n    $sourcetype, $src_ip, $dest_ip, $dest_port, $uid\r\noutcome:\r\n    $count = count($e2.network.session_id)\r\norder:\r\n    $count desc",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "02e7687839ff7aa415c011425f9291a74dfd573f17c0d8e11bb312dec9e69ca7",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "4948fc96-5eeb-472e-803f-e8b541bebff2",
-                    "query": "$e1.metadata.vendor_name=\"Corelight\"\r\n$e1.metadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat($e1.security_result.description, \", \", re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", $e1.security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\n$e1.network.session_id = /$uid$/ nocase\r\n$e1.observer.hostname =  /$sensor$/ nocase\r\n$e1.security_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\n$e1.security_result.rule_name = %corelight_use_cases.use_case\r\n$e1.network.session_id != \"\"\r\nnot re.regex($e1.security_result.detection_fields[\"item\"], \"^client_\")\r\n$entity_ip = re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\")\r\n\r\n$e2.metadata.vendor_name=\"Corelight\"\r\n$e2.metadata.product_event_type = \"conn\" OR $e2.metadata.product_event_type = \"conn_red\" OR $e2.metadata.product_event_type = \"conn_agg\"\r\n$e2.additional.fields[\"direction\"] = \"inbound\"\r\n$ip = $e2.principal.ip\r\n$entity_ip = $e2.target.ip\r\nmatch:\r\n    $ip\r\n\r\noutcome:\r\n    $first_external_access_time = timestamp.get_timestamp(min($e2.metadata.event_timestamp.seconds), \"%B %d, %I:%M:%S %p\", \"UTC\")\r\n    $last_external_access_time = timestamp.get_timestamp(max($e2.metadata.event_timestamp.seconds), \"%B %d, %I:%M:%S %p\", \"UTC\")\r\n    $bytes_sent = math.round(sum($e2.network.sent_bytes)/1073741824, 2)\r\n    $bytes_received = math.round(sum($e2.network.received_bytes)/1073741824, 2)\r\n    $bytes_diff = math.round(math.abs(sum($e2.network.received_bytes - $e2.network.sent_bytes)/1073741824), 2)\r\n    $service = array_distinct($e2.network.application_protocol)\r\n    $connections = count($e2.network.session_id)\r\n\r\norder:\r\n    $bytes_diff desc",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "60ee563f75bc4414384ffd7b3fdbc5ecdedd9fccb84ee748a0548aa93d9e4a3a",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "a2b0641e-008d-42c4-9a89-016c9f5e0c7d",
-                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\nnetwork.session_id != \"\"\r\n\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nobserver.hostname = /$sensor$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] = /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\n\r\n$Entities = re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\")\r\n$Items = security_result.detection_fields[\"item\"]\r\n$Items != \"\"\r\n\r\n$assoc_key = security_result.detection_fields.key\r\n$assoc_key = /^item_assoc_entities(\\[\\d+\\]|_\\d+)?$/\r\n$Item_Associated_Entities = security_result.detection_fields.value\r\n$Item_Associated_Entities != \"\"\r\n\r\nmatch:\r\n    $Entities, $Items, $Item_Associated_Entities\r\n\r\noutcome:\r\n    $count = count_distinct(network.session_id)",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "a218b1b5465a8ae9b0cd73e6d12b0dd31bf90b3ba6fc70d24296694b8b6bb91b",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "ac330375-9377-4e00-8284-37e244fad348",
+                    "name": "e69e9a99-dcb5-4d90-8703-d1543818cb2b",
                     "query": "$e1.metadata.vendor_name=\"Corelight\"\r\n$e1.metadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat($e1.security_result.description, \", \", re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", $e1.security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\n$e1.network.session_id = /$uid$/ nocase\r\n$e1.observer.hostname =  /$sensor$/ nocase\r\n$e1.security_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\n$e1.security_result.rule_name = %corelight_use_cases.use_case\r\n$e1.network.session_id != \"\"\r\nnot re.regex($e1.security_result.detection_fields[\"item\"], \"^server_\")\r\n$entity_ip = re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\")\r\n\r\n$e2.metadata.vendor_name=\"Corelight\"\r\n$e2.metadata.product_event_type = \"conn\" OR $e2.metadata.product_event_type = \"conn_red\" OR $e2.metadata.product_event_type = \"conn_agg\"\r\n$e2.additional.fields[\"direction\"] = \"outbound\"\r\n$ip = $e2.target.ip\r\n$entity_ip = $e2.principal.ip\r\n\r\nmatch:\r\n    $ip\r\n\r\noutcome:\r\n    $first_external_access_time = timestamp.get_timestamp(min($e2.metadata.event_timestamp.seconds), \"%B %d, %I:%M:%S %p\", \"UTC\")\r\n    $last_external_access_time = timestamp.get_timestamp(max($e2.metadata.event_timestamp.seconds), \"%B %d, %I:%M:%S %p\", \"UTC\")\r\n    $bytes_sent = math.round(sum($e2.network.sent_bytes)/1073741824, 2)\r\n    $bytes_received = math.round(sum($e2.network.received_bytes)/1073741824, 2)\r\n    $bytes_diff = math.round(math.abs(sum($e2.network.received_bytes - $e2.network.sent_bytes)/1073741824), 2)\r\n    $service = array_distinct($e2.network.application_protocol)\r\n    $connections = count($e2.network.session_id)\r\n\r\norder:\r\n    $bytes_diff desc",
                     "input": {
                         "relativeTime": {
@@ -1625,47 +1577,11 @@
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "d37d77e664f3e4c912bbc0ef70cd36585e4db2761dbe0223b5e96724a966c33d",
+                    "etag": "dad00680ccfef2e0e7ffbb6cb6e4d7b7c2a55d7bb22007a0ef0668796db2b161",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "1f7bae8e-1fb9-429c-8f1f-0f5e47687792",
-                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\noutcome:\r\n    $desc = array_distinct(%corelight_use_cases.description)",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "2fa516d295f3eb7bf88ff62f84e96add9470c45692c4ccf062e2382e7a7c6932",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "7219d909-11a5-4c52-b1f6-4865eae7a6ba",
-                    "query": "$e1.metadata.vendor_name=\"Corelight\"\r\n$e1.metadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat($e1.security_result.description, \", \", re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", $e1.security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\n$e1.network.session_id = /$uid$/ nocase\r\n$e1.observer.hostname =  /$sensor$/ nocase\r\n$e1.security_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\n$e1.security_result.rule_name = %corelight_use_cases.use_case\r\nre.regex($e1.security_result.detection_fields[\"item\"], \"^client_\")\r\n$entity_ip = re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\")\r\n\r\n$e2.metadata.vendor_name=\"Corelight\"\r\n$sourcetype = $e2.metadata.product_event_type\r\n$entity_ip = $e2.principal.ip\r\n$src_ip = $e2.principal.ip\r\n$dest_ip = $e2.target.ip\r\n$dest_port = $e2.target.port\r\n$uid = $e2.network.session_id\r\n\r\nmatch:\r\n    $sourcetype, $src_ip, $dest_ip, $dest_port, $uid\r\noutcome:\r\n    $count = count($e2.network.session_id)\r\norder:\r\n    $count desc",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "2b651a4300aa63661e835f6d09214c5147c02d1e44de89e2ad8013d9460c81ce",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "d61daf18-52ab-49d2-bba1-208fd1f97af3",
-                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\n$timestamp = timestamp.get_timestamp(metadata.event_timestamp.seconds, \"%B %d, %I:%M:%S %p\", \"UTC\")\r\nmatch:\r\n    $timestamp\r\noutcome:\r\n    $items_during_baseline_period = array_distinct(additional.fields[\"entity_training_item_0\"])\r\n    $anomalous_entities = array_distinct(re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"))",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "6695b8ba298acc3e782f31f2a6cc3f5a0187fca3d412e40de2b456ae5099a30d",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "3e7f7005-830d-40bc-b077-dbe0b97532a2",
+                    "name": "902d6dae-4cc0-4b79-8f42-ba5bf6049785",
                     "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\noutcome:\r\n    $anomaly = array_distinct(security_result.description)",
                     "input": {
                         "relativeTime": {
@@ -1673,59 +1589,11 @@
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "96116a9039c18f4e469c51c2140eef42593ecba18c43f620b59c976f439dc434",
+                    "etag": "0e7ed44b9cade1e15b9b0e329afab102c53b7ca617ac282cd2d8bb397935f34b",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "de44dc2c-232b-48b9-969d-a18b92cc78e8",
-                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nmatch:\r\n    $anomaly_detection\r\noutcome:\r\n    $total_alerts = count(network.session_id)",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "97239352f0fb5738f6965d838b1a845f2e016b095986f83f50c41330b1132cf1",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "26f95847-21d1-4f1b-886c-234a678b0582",
-                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\noutcome:\r\n    $significance = array_distinct(%corelight_use_cases.significance)",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "c7af0a8d803bfbc71eaf3f4e8ea6cb2365b84c34ef9deb1ee4164996e6ac9159",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "d5d6dc31-bfa7-4a89-abed-d48e2f0e098f",
-                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\n$uid = network.session_id\r\nmatch:\r\n    $uid\r\noutcome:\r\n    $timestamp = array_distinct(timestamp.get_timestamp(metadata.event_timestamp.seconds, \"%B %d, %I:%M:%S %p\", \"UTC\"))\r\n    $item = array_distinct(security_result.detection_fields[\"item\"])\r\n    $entities_during_baseline_period = array_distinct(security_result.detection_fields[\"item_assoc_entities_0\"])",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "6944546f513b16220450d12e940c1f08a82edfd167711d5dbd1daacc73221a56",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "0b2e22db-7660-4053-9d4f-ee7a40f75221",
-                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] = /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\noutcome:\r\n    $anomalous_behavior = array_distinct(%corelight_use_cases.anomalous_behavior)",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "9b96b21e3b99dc54b491d1c2ec8a286ed3994d71d4eaefe0ff4199d20c9b77ca",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "c6dbdaff-803d-4fbe-a8c0-be1e033ab268",
+                    "name": "b8addcbb-3842-40fb-b9bf-3b65e73ed8f6",
                     "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\n$time_bucket = timestamp.get_timestamp(metadata.event_timestamp.seconds, \"%Y-%m-%d %H:00:00\", \"UTC\")\r\nmatch:\r\n    $time_bucket, security_result.detection_fields[\"item\"]\r\noutcome:\r\n    $count = count(network.session_id)\r\norder:\r\n    $time_bucket asc",
                     "input": {
                         "relativeTime": {
@@ -1733,47 +1601,23 @@
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "9c6d6010f22d8f5183e696722ca3a4ba8d78b2dd54584a16ffacb22360d37c90",
+                    "etag": "46d62cbf2b8bc51ccb1c2d326c92779e21553db7fdda63840bc07a6e10ec4c2c",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "f470b371-3c2c-4ba7-a1e6-2c799f63dc7d",
-                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\nmatch:\r\n    $anomaly_detection\r\noutcome:\r\n    $last_ts = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%B %d, %I:%M:%S %p\")",
+                    "name": "6f2dd9b7-e390-4948-bcf7-95be554b5079",
+                    "query": "$e1.metadata.vendor_name=\"Corelight\"\r\n$e1.metadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat($e1.security_result.description, \", \", re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", $e1.security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\n$e1.network.session_id = /$uid$/ nocase\r\n$e1.observer.hostname =  /$sensor$/ nocase\r\n$e1.security_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\n$e1.security_result.rule_name = %corelight_use_cases.use_case\r\nre.regex($e1.security_result.detection_fields[\"item\"], \"^server_\")\r\n$entity_ip = re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\")\r\n\r\n$e2.metadata.vendor_name=\"Corelight\"\r\n$sourcetype = $e2.metadata.product_event_type\r\n$entity_ip = $e2.target.ip\r\n$src_ip = $e2.principal.ip\r\n$dest_ip = $e2.target.ip\r\n$dest_port = $e2.target.port\r\n$uid = $e2.network.session_id\r\n\r\nmatch:\r\n    $sourcetype, $src_ip, $dest_ip, $dest_port, $uid\r\noutcome:\r\n    $count = count($e2.network.session_id)\r\norder:\r\n    $count desc",
                     "input": {
                         "relativeTime": {
                             "timeUnit": "DAY",
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "b86ce8baa1bd5f52cbcadc6801b622314317bcafd59a32d08e19ef7fb08d02bd",
+                    "etag": "c210d538ef6463c3b0d05ad97ed0e42971009ae56a4e9629ea750b02a5a290e0",
                     "dialect": "YL2"
                 },
                 {
-                    "name": "e5f4eaba-b6ac-4842-bfe8-7d2b28ef625c",
-                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] = /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\noutcome:\r\n    $baseline_behavior = array_distinct(%corelight_use_cases.baseline_behavior)",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "45093496e77d1432b4e318b7152854c220609c8cbfed0a2dd4eb3cce6e164bef",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "a6a18bc8-3223-46bf-b636-4e8bf0d17d92",
-                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"notice\" OR metadata.product_event_type = \"suricata_corelight\" OR metadata.product_event_type = \"yara\" OR metadata.product_event_type = \"corelight_ml_results\"\r\nobserver.hostname = /$sensor$/ nocase\r\nprincipal.ip = /$src_ip$/ nocase\r\ntarget.ip = /$dest_ip$/ nocase\r\n\r\n$signature = strings.coalesce(security_result.rule_name, security_result.summary, additional.fields[\"fuid\"])\r\n$severity = strings.coalesce(security_result.severity_details, security_result.detection_fields[\"severity_level\"], if(security_result.severity=\"CRITICAL\", \"Critical\",if(security_result.severity=\"ERROR\", \"Error\", if(security_result.severity=\"HIGH\", \"High\", if(security_result.severity=\"INFORMATIONAL\", \"Informational\", if(security_result.severity=\"LOW\", \"Low\", if(security_result.severity=\"MEDIUM\", \"Medium\", if(security_result.severity=\"NONE\", \"None\", \"Unknown Severity\"))))))), \"Unknown Severity\")\r\n$uid = metadata.ingestion_labels[\"uid\"]\r\n$detection = strings.concat(strings.coalesce(security_result.rule_name, security_result.summary, additional.fields[\"fuid\"]), \" | \", principal.ip)\r\n$event_type = metadata.product_event_type\r\n$src_ip = principal.ip\r\n$dest_ip = target.ip\r\n$src_ip != \"\" or $dest_ip != \"\"\r\nmatch:\r\n    $signature, $src_ip, $dest_ip, $event_type\r\n\r\noutcome:\r\n    $connections = count($uid)\r\n    $first_ts = timestamp.get_timestamp(min(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\", \"UTC\")\r\n    $latest_ts = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\", \"UTC\")\r\n    $severity_values = array_distinct($severity)\r\n    $corelight_detection = array_distinct($detection)\r\n\r\norder:\r\n    $first_ts asc",
-                    "input": {
-                        "relativeTime": {
-                            "timeUnit": "DAY",
-                            "startTimeVal": "1"
-                        }
-                    },
-                    "etag": "671d08fc7a14b69720db1943094846a3698b1f33fd1831bc9c2467a5d912d7ee",
-                    "dialect": "YL2"
-                },
-                {
-                    "name": "3dc13d89-62a1-4747-9098-dcd2d3ed76fe",
+                    "name": "0cbe750b-98ac-42c8-9524-1e0cfc9ff665",
                     "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\nnetwork.session_id != \"\"\r\n$uid = network.session_id\r\nmatch:\r\n    $uid\r\noutcome:\r\n    $timestamp = array_distinct(timestamp.get_timestamp(metadata.event_timestamp.seconds, \"%B %d, %I:%M:%S %p\", \"UTC\"))\r\n    $original_entity = array_distinct(re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"))\r\n    $item = array_distinct(security_result.detection_fields[\"item\"])\r\n    $item_score = array_distinct(cast.as_float(cast.as_string(cast.as_int(cast.as_float(security_result.detection_fields[\"item_score\"])*100)))/100)\r\n    $entity = array_distinct(additional.fields[\"entity\"])\r\n    $entity_training_items = array_distinct(additional.fields[\"entity_training_item_0\"])",
                     "input": {
                         "relativeTime": {
@@ -1781,7 +1625,163 @@
                             "startTimeVal": "1"
                         }
                     },
-                    "etag": "55d7a86138b24baac4f741541dcd4c7afa0bcba17637940eafa3306c69a06e3b",
+                    "etag": "c9177d5456c16e46192abd6408a9aaa2b2f9c6a6907e6aa0baf31599a3737900",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "43a759e7-b121-4a1a-bd3a-c9509608f75a",
+                    "query": "$e1.metadata.vendor_name=\"Corelight\"\r\n$e1.metadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat($e1.security_result.description, \", \", re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", $e1.security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\n$e1.network.session_id = /$uid$/ nocase\r\n$e1.observer.hostname =  /$sensor$/ nocase\r\n$e1.security_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\n$e1.security_result.rule_name = %corelight_use_cases.use_case\r\n$e1.network.session_id != \"\"\r\nnot re.regex($e1.security_result.detection_fields[\"item\"], \"^client_\")\r\n$entity_ip = re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\")\r\n\r\n$e2.metadata.vendor_name=\"Corelight\"\r\n$e2.metadata.product_event_type = \"conn\" OR $e2.metadata.product_event_type = \"conn_red\" OR $e2.metadata.product_event_type = \"conn_agg\"\r\n$e2.additional.fields[\"direction\"] = \"inbound\"\r\n$ip = $e2.principal.ip\r\n$entity_ip = $e2.target.ip\r\nmatch:\r\n    $ip\r\n\r\noutcome:\r\n    $first_external_access_time = timestamp.get_timestamp(min($e2.metadata.event_timestamp.seconds), \"%B %d, %I:%M:%S %p\", \"UTC\")\r\n    $last_external_access_time = timestamp.get_timestamp(max($e2.metadata.event_timestamp.seconds), \"%B %d, %I:%M:%S %p\", \"UTC\")\r\n    $bytes_sent = math.round(sum($e2.network.sent_bytes)/1073741824, 2)\r\n    $bytes_received = math.round(sum($e2.network.received_bytes)/1073741824, 2)\r\n    $bytes_diff = math.round(math.abs(sum($e2.network.received_bytes - $e2.network.sent_bytes)/1073741824), 2)\r\n    $service = array_distinct($e2.network.application_protocol)\r\n    $connections = count($e2.network.session_id)\r\n\r\norder:\r\n    $bytes_diff desc",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "fe18cd70850ab77788b5c38f74c8e7afe38ae314db14d1cacc0399d9bf1c6f8c",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "9f30cfc5-9fe2-488b-9437-698f5c603692",
+                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\nmatch:\r\n    $anomaly_detection\r\noutcome:\r\n    $last_ts = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%B %d, %I:%M:%S %p\")",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "a8a673a30681308460c9d17211ff9c236eb9b5f4dde15265cadb8ea5485c90aa",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "662a5954-d453-4d4d-839b-4de4da46fd7e",
+                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nmatch:\r\n    $anomaly_detection\r\noutcome:\r\n    $total_alerts = count(network.session_id)",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "618d82879f85db0ef772df830b846c07d2cc8e2448b7e0f0833d1ee2dc881d0f",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "46447c5a-55d5-4dd1-8ff6-4cdcdee99185",
+                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\noutcome:\r\n    $significance = array_distinct(%corelight_use_cases.significance)",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "a8585361b54c4885900ebd93a00bfe3a945926547ab656f949cf671ad5f20f29",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "7b4640ce-f79b-46d5-b1a6-335439fbeb8f",
+                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\n$timestamp = timestamp.get_timestamp(metadata.event_timestamp.seconds, \"%B %d, %I:%M:%S %p\", \"UTC\")\r\nmatch:\r\n    $timestamp\r\noutcome:\r\n    $items_during_baseline_period = array_distinct(additional.fields[\"entity_training_item_0\"])\r\n    $anomalous_entities = array_distinct(re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"))",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "6e4133f6dd20db8a5ae4284118fa8e1070bf55a5f7167be51a094dde094377fd",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "41849e33-0800-446f-a3b9-465be25b8f73",
+                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] = /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\noutcome:\r\n    $anomalous_behavior = array_distinct(%corelight_use_cases.anomalous_behavior)",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "b693c95ddbaac51599a6075bd86fc8fdf75e9991b633ae849bdd9b1f0d7c5bc4",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "7dd56135-4c8d-439e-80e1-22c689f84b95",
+                    "query": "metadata.vendor_name = \"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\nnetwork.session_id != \"\"\r\n\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nobserver.hostname = /$sensor$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] = /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\n\r\n$Entities = re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\")\r\n$Items = security_result.detection_fields[\"item\"]\r\n$Items != \"\"\r\n\r\n$assoc_key = security_result.detection_fields.key\r\n$assoc_key = /^item_assoc_entities(\\[\\d+\\]|_\\d+)?$/\r\n$Item_Associated_Entities = security_result.detection_fields.value\r\n$Item_Associated_Entities != \"\"\r\n\r\nmatch:\r\n    $Entities, $Items, $Item_Associated_Entities\r\n\r\noutcome:\r\n    $count = count_distinct(network.session_id)",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "15bc550bdb55fd85548d42c4d28678065ce512d10c6386e9921ce9f56d89112c",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "842fe8ac-3882-473e-8183-43f76b45b760",
+                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\n$uid = network.session_id\r\nmatch:\r\n    $uid\r\noutcome:\r\n    $timestamp = array_distinct(timestamp.get_timestamp(metadata.event_timestamp.seconds, \"%B %d, %I:%M:%S %p\", \"UTC\"))\r\n    $item = array_distinct(security_result.detection_fields[\"item\"])\r\n    $entities_during_baseline_period = array_distinct(security_result.detection_fields[\"item_assoc_entities_0\"])",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "3c5dc4008b9b7a6c847a77db299b163a3ed097dc139d5ae1cc523e33efdbfd79",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "e18f41e0-3eb0-4603-8b20-a6108f620980",
+                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\noutcome:\r\n    $desc = array_distinct(%corelight_use_cases.description)",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "659f55d24475c3a18954cb4ec7d3a9d651bc5d1dcbb19667533fad1e40f9f984",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "4ce88a21-0918-409a-bf57-1c60ad9fa458",
+                    "query": "$e1.metadata.vendor_name=\"Corelight\"\r\n$e1.metadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat($e1.security_result.description, \", \", re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", $e1.security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\n$e1.network.session_id = /$uid$/ nocase\r\n$e1.observer.hostname =  /$sensor$/ nocase\r\n$e1.security_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\n$e1.security_result.rule_name = %corelight_use_cases.use_case\r\nre.regex($e1.security_result.detection_fields[\"item\"], \"^client_\")\r\n$entity_ip = re.replace($e1.additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\")\r\n\r\n$e2.metadata.vendor_name=\"Corelight\"\r\n$sourcetype = $e2.metadata.product_event_type\r\n$entity_ip = $e2.principal.ip\r\n$src_ip = $e2.principal.ip\r\n$dest_ip = $e2.target.ip\r\n$dest_port = $e2.target.port\r\n$uid = $e2.network.session_id\r\n\r\nmatch:\r\n    $sourcetype, $src_ip, $dest_ip, $dest_port, $uid\r\noutcome:\r\n    $count = count($e2.network.session_id)\r\norder:\r\n    $count desc",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "f3fa136e29dff59b65d70276c06d3ece610ad8f74cc161d80f23cd9abdda8f8d",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "57931650-2f09-4d71-9a34-c4d67468e266",
+                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] =  /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\nmatch:\r\n    $anomaly_detection\r\noutcome:\r\n    $first_ts = timestamp.get_timestamp(min(metadata.event_timestamp.seconds), \"%B %d, %I:%M:%S %p\")",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "15457688f978c261fcf0b6d1270c78cfd3f7618a81c57294e31487031934ef9b",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "51138e4b-2e2f-4a9e-bcbb-9776049834af",
+                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"notice\" OR metadata.product_event_type = \"suricata_corelight\" OR metadata.product_event_type = \"yara\" OR metadata.product_event_type = \"corelight_ml_results\"\r\nobserver.hostname = /$sensor$/ nocase\r\nprincipal.ip = /$src_ip$/ nocase\r\ntarget.ip = /$dest_ip$/ nocase\r\n\r\n$signature = strings.coalesce(security_result.rule_name, security_result.summary, additional.fields[\"fuid\"])\r\n$severity = strings.coalesce(security_result.severity_details, security_result.detection_fields[\"severity_level\"], if(security_result.severity=\"CRITICAL\", \"Critical\",if(security_result.severity=\"ERROR\", \"Error\", if(security_result.severity=\"HIGH\", \"High\", if(security_result.severity=\"INFORMATIONAL\", \"Informational\", if(security_result.severity=\"LOW\", \"Low\", if(security_result.severity=\"MEDIUM\", \"Medium\", if(security_result.severity=\"NONE\", \"None\", \"Unknown Severity\"))))))), \"Unknown Severity\")\r\n$uid = metadata.ingestion_labels[\"uid\"]\r\n$detection = strings.concat(strings.coalesce(security_result.rule_name, security_result.summary, additional.fields[\"fuid\"]), \" | \", principal.ip)\r\n$event_type = metadata.product_event_type\r\n$src_ip = principal.ip\r\n$dest_ip = target.ip\r\n$src_ip != \"\" or $dest_ip != \"\"\r\nmatch:\r\n    $signature, $src_ip, $dest_ip, $event_type\r\n\r\noutcome:\r\n    $connections = count($uid)\r\n    $first_ts = timestamp.get_timestamp(min(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\", \"UTC\")\r\n    $latest_ts = timestamp.get_timestamp(max(metadata.event_timestamp.seconds), \"%Y-%m-%d %H:%M:%S\", \"UTC\")\r\n    $severity_values = array_distinct($severity)\r\n    $corelight_detection = array_distinct($detection)\r\n\r\norder:\r\n    $first_ts asc",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "2bfa97e5407013e160fbff43a50b033c645599f7cf231532bee1956cfecc5719",
+                    "dialect": "YL2"
+                },
+                {
+                    "name": "bf026122-e730-4ee2-b813-210f460d6f7b",
+                    "query": "metadata.vendor_name=\"Corelight\"\r\nmetadata.product_event_type = \"anomaly\"\r\n$anomaly_detection = strings.concat(security_result.description, \", \", re.replace(additional.fields[\"original_entity\"], \"/\\\\d{1,2}$\", \"\"), \", \", security_result.detection_fields[\"item\"])\r\n$anomaly_detection = /$anomaly_detection$/ nocase\r\nobserver.hostname =  /$sensor$/ nocase\r\nnetwork.session_id = /$uid$/ nocase\r\nsecurity_result.detection_fields[\"item_score\"] = /$item_score$/ nocase\r\nsecurity_result.rule_name = %corelight_use_cases.use_case\r\noutcome:\r\n    $baseline_behavior = array_distinct(%corelight_use_cases.baseline_behavior)",
+                    "input": {
+                        "relativeTime": {
+                            "timeUnit": "DAY",
+                            "startTimeVal": "1"
+                        }
+                    },
+                    "etag": "8abd83fa847d90aa4536066e5ac7beaeede3e051431825644a17e54324f2fd45",
                     "dialect": "YL2"
                 }
             ]
